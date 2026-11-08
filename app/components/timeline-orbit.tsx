@@ -1170,15 +1170,6 @@ interface TimelineCardsProps {
     watchedSlugs: readonly string[];
 }
 
-function getTimelineCardRenderOrder(cardDepth: number, anchorDepth: number, selected: boolean) {
-    // Let the stream and its particles cover cards when their anchor is closer to the camera.
-    const energyOrderOffset = anchorDepth > cardDepth ? -3000 : 0;
-    return (
-        energyOrderOffset +
-        (selected ? SELECTED_CARD_RENDER_ORDER : CARD_RENDER_ORDER_BASE + cardDepth)
-    );
-}
-
 function TimelineCards({
     cardDepthOffsets,
     positions,
@@ -1192,7 +1183,6 @@ function TimelineCards({
     const [hoveredSlug, setHoveredSlug] = useState<string>();
     const billboardRefs = useRef<(Group | null)[]>([]);
     const cardRefs = useRef<(Group | null)[]>([]);
-    const anchorViewPosition = useMemo(() => new Vector3(), []);
     const culling = useMemo(
         () => ({ frustum: new Frustum(), projection: new Matrix4(), sphere: new Sphere() }),
         []
@@ -1348,13 +1338,11 @@ function TimelineCards({
                 return;
             }
             registrations[index].worldPosition.applyMatrix4(camera.matrixWorldInverse);
-            billboard.parent?.getWorldPosition(anchorViewPosition);
-            anchorViewPosition.applyMatrix4(camera.matrixWorldInverse);
-            card.renderOrder = getTimelineCardRenderOrder(
-                registrations[index].worldPosition.z,
-                anchorViewPosition.z,
-                selected
-            );
+            // Draw readable card layers after translucent energy, including branch crossovers.
+            // Depth testing still lets opaque geometry occlude cards that are physically behind it.
+            card.renderOrder = selected
+                ? SELECTED_CARD_RENDER_ORDER
+                : CARD_RENDER_ORDER_BASE + registrations[index].worldPosition.z;
             maximumAnimationDelta = Math.max(
                 maximumAnimationDelta,
                 Math.abs(nextScale - targetScale),
