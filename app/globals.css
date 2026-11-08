@@ -665,7 +665,7 @@ a {
     0 0 0 1px rgb(255 255 255 / 3%) inset;
 }
 
-.timeline-detail-saga[data-saga="Multiverse Saga"] .ui-icon {
+.timeline-detail-saga:where([data-saga="Multiverse Saga"]) .ui-icon {
   color: #bd98ff;
   filter: drop-shadow(0 0 5px rgb(153 92 255 / 75%));
 }
@@ -961,7 +961,9 @@ a {
   white-space: nowrap;
 }
 
-.timeline-detail-watch[data-watched="true"] .timeline-detail-watch-copy strong {
+:where(.timeline-detail-watch[data-watched="true"])
+  .timeline-detail-watch-copy
+  strong {
   color: #ffd79a;
 }
 
@@ -980,7 +982,8 @@ a {
   transition: color 180ms ease;
 }
 
-.timeline-detail-watch:hover:not(:disabled) .timeline-detail-watch-action,
+.timeline-detail-watch:where(:hover:not(:disabled))
+  .timeline-detail-watch-action,
 .timeline-detail-watch[data-watched="true"] .timeline-detail-watch-action {
   color: #ffbd70;
 }
@@ -1262,7 +1265,7 @@ a {
   filter: grayscale(1);
 }
 
-.timeline-watchlist-tile-row[data-watched="true"]
+:where(.timeline-watchlist-tile-row[data-watched="true"])
   .timeline-watchlist-tile-copy
   strong {
   color: rgb(244 241 232 / 58%);
@@ -1514,7 +1517,7 @@ a {
   transition: transform 180ms ease;
 }
 
-.timeline-detail-imdb:hover .timeline-detail-arrow {
+.timeline-detail-imdb:where(:hover) .timeline-detail-arrow {
   transform: translate(2px, -2px);
 }
 
@@ -1992,7 +1995,7 @@ a {
   border-color: rgb(255 173 85 / 38%);
 }
 
-.timeline-filter-format-option[aria-pressed="true"] > span {
+.timeline-filter-format-option:where([aria-pressed="true"]) > span {
   color: #17100a;
   background: #ffad55;
   border-color: #ffad55;
