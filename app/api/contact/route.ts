@@ -1,5 +1,6 @@
 import { createHmac, randomUUID } from "node:crypto";
-import { type NextRequest, NextResponse } from "next/server";
+import type { NextRequest } from "next/server";
+import { NextResponse } from "next/server";
 import { log } from "../../lib/console";
 import { checkDurableContactRateLimit } from "../../lib/contact-rate-limit";
 import { buildContactIssue, parseContactSubmission } from "../../lib/contact-submission";

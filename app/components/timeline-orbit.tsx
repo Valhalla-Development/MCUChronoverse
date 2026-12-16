@@ -7,10 +7,11 @@ import {
     Text,
     useCursor,
 } from "@react-three/drei";
-import { Canvas, type ThreeEvent, useFrame, useThree } from "@react-three/fiber";
+import type { ThreeEvent } from "@react-three/fiber";
+import { Canvas, useFrame, useThree } from "@react-three/fiber";
+import type { RefCallback } from "react";
 import {
     memo,
-    type RefCallback,
     Suspense,
     useCallback,
     useEffect,
@@ -19,20 +20,16 @@ import {
     useRef,
     useState,
 } from "react";
+import type { Camera, Group, InstancedMesh, Material, Mesh } from "three";
 import {
-    type Camera,
     CatmullRomCurve3,
     Color,
     DynamicDrawUsage,
     Euler,
     Frustum,
-    type Group,
-    type InstancedMesh,
     LineCurve3,
-    type Material,
     MathUtils,
     Matrix4,
-    type Mesh,
     MeshBasicMaterial,
     PlaneGeometry,
     Quaternion,
@@ -46,11 +43,8 @@ import {
 import { configureTextBuilder } from "troika-three-text";
 import type { TimelineEntry } from "../data/types";
 import { createTimelineConnectorVolume } from "../lib/timeline-connector-volume";
-import {
-    createTimelineLayout,
-    type TimelineLayout,
-    type TimelineStream,
-} from "../lib/timeline-layout";
+import type { TimelineLayout, TimelineStream } from "../lib/timeline-layout";
+import { createTimelineLayout } from "../lib/timeline-layout";
 import { cardAccentColours, getTimelineNodeAccent } from "../lib/timeline-node-accent";
 import {
     createTimelineNodeCoreMaterial,
@@ -206,10 +200,10 @@ const GEIST_MONO_FONT_URL =
 const CARD_TITLE_CHARACTERS =
     "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789&'*():-.,/!? ";
 const CARD_META_CHARACTERS = `${CARD_TITLE_CHARACTERS}•`;
-const NARROW_TITLE_CHARACTER_PATTERN = /[ilI1'.,:]/;
-const WIDE_TITLE_CHARACTER_PATTERN = /[MW@%]/;
-const WHITESPACE_CHARACTER_PATTERN = /\s/;
-const UPPERCASE_CHARACTER_PATTERN = /[A-Z]/;
+const NARROW_TITLE_CHARACTER_PATTERN = /[ilI1'.,:]/u;
+const WIDE_TITLE_CHARACTER_PATTERN = /[MW@%]/u;
+const WHITESPACE_CHARACTER_PATTERN = /\s/u;
+const UPPERCASE_CHARACTER_PATTERN = /[A-Z]/u;
 
 const contentTypeNames: Record<TimelineEntry["contentType"], string> = {
     film: "Film",
@@ -1581,7 +1575,7 @@ interface TimelineSceneProps {
     zoomDistance: number;
 }
 
-const EARTH_MARKER_PREFIX = /^Earth-/;
+const EARTH_MARKER_PREFIX = /^Earth-/u;
 
 function UniverseMarker({ stream }: { stream: TimelineStream }) {
     const billboard = useRef<Group>(undefined);
@@ -1838,7 +1832,7 @@ export function TimelineOrbit({
     if (webGlSupported === null) {
         return (
             <div className="grid h-full place-items-center bg-black">
-                <p className="font-mono text-[0.7rem] text-white/35 uppercase tracking-[0.2em]">
+                <p className="font-mono text-[0.7rem] tracking-[0.2em] text-white/35 uppercase">
                     Calibrating temporal coordinates
                 </p>
             </div>
@@ -1849,13 +1843,13 @@ export function TimelineOrbit({
         return (
             <div className="grid h-full place-items-center bg-black p-8 text-center">
                 <div className="max-w-md">
-                    <p className="font-mono text-gold text-xs uppercase tracking-[0.2em]">
+                    <p className="text-gold font-mono text-xs tracking-[0.2em] uppercase">
                         3D unavailable
                     </p>
-                    <h2 className="mt-4 font-semibold text-3xl tracking-[-0.04em]">
+                    <h2 className="mt-4 text-3xl font-semibold tracking-[-0.04em]">
                         This device cannot open the temporal archive.
                     </h2>
-                    <p className="mt-4 text-white/48 leading-7">
+                    <p className="mt-4 leading-7 text-white/48">
                         Try a browser with WebGL enabled to explore the interactive timeline.
                     </p>
                 </div>

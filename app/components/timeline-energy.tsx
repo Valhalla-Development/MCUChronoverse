@@ -2,12 +2,12 @@
 
 import { useFrame } from "@react-three/fiber";
 import { useEffect, useMemo } from "react";
+import type { Curve } from "three";
 import {
     AdditiveBlending,
     BackSide,
     Box3,
     BoxGeometry,
-    type Curve,
     DataTexture,
     FloatType,
     RGBAFormat,

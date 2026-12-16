@@ -2,11 +2,11 @@
 
 import { useFrame } from "@react-three/fiber";
 import { useEffect, useMemo, useRef } from "react";
+import type { Curve } from "three";
 import {
     AdditiveBlending,
     BufferAttribute,
     BufferGeometry,
-    type Curve,
     MathUtils,
     ShaderMaterial,
     Sphere,

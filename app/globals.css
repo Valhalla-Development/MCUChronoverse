@@ -1,3 +1,4 @@
+/* biome-ignore-all lint/style/noDescendingSpecificity: Component styles share element types across independent markup. State rules deliberately override their own base styles. */
 @import "tailwindcss";
 
 @theme inline {
@@ -29,9 +30,9 @@
 
 html {
   min-width: 320px;
+  scroll-behavior: smooth;
   color-scheme: dark;
   background: var(--void);
-  scroll-behavior: smooth;
 }
 
 body {
@@ -69,6 +70,7 @@ a {
   text-decoration: none;
 }
 
+/* biome-ignore lint/suspicious/useBaseline: Selection colors are optional and unsupported browsers retain their native highlight. */
 ::selection {
   color: #fff;
   background: rgb(230 36 41 / 75%);
@@ -139,7 +141,9 @@ a {
   border: 1px solid rgb(255 255 255 / 11%);
   border-radius: 0.55rem;
   box-shadow: 0 8px 24px rgb(0 0 0 / 24%);
-  backdrop-filter: blur(12px) saturate(120%);
+  @supports (backdrop-filter: blur(12px) saturate(120%)) {
+    backdrop-filter: blur(12px) saturate(120%);
+  }
   transition:
     color 180ms ease,
     background 180ms ease,
@@ -323,7 +327,9 @@ a {
   box-shadow:
     inset 0 0 0 1px rgb(255 255 255 / 3%),
     0 0 18px rgb(255 103 35 / 8%);
-  backdrop-filter: blur(12px);
+  @supports (backdrop-filter: blur(12px)) {
+    backdrop-filter: blur(12px);
+  }
   transition:
     color 160ms ease,
     background-color 160ms ease,
@@ -448,10 +454,16 @@ a {
   width: min(50rem, calc(100% - 3.5rem));
   max-height: calc(100dvh - 16rem);
   overflow: hidden auto;
-  overscroll-behavior: contain;
+  @supports (overscroll-behavior: contain) {
+    overscroll-behavior: contain;
+  }
   color: var(--ink);
-  scrollbar-color: #71617f #101017;
-  scrollbar-width: thin;
+  @supports (scrollbar-color: #71617f #101017) {
+    scrollbar-color: #71617f #101017;
+  }
+  @supports (scrollbar-width: thin) {
+    scrollbar-width: thin;
+  }
   background:
     radial-gradient(ellipse at 100% 0%, rgb(106 72 155 / 17%), transparent 48%),
     radial-gradient(ellipse at 0% 100%, rgb(197 134 56 / 9%), transparent 50%),
@@ -461,7 +473,9 @@ a {
   box-shadow:
     0 30px 100px rgb(0 0 0 / 68%),
     0 0 0 1px rgb(255 145 65 / 5%) inset;
-  backdrop-filter: blur(28px) saturate(125%);
+  @supports (backdrop-filter: blur(28px) saturate(125%)) {
+    backdrop-filter: blur(28px) saturate(125%);
+  }
 }
 
 .timeline-detail-card::before {
@@ -577,7 +591,9 @@ a {
   background: rgb(3 4 6 / 72%);
   border: 1px solid rgb(255 190 107 / 25%);
   border-radius: 999px;
-  backdrop-filter: blur(10px);
+  @supports (backdrop-filter: blur(10px)) {
+    backdrop-filter: blur(10px);
+  }
 }
 
 .timeline-detail-content {
@@ -677,7 +693,9 @@ a {
   font-weight: 650;
   line-height: 1.08;
   letter-spacing: -0.045em;
-  text-wrap: balance;
+  @supports (text-wrap: balance) {
+    text-wrap: balance;
+  }
   overflow-wrap: anywhere;
 }
 
@@ -1018,7 +1036,9 @@ a {
   border: 1px solid rgb(255 255 255 / 13%);
   border-radius: 999px;
   box-shadow: 0 14px 50px rgb(0 0 0 / 30%);
-  backdrop-filter: blur(18px);
+  @supports (backdrop-filter: blur(18px)) {
+    backdrop-filter: blur(18px);
+  }
   transition:
     border-color 180ms ease,
     background 180ms ease,
@@ -1067,7 +1087,9 @@ a {
   border: 1px solid rgb(255 255 255 / 12%);
   border-radius: 1.1rem;
   box-shadow: 0 24px 90px rgb(0 0 0 / 62%);
-  backdrop-filter: blur(24px) saturate(125%);
+  @supports (backdrop-filter: blur(24px) saturate(125%)) {
+    backdrop-filter: blur(24px) saturate(125%);
+  }
 }
 
 .timeline-watchlist-heading {
@@ -1125,9 +1147,15 @@ a {
   max-height: min(24rem, 48dvh);
   padding: 0.1rem 0.35rem 0.1rem 0.1rem;
   overflow-y: auto;
-  overscroll-behavior: contain;
-  scrollbar-color: rgb(255 173 85 / 28%) transparent;
-  scrollbar-width: thin;
+  @supports (overscroll-behavior: contain) {
+    overscroll-behavior: contain;
+  }
+  @supports (scrollbar-color: rgb(255 173 85 / 28%) transparent) {
+    scrollbar-color: rgb(255 173 85 / 28%) transparent;
+  }
+  @supports (scrollbar-width: thin) {
+    scrollbar-width: thin;
+  }
 }
 
 .timeline-watchlist-tiles::-webkit-scrollbar {
@@ -1551,7 +1579,9 @@ a {
   background:
     radial-gradient(circle at 50% 42%, rgb(255 124 49 / 10%), transparent 32%),
     rgb(0 0 0 / 72%);
-  backdrop-filter: blur(16px) saturate(130%);
+  @supports (backdrop-filter: blur(16px) saturate(130%)) {
+    backdrop-filter: blur(16px) saturate(130%);
+  }
 }
 
 .timeline-auth-modal {
@@ -1764,15 +1794,21 @@ a {
   padding: 1.1rem;
   margin-top: 0.75rem;
   overflow-y: auto;
-  scrollbar-color: rgb(255 173 85 / 28%) transparent;
-  scrollbar-width: thin;
+  @supports (scrollbar-color: rgb(255 173 85 / 28%) transparent) {
+    scrollbar-color: rgb(255 173 85 / 28%) transparent;
+  }
+  @supports (scrollbar-width: thin) {
+    scrollbar-width: thin;
+  }
   background:
     linear-gradient(145deg, rgb(255 126 47 / 5%), transparent 30%),
     rgb(8 8 11 / 94%);
   border: 1px solid rgb(255 255 255 / 12%);
   border-radius: 1.1rem;
   box-shadow: 0 24px 90px rgb(0 0 0 / 62%);
-  backdrop-filter: blur(24px) saturate(125%);
+  @supports (backdrop-filter: blur(24px) saturate(125%)) {
+    backdrop-filter: blur(24px) saturate(125%);
+  }
   transform-origin: top right;
 }
 
@@ -2155,13 +2191,19 @@ a {
   max-height: min(27rem, 60dvh);
   padding: 0.6rem;
   overflow-y: auto;
-  scrollbar-color: rgb(255 173 85 / 28%) transparent;
-  scrollbar-width: thin;
+  @supports (scrollbar-color: rgb(255 173 85 / 28%) transparent) {
+    scrollbar-color: rgb(255 173 85 / 28%) transparent;
+  }
+  @supports (scrollbar-width: thin) {
+    scrollbar-width: thin;
+  }
   background: rgb(8 8 11 / 92%);
   border: 1px solid rgb(255 255 255 / 12%);
   border-radius: 1.1rem;
   box-shadow: 0 24px 90px rgb(0 0 0 / 62%);
-  backdrop-filter: blur(24px) saturate(125%);
+  @supports (backdrop-filter: blur(24px) saturate(125%)) {
+    backdrop-filter: blur(24px) saturate(125%);
+  }
 }
 
 .contact-entry-menu::-webkit-scrollbar {
@@ -2417,7 +2459,9 @@ a {
   }
 
   .timeline-detail-content {
-    display: contents;
+    @supports (display: contents) {
+      display: contents;
+    }
   }
 
   .timeline-detail-heading {
@@ -2494,9 +2538,9 @@ a {
   *,
   *::before,
   *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
     scroll-behavior: auto !important;
     transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
   }
 }

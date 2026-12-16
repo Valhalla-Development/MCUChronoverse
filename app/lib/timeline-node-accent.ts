@@ -9,7 +9,7 @@ export const cardAccentColours: Record<ContentType, string> = {
     special: "#ffe08a",
 };
 
-const ALTERNATE_UNIVERSE = /multiverse|earth-(?!616\b)\d+/i;
+const ALTERNATE_UNIVERSE = /multiverse|earth-(?!616\b)\d+/iu;
 
 /** Universe metadata takes precedence; saga membership alone does not imply an alternate Earth. */
 export function getTimelineNodeAccent(

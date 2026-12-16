@@ -1,9 +1,9 @@
+import type { Curve } from "three";
 import {
     AdditiveBlending,
     BackSide,
     Box3,
     BoxGeometry,
-    type Curve,
     DataTexture,
     FloatType,
     RGBAFormat,

@@ -4,17 +4,17 @@ export default function NotFound() {
     return (
         <main className="grid min-h-screen place-items-center px-6 text-center">
             <div>
-                <p className="font-mono text-signal text-xs uppercase tracking-[0.28em]">
+                <p className="text-signal font-mono text-xs tracking-[0.28em] uppercase">
                     Timeline divergence / 404
                 </p>
-                <h1 className="mt-5 font-semibold text-5xl tracking-tighter">
+                <h1 className="mt-5 text-5xl font-semibold tracking-tighter">
                     This branch does not exist.
                 </h1>
-                <p className="mx-auto mt-5 max-w-md text-muted leading-7">
+                <p className="text-muted mx-auto mt-5 max-w-md leading-7">
                     Return to the sacred timeline and continue exploring the Chronoverse.
                 </p>
                 <Link
-                    className="focus-ring mt-8 inline-flex border border-white/15 px-6 py-3 font-semibold text-sm transition-colors hover:border-signal hover:text-signal"
+                    className="focus-ring hover:border-signal hover:text-signal mt-8 inline-flex border border-white/15 px-6 py-3 text-sm font-semibold transition-colors"
                     href="/"
                 >
                     Return to timeline

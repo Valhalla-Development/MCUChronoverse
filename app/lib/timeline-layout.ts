@@ -1,12 +1,7 @@
-import {
-    CatmullRomCurve3,
-    CubicBezierCurve3,
-    type Curve,
-    CurvePath,
-    LineCurve3,
-    Vector3,
-} from "three";
-import { type TimelineBranch, timelineBranches } from "../data/timeline-branches";
+import type { Curve } from "three";
+import { CatmullRomCurve3, CubicBezierCurve3, CurvePath, LineCurve3, Vector3 } from "three";
+import type { TimelineBranch } from "../data/timeline-branches";
+import { timelineBranches } from "../data/timeline-branches";
 import type { TimelineEntry } from "../data/types";
 import { timelineNodePosition } from "./timeline";
 

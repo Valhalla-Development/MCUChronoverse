@@ -1,6 +1,5 @@
 type LimitedJsonResult =
-    | { ok: true; value: unknown }
-    | { ok: false; reason: "invalid" | "too-large" };
+    { ok: true; value: unknown } | { ok: false; reason: "invalid" | "too-large" };
 
 export async function readLimitedJsonBody(
     request: Request,

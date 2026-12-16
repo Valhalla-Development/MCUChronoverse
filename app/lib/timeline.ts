@@ -1,10 +1,5 @@
-import {
-    type ContentType,
-    contentTypes,
-    type McuPhase,
-    phases,
-    type TimelineEntry,
-} from "../data/types";
+import type { ContentType, McuPhase, TimelineEntry } from "../data/types";
+import { contentTypes, phases } from "../data/types";
 
 export const timelineOrders = ["chronology", "release"] as const;
 

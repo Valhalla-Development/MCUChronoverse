@@ -2,7 +2,8 @@
 
 import { AnimatePresence, motion } from "motion/react";
 import Image from "next/image";
-import { type MouseEventHandler, type RefObject, useCallback } from "react";
+import type { MouseEventHandler, RefObject } from "react";
+import { useCallback } from "react";
 import type { TimelineEntry } from "../data/types";
 import { isWatchable } from "../lib/timeline";
 import { UiIcon } from "./ui-icon";

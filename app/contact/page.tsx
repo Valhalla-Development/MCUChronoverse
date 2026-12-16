@@ -43,18 +43,18 @@ export default function ContactPage() {
         <main className="relative min-h-screen overflow-hidden">
             <div className="star-field" />
             <div className="grain" />
-            <header className="border-white/10 border-b bg-void/82 backdrop-blur-xl">
+            <header className="bg-void/82 border-b border-white/10 backdrop-blur-xl">
                 <div className="mx-auto flex h-20 max-w-6xl items-center justify-between px-5 sm:px-8">
                     <Link className="focus-ring inline-flex items-center gap-3" href="/">
-                        <span className="grid size-9 place-items-center border border-signal/70 bg-signal/10 font-mono font-semibold text-signal text-xs">
+                        <span className="border-signal/70 bg-signal/10 text-signal grid size-9 place-items-center border font-mono text-xs font-semibold">
                             616
                         </span>
-                        <span className="font-semibold text-sm uppercase tracking-[0.23em]">
+                        <span className="text-sm font-semibold tracking-[0.23em] uppercase">
                             MCU <span className="text-white/45">Chronoverse</span>
                         </span>
                     </Link>
                     <Link
-                        className="focus-ring font-mono text-muted text-xs uppercase tracking-[0.18em] transition-colors hover:text-ink"
+                        className="focus-ring text-muted hover:text-ink font-mono text-xs tracking-[0.18em] uppercase transition-colors"
                         href="/"
                     >
                         Return to timeline
@@ -63,15 +63,15 @@ export default function ContactPage() {
             </header>
 
             <section className="mx-auto max-w-3xl px-5 py-16 sm:px-8 lg:py-24">
-                <p className="flex items-center gap-3 font-mono text-gold text-xs uppercase tracking-[0.25em]">
-                    <span className="h-px w-8 bg-gold/70" />
+                <p className="text-gold flex items-center gap-3 font-mono text-xs tracking-[0.25em] uppercase">
+                    <span className="bg-gold/70 h-px w-8" />
                     Archive corrections
                 </p>
-                <h1 className="mt-6 text-balance font-semibold text-5xl leading-[0.96] tracking-[-0.055em] sm:text-7xl">
+                <h1 className="mt-6 text-5xl leading-[0.96] font-semibold tracking-[-0.055em] text-balance sm:text-7xl">
                     Spotted something
                     <span className="block text-white/35">out of time?</span>
                 </h1>
-                <p className="mt-8 max-w-2xl text-lg text-white/56 leading-8">
+                <p className="mt-8 max-w-2xl text-lg leading-8 text-white/56">
                     Send a correction for an incorrect year, disputed placement, missing title, or
                     anything else that could make the archive better.
                 </p>

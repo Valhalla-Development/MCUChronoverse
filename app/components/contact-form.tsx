@@ -1,15 +1,8 @@
 "use client";
 
 import Image from "next/image";
-import {
-    type ChangeEvent,
-    type FormEvent,
-    type MouseEvent,
-    useCallback,
-    useEffect,
-    useRef,
-    useState,
-} from "react";
+import type { ChangeEvent, FormEvent, MouseEvent } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import type { ContentType } from "../data/types";
 import { resetContactTurnstile, TurnstileWidget } from "./turnstile-widget";
 import { UiIcon } from "./ui-icon";
@@ -207,7 +200,7 @@ export function ContactForm({ entries, turnstileSiteKey }: ContactFormProps) {
         <form className="grid gap-6" onSubmit={handleFormSubmit}>
             <div className="grid gap-4">
                 <label className="grid gap-2">
-                    <span className="font-mono text-[0.7rem] text-white/45 uppercase tracking-[0.16em]">
+                    <span className="font-mono text-[0.7rem] tracking-[0.16em] text-white/45 uppercase">
                         What needs attention?
                     </span>
                     <select
@@ -231,7 +224,7 @@ export function ContactForm({ entries, turnstileSiteKey }: ContactFormProps) {
                     className={`relative grid gap-2 transition-opacity ${entryRequired ? "opacity-100" : "opacity-35"}`}
                     ref={entryPickerRef}
                 >
-                    <span className="font-mono text-[0.7rem] text-white/45 uppercase tracking-[0.16em]">
+                    <span className="font-mono text-[0.7rem] tracking-[0.16em] text-white/45 uppercase">
                         Timeline entry
                     </span>
                     <button
@@ -268,7 +261,7 @@ export function ContactForm({ entries, turnstileSiteKey }: ContactFormProps) {
                         </span>
                     </button>
                     {entryError ? (
-                        <p className="font-mono text-[#ff8a6a] text-[0.7rem] uppercase tracking-widest">
+                        <p className="font-mono text-[0.7rem] tracking-widest text-[#ff8a6a] uppercase">
                             Select the timeline entry this report is about.
                         </p>
                     ) : null}
@@ -324,11 +317,11 @@ export function ContactForm({ entries, turnstileSiteKey }: ContactFormProps) {
             </div>
 
             <label className="grid gap-2">
-                <span className="font-mono text-[0.7rem] text-white/45 uppercase tracking-[0.16em]">
+                <span className="font-mono text-[0.7rem] tracking-[0.16em] text-white/45 uppercase">
                     What is currently wrong?
                 </span>
                 <textarea
-                    className="focus-ring min-h-36 resize-y border border-white/10 bg-black/25 px-4 py-3 text-sm text-white leading-6 placeholder:text-white/22"
+                    className="focus-ring min-h-36 resize-y border border-white/10 bg-black/25 px-4 py-3 text-sm leading-6 text-white placeholder:text-white/22"
                     maxLength={2000}
                     name="problem"
                     placeholder="Tell us what the archive currently shows and why it appears incorrect."
@@ -337,11 +330,11 @@ export function ContactForm({ entries, turnstileSiteKey }: ContactFormProps) {
             </label>
 
             <label className="grid gap-2">
-                <span className="font-mono text-[0.7rem] text-white/45 uppercase tracking-[0.16em]">
+                <span className="font-mono text-[0.7rem] tracking-[0.16em] text-white/45 uppercase">
                     What should it be?
                 </span>
                 <textarea
-                    className="focus-ring min-h-36 resize-y border border-white/10 bg-black/25 px-4 py-3 text-sm text-white leading-6 placeholder:text-white/22"
+                    className="focus-ring min-h-36 resize-y border border-white/10 bg-black/25 px-4 py-3 text-sm leading-6 text-white placeholder:text-white/22"
                     maxLength={2000}
                     name="correction"
                     placeholder="Give the corrected information or explain your suggested improvement."
@@ -350,7 +343,7 @@ export function ContactForm({ entries, turnstileSiteKey }: ContactFormProps) {
             </label>
 
             <label className="grid gap-2">
-                <span className="font-mono text-[0.7rem] text-white/45 uppercase tracking-[0.16em]">
+                <span className="font-mono text-[0.7rem] tracking-[0.16em] text-white/45 uppercase">
                     Supporting source <span className="text-white/20">Optional</span>
                 </span>
                 <input
@@ -363,11 +356,11 @@ export function ContactForm({ entries, turnstileSiteKey }: ContactFormProps) {
             </label>
 
             <label className="grid gap-2">
-                <span className="font-mono text-[0.7rem] text-white/45 uppercase tracking-[0.16em]">
+                <span className="font-mono text-[0.7rem] tracking-[0.16em] text-white/45 uppercase">
                     Additional context <span className="text-white/20">Optional</span>
                 </span>
                 <textarea
-                    className="focus-ring min-h-24 resize-y border border-white/10 bg-black/25 px-4 py-3 text-sm text-white leading-6 placeholder:text-white/22"
+                    className="focus-ring min-h-24 resize-y border border-white/10 bg-black/25 px-4 py-3 text-sm leading-6 text-white placeholder:text-white/22"
                     maxLength={1000}
                     name="context"
                     placeholder="Anything else that would help us review the suggestion."
@@ -376,23 +369,23 @@ export function ContactForm({ entries, turnstileSiteKey }: ContactFormProps) {
 
             <div className="contact-verification">
                 <div>
-                    <p className="font-mono text-[0.7rem] text-white/45 uppercase tracking-[0.16em]">
+                    <p className="font-mono text-[0.7rem] tracking-[0.16em] text-white/45 uppercase">
                         Spam protection
                     </p>
-                    <p className="mt-1 text-white/30 text-xs leading-5">
+                    <p className="mt-1 text-xs leading-5 text-white/30">
                         A quick privacy-friendly check keeps automated reports out of the archive.
                     </p>
                 </div>
                 <TurnstileWidget siteKey={turnstileSiteKey} />
             </div>
 
-            <div className="flex flex-col gap-4 border-white/10 border-t pt-6 sm:flex-row sm:items-center sm:justify-between">
-                <p className="max-w-md text-white/32 text-xs leading-5">
+            <div className="flex flex-col gap-4 border-t border-white/10 pt-6 sm:flex-row sm:items-center sm:justify-between">
+                <p className="max-w-md text-xs leading-5 text-white/32">
                     Your suggestion becomes a public GitHub issue for review. No GitHub account is
                     needed.
                 </p>
                 <button
-                    className="focus-ring inline-flex items-center justify-center gap-3 border border-[#ff9b4a]/45 bg-[#ff8a3d]/10 px-5 py-3 font-mono text-[#ffad55] text-xs uppercase tracking-[0.14em] transition-colors hover:border-[#ff9b4a]/80 hover:bg-[#ff8a3d]/16 disabled:cursor-wait disabled:opacity-50"
+                    className="focus-ring inline-flex items-center justify-center gap-3 border border-[#ff9b4a]/45 bg-[#ff8a3d]/10 px-5 py-3 font-mono text-xs tracking-[0.14em] text-[#ffad55] uppercase transition-colors hover:border-[#ff9b4a]/80 hover:bg-[#ff8a3d]/16 disabled:cursor-wait disabled:opacity-50"
                     disabled={submitting}
                     type="submit"
                 >

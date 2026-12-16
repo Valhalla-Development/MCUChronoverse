@@ -1,4 +1,5 @@
-import { type NextRequest, NextResponse } from "next/server";
+import type { NextRequest } from "next/server";
+import { NextResponse } from "next/server";
 import { log } from "../../lib/console";
 import { siteOrigin } from "../../lib/site-origin";
 import { resolveAuthRedirect } from "../../lib/supabase/auth-redirect";

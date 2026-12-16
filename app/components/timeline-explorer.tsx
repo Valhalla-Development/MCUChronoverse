@@ -4,22 +4,17 @@ import { AnimatePresence, LayoutGroup, motion } from "motion/react";
 import dynamic from "next/dynamic";
 import Image from "next/image";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
-import {
-    type ChangeEvent,
-    type MouseEvent,
-    useCallback,
-    useEffect,
-    useMemo,
-    useRef,
-    useState,
-} from "react";
-import {
-    type ContentType,
-    contentTypeLabels,
-    contentTypes,
-    type TimelineEntry,
-} from "../data/types";
+import type { ChangeEvent, MouseEvent } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import type { ContentType, TimelineEntry } from "../data/types";
+import { contentTypeLabels, contentTypes } from "../data/types";
 import { useWatchProgress } from "../hooks/use-watch-progress";
+import type {
+    TimelineFilters,
+    TimelineOrder,
+    TimelinePhaseFilter,
+    TimelineUniverseFilter,
+} from "../lib/timeline";
 import {
     emptyTimelineFilters,
     filterTimeline,
@@ -27,10 +22,6 @@ import {
     parseTimelineFilters,
     phaseFilters,
     serializeTimelineFilters,
-    type TimelineFilters,
-    type TimelineOrder,
-    type TimelinePhaseFilter,
-    type TimelineUniverseFilter,
     timelineOrders,
     universeFilters,
 } from "../lib/timeline";
@@ -43,7 +34,7 @@ const TimelineOrbit = dynamic(
     {
         loading: () => (
             <div className="grid h-full place-items-center bg-black">
-                <p className="font-mono text-[0.7rem] text-white/35 uppercase tracking-[0.2em]">
+                <p className="font-mono text-[0.7rem] tracking-[0.2em] text-white/35 uppercase">
                     Opening temporal archive
                 </p>
             </div>
@@ -742,7 +733,7 @@ export function TimelineExplorer({ entries }: TimelineExplorerProps) {
         const firstUnwatchedIndex = visibleEntries.findIndex(
             (entry) => isWatchable(entry) && !watchedSlugs.includes(entry.slug)
         );
-        const resetIndex = firstUnwatchedIndex >= 0 ? firstUnwatchedIndex : 0;
+        const resetIndex = Math.max(firstUnwatchedIndex, 0);
         setTimelineIndex(resetIndex);
         setFocusRequest((current) => ({ index: resetIndex, key: current.key + 1 }));
     }, [visibleEntries, watchProgressLoaded]);
@@ -750,7 +741,7 @@ export function TimelineExplorer({ entries }: TimelineExplorerProps) {
     return (
         <LayoutGroup id="timeline-entry-expansion">
             <main
-                className="relative h-dvh min-h-128 overflow-hidden bg-black text-ink"
+                className="text-ink relative h-dvh min-h-128 overflow-hidden bg-black"
                 onPointerDown={handleOutsidePointerDown}
             >
                 <div className="absolute inset-0 isolate z-0">
@@ -770,15 +761,15 @@ export function TimelineExplorer({ entries }: TimelineExplorerProps) {
 
                 <header className="absolute top-5 left-5 z-80 sm:top-7 sm:left-7">
                     <div className="flex items-center gap-3">
-                        <span className="grid size-10 place-items-center border border-[#ff9b4a]/60 bg-black/45 font-mono font-semibold text-[#ffb260] text-xs shadow-[0_0_30px_rgb(255_112_35/12%)] backdrop-blur-xl">
+                        <span className="grid size-10 place-items-center border border-[#ff9b4a]/60 bg-black/45 font-mono text-xs font-semibold text-[#ffb260] shadow-[0_0_30px_rgb(255_112_35/12%)] backdrop-blur-xl">
                             616
                         </span>
                         <div>
-                            <h1 className="font-semibold text-sm uppercase tracking-[0.22em]">
+                            <h1 className="text-sm font-semibold tracking-[0.22em] uppercase">
                                 MCU <span className="text-white/42">Chronoverse</span>
                                 <span className="sr-only"> chronological timeline</span>
                             </h1>
-                            <nav className="mt-1 flex items-center gap-2 font-mono text-[0.7rem] text-white/30 uppercase tracking-[0.15em]">
+                            <nav className="mt-1 flex items-center gap-2 font-mono text-[0.7rem] tracking-[0.15em] text-white/30 uppercase">
                                 <a
                                     className="focus-ring transition-colors hover:text-white/65"
                                     href="/about"
@@ -1011,10 +1002,10 @@ export function TimelineExplorer({ entries }: TimelineExplorerProps) {
                     className="timeline-dock absolute bottom-5 left-1/2 z-80 w-[min(34rem,calc(100%-3rem))] -translate-x-1/2 sm:bottom-7"
                 >
                     <div className="flex items-end justify-between gap-4">
-                        <p className="truncate font-semibold text-sm text-white/78 tracking-[-0.02em]">
+                        <p className="truncate text-sm font-semibold tracking-[-0.02em] text-white/78">
                             {activeEntry?.title ?? "No matching events"}
                         </p>
-                        <p className="shrink-0 font-mono text-[0.7rem] text-white/35 uppercase tracking-[0.13em]">
+                        <p className="shrink-0 font-mono text-[0.7rem] tracking-[0.13em] text-white/35 uppercase">
                             {visibleEntries.length === 0
                                 ? "No events"
                                 : `${String(safeTimelineIndex + 1).padStart(2, "0")} / ${String(visibleEntries.length).padStart(2, "0")}`}
@@ -1077,7 +1068,7 @@ export function TimelineExplorer({ entries }: TimelineExplorerProps) {
                             <UiIcon name="chevron-right" />
                         </button>
                     </div>
-                    <div className="mt-2 flex items-center justify-between font-mono text-[0.7rem] text-white/28 uppercase tracking-[0.14em]">
+                    <div className="mt-2 flex items-center justify-between font-mono text-[0.7rem] tracking-[0.14em] text-white/28 uppercase">
                         <span>{activeEntry?.placement ?? "Origin"}</span>
                         <span className="text-[#ffb05e]/65">Drag to travel</span>
                         <span>{nextEntry?.placement ?? "Destination"}</span>

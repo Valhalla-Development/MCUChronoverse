@@ -9,12 +9,12 @@ import {
     readRemoteWatchProgress,
     setRemoteWatchStatus,
 } from "../lib/supabase/watch-progress";
+import type { WatchProgressStore } from "../lib/watch-progress-storage";
 import {
     LEGACY_WATCHED_STORAGE_KEY,
     parseWatchProgressStore,
     readScopedProgress,
     WATCH_PROGRESS_STORAGE_KEY,
-    type WatchProgressStore,
     writeScopedProgress,
 } from "../lib/watch-progress-storage";
 
