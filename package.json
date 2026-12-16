@@ -38,7 +38,7 @@
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
     "@types/three": "^0.187.0",
-    "@valhalladev/movier": "^4.2.1",
+    "@valhalladev/movier": "^4.2.2",
     "tailwindcss": "^4.3.5",
     "typescript": "^7.0.2",
     "ultracite": "^7.12.4"
