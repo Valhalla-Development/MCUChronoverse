@@ -1823,6 +1823,7 @@ a {
 
 .timeline-filter-heading {
   display: flex;
+  flex-wrap: wrap;
   gap: 1rem;
   align-items: flex-start;
   justify-content: space-between;
@@ -2542,5 +2543,53 @@ a {
     transition-duration: 0.01ms !important;
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
+  }
+}
+
+.timeline-filter-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  align-items: center;
+  margin-left: auto;
+}
+
+.timeline-filter-remember {
+  white-space: nowrap;
+}
+
+.timeline-filter-remember-indicator {
+  display: grid;
+  flex: 0 0 auto;
+  place-items: center;
+  width: 0.85rem;
+  height: 0.85rem;
+  font-size: 0.55rem;
+  color: transparent;
+  border: 1px solid rgb(255 173 85 / 30%);
+  border-radius: 50%;
+  transition:
+    color 180ms ease,
+    background-color 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.timeline-filter-remember[aria-checked="true"] {
+  color: #fff0d2;
+  background: rgb(255 149 69 / 9%);
+  border-color: rgb(255 173 85 / 38%);
+}
+
+.timeline-filter-remember[aria-checked="true"]
+  .timeline-filter-remember-indicator {
+  color: #17100a;
+  background: #ffad55;
+  border-color: #ffad55;
+  box-shadow: 0 0 8px rgb(255 138 61 / 28%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .timeline-filter-remember-indicator {
+    transition: none;
   }
 }

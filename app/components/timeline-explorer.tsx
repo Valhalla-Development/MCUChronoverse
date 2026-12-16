@@ -75,6 +75,8 @@ function isTimelineUniverseFilter(value: string | undefined): value is TimelineU
     return universeFilters.some((filter) => filter.value === value);
 }
 
+const savedFiltersKey = "mcu-chronoverse:remembered-filters";
+
 const contentTypeNames: Record<ContentType, string> = {
     film: "Film",
     "one-shot": "One-Shot",
@@ -389,6 +391,38 @@ function TimelineDetail({ entry, onClose, onToggleWatched, order, watched }: Tim
     );
 }
 
+function RememberFiltersToggle({
+    enabled,
+    onToggle,
+    storageError,
+}: {
+    enabled: boolean;
+    onToggle: () => void;
+    storageError: boolean;
+}) {
+    return (
+        <button
+            aria-checked={enabled}
+            aria-label="Save filters"
+            className="focus-ring timeline-filter-reset timeline-filter-remember"
+            onClick={onToggle}
+            role="switch"
+            title={storageError ? "Browser storage is unavailable." : undefined}
+            type="button"
+        >
+            Save filters
+            <span aria-hidden="true" className="timeline-filter-remember-indicator">
+                ✓
+            </span>
+            {storageError ? (
+                <span className="sr-only" role="status">
+                    Browser storage is unavailable.
+                </span>
+            ) : null}
+        </button>
+    );
+}
+
 export function TimelineExplorer({ entries }: TimelineExplorerProps) {
     const router = useRouter();
     const pathname = usePathname();
@@ -397,6 +431,10 @@ export function TimelineExplorer({ entries }: TimelineExplorerProps) {
     const [filters, setFilters] = useState<TimelineFilters>(() =>
         parseTimelineFilters(searchParams)
     );
+    const [rememberFilters, setRememberFilters] = useState(false);
+    const [filterStorageError, setFilterStorageError] = useState(false);
+    const filtersInitialized = useRef<boolean>(false);
+    const rememberFiltersRef = useRef<boolean>(false);
     const [filtersOpen, setFiltersOpen] = useState(false);
     const [watchlistOpen, setWatchlistOpen] = useState(false);
     const [timelineIndex, setTimelineIndex] = useState(0);
@@ -420,8 +458,57 @@ export function TimelineExplorer({ entries }: TimelineExplorerProps) {
     const pendingWatchTimeout = useRef<ReturnType<typeof setTimeout> | null>(null);
 
     useEffect(() => {
-        setFilters(parseTimelineFilters(new URLSearchParams(searchString)));
-    }, [searchString]);
+        const params = new URLSearchParams(searchString);
+        let nextFilters = parseTimelineFilters(params);
+        try {
+            if (!filtersInitialized.current) {
+                filtersInitialized.current = true;
+                const saved = window.localStorage.getItem(savedFiltersKey);
+                rememberFiltersRef.current = saved !== null;
+                setRememberFilters(saved !== null);
+                // Explicit filters in a shared link take precedence over this browser's saved view.
+                const hasLinkFilters = ["order", "q", "types", "phases", "universes"].some((key) =>
+                    params.has(key)
+                );
+                if (saved !== null && !hasLinkFilters) {
+                    nextFilters = parseTimelineFilters(new URLSearchParams(saved));
+                    for (const [key, value] of serializeTimelineFilters(nextFilters)) {
+                        params.set(key, value);
+                    }
+                    const query = params.toString();
+                    router.replace(query ? `${pathname}?${query}` : pathname, { scroll: false });
+                }
+            }
+            if (rememberFiltersRef.current) {
+                window.localStorage.setItem(
+                    savedFiltersKey,
+                    serializeTimelineFilters(nextFilters).toString()
+                );
+            }
+        } catch {
+            setFilterStorageError(true);
+        }
+        setFilters(nextFilters);
+    }, [pathname, router, searchString]);
+
+    const toggleRememberFilters = useCallback(() => {
+        const enabled = !rememberFilters;
+        try {
+            if (enabled) {
+                window.localStorage.setItem(
+                    savedFiltersKey,
+                    serializeTimelineFilters(filters).toString()
+                );
+            } else {
+                window.localStorage.removeItem(savedFiltersKey);
+            }
+            rememberFiltersRef.current = enabled;
+            setRememberFilters(enabled);
+            setFilterStorageError(false);
+        } catch {
+            setFilterStorageError(true);
+        }
+    }, [filters, rememberFilters]);
 
     useEffect(() => {
         const handleEscape = (event: KeyboardEvent) => {
@@ -864,16 +951,23 @@ export function TimelineExplorer({ entries }: TimelineExplorerProps) {
                                             visible
                                         </strong>
                                     </div>
-                                    {activeFilterCount > 0 ? (
-                                        <button
-                                            className="focus-ring timeline-filter-reset"
-                                            onClick={resetFilters}
-                                            type="button"
-                                        >
-                                            <UiIcon name="reset" />
-                                            Reset
-                                        </button>
-                                    ) : null}
+                                    <span className="timeline-filter-actions">
+                                        <RememberFiltersToggle
+                                            enabled={rememberFilters}
+                                            onToggle={toggleRememberFilters}
+                                            storageError={filterStorageError}
+                                        />
+                                        {activeFilterCount > 0 ? (
+                                            <button
+                                                className="focus-ring timeline-filter-reset"
+                                                onClick={resetFilters}
+                                                type="button"
+                                            >
+                                                <UiIcon name="reset" />
+                                                Reset
+                                            </button>
+                                        ) : null}
+                                    </span>
                                 </div>
 
                                 <label className="timeline-filter-search">
