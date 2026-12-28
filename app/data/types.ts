@@ -55,6 +55,8 @@ export interface TimelineEntry {
     releaseDate: string;
     runtime: string;
     saga: Saga;
+    /** Provider season within a shared IMDb series, including serialised shorts. */
+    season?: number;
     slug: string;
     status: ContentStatus;
     timelineRole?: "shared" | "junction";

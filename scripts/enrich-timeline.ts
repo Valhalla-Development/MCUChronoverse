@@ -60,7 +60,9 @@ const writeCache = async (nextCache: MetadataCache) => {
 
 const selectTitleData = (title: ITitle): Omit<CachedTitle, "traktUrl"> => ({
     description: title.plot,
-    genres: title.genres,
+    genres: title.genres.map((genre) =>
+        genre === "sciFi" ? "Science Fiction" : genre.charAt(0).toUpperCase() + genre.slice(1)
+    ),
     imdbUrl: title.mainSource.sourceUrl,
     posterUrl: title.posterImage.url,
     rating: title.mainRate.rate,
@@ -81,23 +83,21 @@ const requestTrakt = async (path: string, imdbId: string): Promise<unknown> => {
     return response.json();
 };
 
-const lookupTrakt = async (imdbUrl: string, season: number | undefined) => {
+const lookupTrakt = async (imdbUrl: string, type: "movie" | "show", season: number | undefined) => {
     const imdbId = imdbUrl.match(imdbIdPattern)?.[0];
     if (!imdbId) {
         throw new Error(`Cannot look up Trakt URL without a valid IMDb URL: ${imdbUrl}`);
     }
 
     const results = (await requestTrakt(`search/imdb/${imdbId}`, imdbId)) as TraktSearchResult[];
-    const matches = results.filter(
-        (item) => item.movie?.ids.imdb === imdbId || item.show?.ids.imdb === imdbId
-    );
-    const [result] = matches;
-    const ids = result?.movie?.ids ?? result?.show?.ids;
-    if (matches.length !== 1 || !ids?.slug || (season && !result.show)) {
-        throw new Error(`Trakt did not return a unique matching title for ${imdbId}`);
+    // Some IMDb IDs (including Daredevil) appear as both a movie and a show.
+    const matches = results.filter((item) => item[type]?.ids.imdb === imdbId);
+    const ids = matches[0]?.[type]?.ids;
+    if (matches.length !== 1 || !ids?.slug) {
+        throw new Error(`Trakt did not return a unique matching ${type} for ${imdbId}`);
     }
 
-    const url = `https://app.trakt.tv/${result.movie ? "movies" : "shows"}/${ids.slug}`;
+    const url = `https://app.trakt.tv/${type === "movie" ? "movies" : "shows"}/${ids.slug}`;
     if (!season) {
         return { traktUrl: url };
     }
@@ -192,11 +192,12 @@ for (const entry of curatedChronology) {
                 ? // biome-ignore lint/performance/noAwaitInLoops: Provider lookups are sequential and rate-limited.
                   await fetchSeededMovieMetadata(entry.imdbUrl, token, entry.status)
                 : selectTitleData(await lookupTitle(entry.title, entry.releaseDate, entry.imdbUrl));
-        const season = entry.title.match(seasonSuffix)?.[0].split(/\s+/u).at(-1);
+        const { season } = entry;
         // biome-ignore lint/performance/noAwaitInLoops: Trakt lookups share the sequential rate limit.
         const links = await lookupTrakt(
             metadata.imdbUrl ?? "",
-            season ? Number(season) : undefined
+            entry.contentType === "series" || season ? "show" : "movie",
+            season
         );
 
         cache[entry.slug] = {
@@ -206,7 +207,7 @@ for (const entry of curatedChronology) {
                 ...metadata,
                 ...links,
                 // Show-wide ratings and runtimes do not describe an unaired season.
-                ...(entry.status === "announced" && season
+                ...(entry.status === "announced" && entry.contentType !== "film"
                     ? { rating: undefined, runtime: "" }
                     : {}),
             },

@@ -1,10 +1,10 @@
 {
   "eyes-of-wakanda": {
-    "fetchedAt": "2026-12-16T21:21:42.491Z",
+    "fetchedAt": "2026-12-28T16:02:21.759Z",
     "requestedTitle": "Eyes of Wakanda",
     "source": {
       "description": "Wakandan warriors who, throughout history, have traveled the world to retrieve dangerous vibranium artifacts.",
-      "genres": ["animation", "action", "adventure", "sciFi"],
+      "genres": ["Animation", "Action", "Adventure", "Science Fiction"],
       "imdbUrl": "https://www.imdb.com/title/tt13968252/",
       "posterUrl": "https://m.media-amazon.com/images/M/MV5BZjhhOTE5ODgtNDFjOS00ZTdlLTgzYjAtNGU1NmM4YzkwYWMxXkEyXkFqcGc@._V1_.jpg",
       "rating": 6.2,
@@ -14,32 +14,32 @@
     "status": "resolved"
   },
   "captain-america-the-first-avenger": {
-    "fetchedAt": "2026-12-16T21:21:43.516Z",
+    "fetchedAt": "2026-12-28T16:02:22.849Z",
     "requestedTitle": "Captain America: The First Avenger",
     "source": {
       "description": "During World War II, Steve Rogers is a sickly man from Brooklyn who's transformed into super-soldier Captain America to aid in the war effort. Rogers must stop the Red Skull – Adolf Hitler's ruthless head of weaponry, and the leader of an organization that intends to use a mysterious device of untold powers for world domination.",
       "genres": ["Action", "Adventure", "Science Fiction"],
       "imdbUrl": "https://www.imdb.com/title/tt0458339/",
       "posterUrl": "https://image.tmdb.org/t/p/w780/vSNxAJTlD0r02V9sPYpOjqDZXUK.jpg",
-      "rating": 7.014,
+      "rating": 7,
       "runtime": "2h 4m",
       "traktUrl": "https://app.trakt.tv/movies/captain-america-the-first-avenger-2011"
     },
     "status": "resolved"
   },
   "agent-carter-one-shot": {
-    "fetchedAt": "2026-12-16T21:21:48.428Z",
+    "fetchedAt": "2026-12-28T16:02:25.804Z",
     "requestedTitle": "Agent Carter",
     "source": {
       "description": "Agent Carter seeks the enigmatic \"Zodiac\" and also battles her misogynistic, bureaucratic boss. Frustrated at being marginalized at work, Peggy Carter goes on an unauthorized solo field mission.",
       "genres": [
-        "short",
-        "action",
-        "adventure",
-        "comedy",
-        "drama",
-        "sciFi",
-        "thriller"
+        "Short",
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Drama",
+        "Science Fiction",
+        "Thriller"
       ],
       "imdbUrl": "https://www.imdb.com/title/tt3067038/",
       "posterUrl": "https://m.media-amazon.com/images/M/MV5BNzVmNmUyZTctM2VlNy00M2QzLWIwZmUtMTcxYjRhYjYzMGYxXkEyXkFqcGc@._V1_.jpg",
@@ -50,11 +50,18 @@
     "status": "resolved"
   },
   "agent-carter": {
-    "fetchedAt": "2026-12-16T21:21:46.530Z",
+    "fetchedAt": "2026-12-28T16:02:24.382Z",
     "requestedTitle": "Marvel's Agent Carter",
     "source": {
       "description": "In 1946, Peggy Carter is relegated to secretarial duties in the Strategic Scientific Reserve (SSR). When Howard Stark is accused of treason, he secretly recruits Peggy to clear his name with the help of his butler, Edwin Jarvis.",
-      "genres": ["action", "adventure", "crime", "drama", "mystery", "sciFi"],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Crime",
+        "Drama",
+        "Mystery",
+        "Science Fiction"
+      ],
       "imdbUrl": "https://www.imdb.com/title/tt3475734/",
       "posterUrl": "https://m.media-amazon.com/images/M/MV5BMzk0MzkxODMwOV5BMl5BanBnXkFtZTgwMjQzODE4NzE@._V1_.jpg",
       "rating": 7.8,
@@ -64,81 +71,81 @@
     "status": "resolved"
   },
   "the-fantastic-four-first-steps": {
-    "fetchedAt": "2026-12-16T21:24:15.037Z",
+    "fetchedAt": "2026-12-28T16:04:36.487Z",
     "requestedTitle": "The Fantastic Four: First Steps",
     "source": {
       "description": "Against the vibrant backdrop of a 1960s-inspired, retro-futuristic world, Marvel's First Family is forced to balance their roles as heroes with the strength of their family bond, while defending Earth from a ravenous space god called Galactus and his enigmatic Herald, Silver Surfer.",
       "genres": ["Science Fiction", "Adventure", "Action"],
       "imdbUrl": "https://www.imdb.com/title/tt10676052/",
       "posterUrl": "https://image.tmdb.org/t/p/w780/nf5qaSEvyYSNeFH0YhSs5EsBLX9.jpg",
-      "rating": 6.917,
+      "rating": 6.912,
       "runtime": "1h 55m",
       "traktUrl": "https://app.trakt.tv/movies/the-fantastic-4-first-steps-2025"
     },
     "status": "resolved"
   },
   "captain-marvel": {
-    "fetchedAt": "2026-12-16T21:21:49.518Z",
+    "fetchedAt": "2026-12-28T16:02:26.796Z",
     "requestedTitle": "Captain Marvel",
     "source": {
       "description": "The story follows Carol Danvers as she becomes one of the universe’s most powerful heroes when Earth is caught in the middle of a galactic war between two alien races. Set in the 1990s, Captain Marvel is an all-new adventure from a previously unseen period in the history of the Marvel Cinematic Universe.",
       "genres": ["Action", "Adventure", "Science Fiction"],
       "imdbUrl": "https://www.imdb.com/title/tt4154664/",
       "posterUrl": "https://image.tmdb.org/t/p/w780/AtsgWhDnHTq68L0lLsUrCnM7TjG.jpg",
-      "rating": 6.76,
+      "rating": 6.758,
       "runtime": "2h 4m",
       "traktUrl": "https://app.trakt.tv/movies/captain-marvel-2019"
     },
     "status": "resolved"
   },
   "iron-man": {
-    "fetchedAt": "2026-12-16T21:21:50.521Z",
+    "fetchedAt": "2026-12-28T16:02:27.786Z",
     "requestedTitle": "Iron Man",
     "source": {
       "description": "After being held captive in an Afghan cave, billionaire engineer Tony Stark creates a unique weaponized suit of armor to fight evil.",
       "genres": ["Action", "Science Fiction", "Adventure"],
       "imdbUrl": "https://www.imdb.com/title/tt0371746/",
       "posterUrl": "https://image.tmdb.org/t/p/w780/78lPtwv72eTNqFW9COBYI0dWDJa.jpg",
-      "rating": 7.669,
+      "rating": 7.67,
       "runtime": "2h 6m",
       "traktUrl": "https://app.trakt.tv/movies/iron-man-2008"
     },
     "status": "resolved"
   },
   "iron-man-2": {
-    "fetchedAt": "2026-12-16T21:21:51.500Z",
+    "fetchedAt": "2026-12-28T16:02:28.798Z",
     "requestedTitle": "Iron Man 2",
     "source": {
       "description": "With the world now aware of his dual life as the armored superhero Iron Man, billionaire inventor Tony Stark faces pressure from the government, the press and the public to share his technology with the military. Unwilling to let go of his invention, Stark, with Pepper Potts and James 'Rhodey' Rhodes at his side, must forge new alliances – and confront powerful enemies.",
       "genres": ["Adventure", "Action", "Science Fiction"],
       "imdbUrl": "https://www.imdb.com/title/tt1228705/",
       "posterUrl": "https://image.tmdb.org/t/p/w780/6WBeq4fCfn7AN0o21W9qNcRF2l9.jpg",
-      "rating": 6.856,
+      "rating": 6.855,
       "runtime": "2h 4m",
       "traktUrl": "https://app.trakt.tv/movies/iron-man-2-2010"
     },
     "status": "resolved"
   },
   "the-incredible-hulk": {
-    "fetchedAt": "2026-12-16T21:21:52.426Z",
+    "fetchedAt": "2026-12-28T16:02:29.853Z",
     "requestedTitle": "The Incredible Hulk",
     "source": {
       "description": "Scientist Bruce Banner scours the planet for an antidote to the unbridled force of rage within him: the Hulk. But when the military masterminds who dream of exploiting his powers force him back to civilization, he finds himself coming face to face with a new, deadly foe.",
       "genres": ["Science Fiction", "Action", "Adventure"],
       "imdbUrl": "https://www.imdb.com/title/tt0800080/",
       "posterUrl": "https://image.tmdb.org/t/p/w780/gKzYx79y0AQTL4UAk1cBQJ3nvrm.jpg",
-      "rating": 6.267,
+      "rating": 6.265,
       "runtime": "1h 54m",
       "traktUrl": "https://app.trakt.tv/movies/the-incredible-hulk-2008"
     },
     "status": "resolved"
   },
   "a-funny-thing-happened-on-the-way-to-thors-hammer": {
-    "fetchedAt": "2026-12-16T21:21:54.297Z",
+    "fetchedAt": "2026-12-28T16:02:31.380Z",
     "requestedTitle": "A Funny Thing Happened on the Way to Thor's Hammer",
     "source": {
       "description": "Agent Coulson stops at a convenience store and deals with a coincidental robbery during his visit.",
-      "genres": ["short", "action", "adventure", "comedy"],
+      "genres": ["Short", "Action", "Adventure", "Comedy"],
       "imdbUrl": "https://www.imdb.com/title/tt2011109/",
       "posterUrl": "https://m.media-amazon.com/images/M/MV5BNGQ4MmMxOTAtZDY5Yi00YjBmLThiMGEtYzc0MDA1YzI2NzI5XkEyXkFqcGc@._V1_.jpg",
       "rating": 7,
@@ -148,25 +155,25 @@
     "status": "resolved"
   },
   "thor": {
-    "fetchedAt": "2026-12-16T21:21:55.211Z",
+    "fetchedAt": "2026-12-28T16:02:32.479Z",
     "requestedTitle": "Thor",
     "source": {
       "description": "Against his father Odin's will, The Mighty Thor - a powerful but arrogant warrior god - recklessly reignites an ancient war. Thor is cast down to Earth and forced to live among humans as punishment. Once here, Thor learns what it takes to be a true hero when the most dangerous villain of his world sends the darkest forces of Asgard to invade Earth.",
       "genres": ["Adventure", "Fantasy", "Action"],
       "imdbUrl": "https://www.imdb.com/title/tt0800369/",
       "posterUrl": "https://image.tmdb.org/t/p/w780/prSfAi1xGrhLQNxVSUFh61xQ4Qy.jpg",
-      "rating": 6.772,
+      "rating": 6.8,
       "runtime": "1h 55m",
       "traktUrl": "https://app.trakt.tv/movies/thor-2011"
     },
     "status": "resolved"
   },
   "the-consultant": {
-    "fetchedAt": "2026-12-16T21:21:57.032Z",
+    "fetchedAt": "2026-12-28T16:02:34.015Z",
     "requestedTitle": "The Consultant",
     "source": {
       "description": "Agents Coulson and Sitwell plan to derail General Thaddeus \"Thunderbolt\" Ross from interfering with S.H.I.E.L.D. affairs with a very special person.",
-      "genres": ["short", "comedy", "drama", "sciFi"],
+      "genres": ["Short", "Comedy", "Drama", "Science Fiction"],
       "imdbUrl": "https://www.imdb.com/title/tt2011118/",
       "posterUrl": "https://m.media-amazon.com/images/M/MV5BZGMxYzBkMTEtZDljYi00YjM2LTgxMTMtNjFiOWQwMTg0NjhmXkEyXkFqcGc@._V1_.jpg",
       "rating": 6.3,
@@ -176,25 +183,32 @@
     "status": "resolved"
   },
   "the-avengers": {
-    "fetchedAt": "2026-12-16T21:21:57.964Z",
+    "fetchedAt": "2026-12-28T16:02:35.094Z",
     "requestedTitle": "The Avengers",
     "source": {
       "description": "When an unexpected enemy emerges and threatens global safety and security, Nick Fury, director of the international peacekeeping agency known as S.H.I.E.L.D., finds himself in need of a team to pull the world back from the brink of disaster. Spanning the globe, a daring recruitment effort begins!",
       "genres": ["Science Fiction", "Action", "Adventure"],
       "imdbUrl": "https://www.imdb.com/title/tt0848228/",
       "posterUrl": "https://image.tmdb.org/t/p/w780/RYMX2wcKCBAr24UyPD7xwmjaTn.jpg",
-      "rating": 8.088,
+      "rating": 8.09,
       "runtime": "2h 23m",
       "traktUrl": "https://app.trakt.tv/movies/the-avengers-2012"
     },
     "status": "resolved"
   },
   "item-47": {
-    "fetchedAt": "2026-12-16T21:22:00.013Z",
+    "fetchedAt": "2026-12-28T16:02:36.437Z",
     "requestedTitle": "Item 47",
     "source": {
       "description": "S.H.I.E.L.D. agent Sitwell is assigned to recover an abandoned Chitauri weapon being used by a young couple robbing a bank.",
-      "genres": ["short", "action", "adventure", "crime", "drama", "sciFi"],
+      "genres": [
+        "Short",
+        "Action",
+        "Adventure",
+        "Crime",
+        "Drama",
+        "Science Fiction"
+      ],
       "imdbUrl": "https://www.imdb.com/title/tt2247732/",
       "posterUrl": "https://m.media-amazon.com/images/M/MV5BMTI2NDI2MzgtNTMzNi00MmEyLWE0ZDYtZmQ2NjJjMjUyYzMzXkEyXkFqcGc@._V1_.jpg",
       "rating": 6.6,
@@ -204,25 +218,25 @@
     "status": "resolved"
   },
   "iron-man-3": {
-    "fetchedAt": "2026-12-16T21:22:01.883Z",
+    "fetchedAt": "2026-12-28T16:02:38.528Z",
     "requestedTitle": "Iron Man 3",
     "source": {
       "description": "Plagued with worry and insomnia since saving New York from destruction, Tony Stark, now, is more dependent on the suits that give him his Iron Man persona—so much so that every aspect of his life is affected, including his relationship with Pepper. After a malevolent enemy known as the Mandarin reduces his personal world to rubble, Tony must rely solely on instinct and ingenuity to avenge his losses and protect the people he loves, as he begins an odyssey of rebuilding and retribution.",
       "genres": ["Action", "Adventure", "Science Fiction"],
       "imdbUrl": "https://www.imdb.com/title/tt1300854/",
       "posterUrl": "https://image.tmdb.org/t/p/w780/qhPtAc1TKbMPqNvcdXSOn9Bn7hZ.jpg",
-      "rating": 6.933,
+      "rating": 6.9,
       "runtime": "2h 10m",
       "traktUrl": "https://app.trakt.tv/movies/iron-man-3-2013"
     },
     "status": "resolved"
   },
   "all-hail-the-king": {
-    "fetchedAt": "2026-12-16T21:22:03.721Z",
+    "fetchedAt": "2026-12-28T16:02:40.101Z",
     "requestedTitle": "All Hail the King",
     "source": {
       "description": "A documentary filmmaker interviews the now-famous Trevor Slattery from behind bars.",
-      "genres": ["short", "comedy", "drama", "thriller"],
+      "genres": ["Short", "Comedy", "Drama", "Thriller"],
       "imdbUrl": "https://www.imdb.com/title/tt3438640/",
       "posterUrl": "https://m.media-amazon.com/images/M/MV5BNDBiYzBhMTktMTM1Mi00NGE1LTg3NTUtZTNhYzNmYmJkOGJkXkEyXkFqcGc@._V1_.jpg",
       "rating": 7.1,
@@ -232,25 +246,25 @@
     "status": "resolved"
   },
   "thor-the-dark-world": {
-    "fetchedAt": "2026-12-16T21:22:00.970Z",
+    "fetchedAt": "2026-12-28T16:02:37.481Z",
     "requestedTitle": "Thor: The Dark World",
     "source": {
       "description": "Thor fights to restore order across the cosmos… but an ancient race led by the vengeful Malekith returns to plunge the universe back into darkness. Faced with an enemy that even Odin and Asgard cannot withstand, Thor must embark on his most perilous and personal journey yet, one that will reunite him with Jane Foster and force him to sacrifice everything to save us all.",
       "genres": ["Action", "Adventure", "Fantasy"],
       "imdbUrl": "https://www.imdb.com/title/tt1981115/",
       "posterUrl": "https://image.tmdb.org/t/p/w780/wp6OxE4poJ4G7c0U2ZIXasTSMR7.jpg",
-      "rating": 6.5,
+      "rating": 6.502,
       "runtime": "1h 52m",
       "traktUrl": "https://app.trakt.tv/movies/thor-the-dark-world-2013"
     },
     "status": "resolved"
   },
   "the-punisher-one-last-kill": {
-    "fetchedAt": "2026-12-16T21:24:20.526Z",
+    "fetchedAt": "2026-12-28T16:04:40.998Z",
     "requestedTitle": "The Punisher: One Last Kill",
     "source": {
       "description": "Frank Castle retreats from violence after years of loss, but a criminal bounty drags him back into a brutal fight that forces him to confront what remains of his purpose.",
-      "genres": ["action", "adventure", "crime", "drama", "thriller"],
+      "genres": ["Action", "Adventure", "Crime", "Drama", "Thriller"],
       "imdbUrl": "https://www.imdb.com/title/tt36042156/",
       "posterUrl": "https://m.media-amazon.com/images/M/MV5BZGJlZWJhYmYtNjcwOS00OGMxLWJhODMtMGQ5ODQ5MDE0OTFmXkEyXkFqcGc@._V1_.jpg",
       "rating": 7,
@@ -260,35 +274,35 @@
     "status": "resolved"
   },
   "captain-america-the-winter-soldier": {
-    "fetchedAt": "2026-12-16T21:22:04.653Z",
+    "fetchedAt": "2026-12-28T16:02:41.147Z",
     "requestedTitle": "Captain America: The Winter Soldier",
     "source": {
       "description": "After the cataclysmic events in New York with The Avengers, Steve Rogers, aka Captain America is living quietly in Washington, D.C. and trying to adjust to the modern world. But when a S.H.I.E.L.D. colleague comes under attack, Steve becomes embroiled in a web of intrigue that threatens to put the world at risk. Joining forces with the Black Widow, Captain America struggles to expose the ever-widening conspiracy while fighting off professional assassins sent to silence him at every turn. When the full scope of the villainous plot is revealed, Captain America and the Black Widow enlist the help of a new ally, the Falcon. However, they soon find themselves up against an unexpected and formidable enemy—the Winter Soldier.",
       "genres": ["Action", "Adventure", "Science Fiction"],
       "imdbUrl": "https://www.imdb.com/title/tt1843866/",
       "posterUrl": "https://image.tmdb.org/t/p/w780/tVFRpFw3xTedgPGqxW0AOI8Qhh0.jpg",
-      "rating": 7.651,
+      "rating": 7.7,
       "runtime": "2h 16m",
       "traktUrl": "https://app.trakt.tv/movies/captain-america-the-winter-soldier-2014"
     },
     "status": "resolved"
   },
   "guardians-of-the-galaxy": {
-    "fetchedAt": "2026-12-16T21:22:05.554Z",
+    "fetchedAt": "2026-12-28T16:02:42.201Z",
     "requestedTitle": "Guardians of the Galaxy",
     "source": {
       "description": "Light years from Earth, 26 years after being abducted, Peter Quill finds himself the prime target of a manhunt after discovering an orb wanted by Ronan the Accuser.",
       "genres": ["Action", "Science Fiction", "Adventure"],
       "imdbUrl": "https://www.imdb.com/title/tt2015381/",
       "posterUrl": "https://image.tmdb.org/t/p/w780/r7vmZjiyZw9rpJMQJdXpjgiCOk9.jpg",
-      "rating": 7.906,
+      "rating": 7.905,
       "runtime": "2h 1m",
       "traktUrl": "https://app.trakt.tv/movies/guardians-of-the-galaxy-2014"
     },
     "status": "resolved"
   },
   "guardians-of-the-galaxy-vol-2": {
-    "fetchedAt": "2026-12-16T21:22:06.458Z",
+    "fetchedAt": "2026-12-28T16:02:43.245Z",
     "requestedTitle": "Guardians of the Galaxy Vol. 2",
     "source": {
       "description": "The Guardians must fight to keep their newfound family together as they unravel the mysteries of Peter Quill's true parentage.",
@@ -302,51 +316,51 @@
     "status": "resolved"
   },
   "i-am-groot-season-1": {
-    "fetchedAt": "2026-12-16T21:22:08.553Z",
+    "fetchedAt": "2026-12-28T16:02:44.838Z",
     "requestedTitle": "I Am Groot Season 1",
     "source": {
       "description": "A series of shorts featuring the seedling Groot along with several new and unusual characters.",
       "genres": [
-        "animation",
-        "short",
-        "action",
-        "adventure",
-        "comedy",
-        "fantasy",
-        "sciFi"
+        "Animation",
+        "Short",
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Science Fiction"
       ],
       "imdbUrl": "https://www.imdb.com/title/tt13623148/",
-      "posterUrl": "https://m.media-amazon.com/images/M/MV5BMzBlODMyZGQtN2QzOS00MDAzLWFjOGQtMGRjN2JmZWM0NWJkXkEyXkFqcGc@._V1_.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w780/oZmqHnWJVQLOKOibDa34W4iGBZU.jpg",
       "rating": 6.7,
       "runtime": "4m",
-      "traktUrl": "https://app.trakt.tv/shows/i-am-groot"
+      "traktUrl": "https://app.trakt.tv/shows/i-am-groot/seasons/1"
     },
     "status": "resolved"
   },
   "i-am-groot-season-2": {
-    "fetchedAt": "2026-12-16T21:22:09.967Z",
+    "fetchedAt": "2026-12-28T16:02:46.487Z",
     "requestedTitle": "I Am Groot Season 2",
     "source": {
       "description": "A series of shorts featuring the seedling Groot along with several new and unusual characters.",
       "genres": [
-        "animation",
-        "short",
-        "action",
-        "adventure",
-        "comedy",
-        "fantasy",
-        "sciFi"
+        "Animation",
+        "Short",
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Science Fiction"
       ],
       "imdbUrl": "https://www.imdb.com/title/tt13623148/",
-      "posterUrl": "https://m.media-amazon.com/images/M/MV5BMzBlODMyZGQtN2QzOS00MDAzLWFjOGQtMGRjN2JmZWM0NWJkXkEyXkFqcGc@._V1_.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w780/7b4qBnExIjuANVDKWyVN8gVVOXS.jpg",
       "rating": 6.7,
       "runtime": "4m",
-      "traktUrl": "https://app.trakt.tv/shows/i-am-groot"
+      "traktUrl": "https://app.trakt.tv/shows/i-am-groot/seasons/2"
     },
     "status": "resolved"
   },
   "avengers-age-of-ultron": {
-    "fetchedAt": "2026-12-16T21:22:16.692Z",
+    "fetchedAt": "2026-12-28T16:02:51.108Z",
     "requestedTitle": "Avengers: Age of Ultron",
     "source": {
       "description": "When Tony Stark tries to jumpstart a dormant peacekeeping program, things go awry and Earth’s Mightiest Heroes are put to the ultimate test as the fate of the planet hangs in the balance. As the villainous Ultron emerges, it is up to The Avengers to stop him from enacting his terrible plans, and soon uneasy alliances and unexpected action pave the way for an epic and unique global adventure.",
@@ -360,7 +374,7 @@
     "status": "resolved"
   },
   "ant-man": {
-    "fetchedAt": "2026-12-16T21:22:17.599Z",
+    "fetchedAt": "2026-12-28T16:02:52.159Z",
     "requestedTitle": "Ant-Man",
     "source": {
       "description": "Armed with the astonishing ability to shrink in scale but increase in strength, master thief Scott Lang must embrace his inner-hero and help his mentor, Doctor Hank Pym, protect the secret behind his spectacular Ant-Man suit from a new generation of towering threats. Against seemingly insurmountable obstacles, Pym and Lang must plan and pull off a heist that will save the world.",
@@ -374,7 +388,7 @@
     "status": "resolved"
   },
   "captain-america-civil-war": {
-    "fetchedAt": "2026-12-16T21:22:28.487Z",
+    "fetchedAt": "2026-12-28T16:03:00.021Z",
     "requestedTitle": "Captain America: Civil War",
     "source": {
       "description": "Following the events of Age of Ultron, the collective governments of the world pass an act designed to regulate all superhuman activity. This polarizes opinion amongst the Avengers, causing two factions to side with Iron Man or Captain America, which causes an epic battle between former allies.",
@@ -388,109 +402,109 @@
     "status": "resolved"
   },
   "black-widow": {
-    "fetchedAt": "2026-12-16T21:22:29.393Z",
+    "fetchedAt": "2026-12-28T16:03:01.070Z",
     "requestedTitle": "Black Widow",
     "source": {
       "description": "Natasha Romanoff, also known as Black Widow, confronts the darker parts of her ledger when a dangerous conspiracy with ties to her past arises. Pursued by a force that will stop at nothing to bring her down, Natasha must deal with her history as a spy and the broken relationships left in her wake long before she became an Avenger.",
       "genres": ["Action", "Adventure", "Science Fiction"],
       "imdbUrl": "https://www.imdb.com/title/tt3480822/",
-      "posterUrl": "https://image.tmdb.org/t/p/w780/qAZ0pzat24kLdO3o8ejmbLxyOac.jpg",
-      "rating": 7.133,
+      "posterUrl": "https://image.tmdb.org/t/p/w780/ytnhzdwtj0YfC5NVWrrPRGSGZb7.jpg",
+      "rating": 7.13,
       "runtime": "2h 14m",
       "traktUrl": "https://app.trakt.tv/movies/black-widow-2021"
     },
     "status": "resolved"
   },
   "black-panther": {
-    "fetchedAt": "2026-12-16T21:22:30.401Z",
+    "fetchedAt": "2026-12-28T16:03:02.118Z",
     "requestedTitle": "Black Panther",
     "source": {
       "description": "King T'Challa returns home to the reclusive, technologically advanced African nation of Wakanda to serve as his country's new leader. However, T'Challa soon finds that he is challenged for the throne by factions within his own country as well as without. Using powers reserved to Wakandan kings, T'Challa assumes the Black Panther mantle to join with ex-girlfriend Nakia, the queen-mother, his princess-kid sister, members of the Dora Milaje (the Wakandan 'special forces') and an American secret agent, to prevent Wakanda from being dragged into a world war.",
       "genres": ["Action", "Adventure", "Science Fiction"],
       "imdbUrl": "https://www.imdb.com/title/tt1825683/",
       "posterUrl": "https://image.tmdb.org/t/p/w780/uxzzxijgPIY7slzFvMotPv8wjKA.jpg",
-      "rating": 7.357,
+      "rating": 7.355,
       "runtime": "2h 15m",
       "traktUrl": "https://app.trakt.tv/movies/black-panther-2018"
     },
     "status": "resolved"
   },
   "spider-man-homecoming": {
-    "fetchedAt": "2026-12-16T21:22:31.466Z",
+    "fetchedAt": "2026-12-28T16:03:03.167Z",
     "requestedTitle": "Spider-Man: Homecoming",
     "source": {
       "description": "Following the events of Captain America: Civil War, Peter Parker, with the help of his mentor Tony Stark, tries to balance his life as an ordinary high school student in Queens, New York City, with fighting crime as his superhero alter ego Spider-Man as a new threat, the Vulture, emerges.",
       "genres": ["Action", "Adventure", "Science Fiction"],
       "imdbUrl": "https://www.imdb.com/title/tt2250912/",
       "posterUrl": "https://image.tmdb.org/t/p/w780/c24sv2weTHPsmDa7jEMN0m2P3RT.jpg",
-      "rating": 7.333,
+      "rating": 7.331,
       "runtime": "2h 13m",
       "traktUrl": "https://app.trakt.tv/movies/spider-man-homecoming-2017"
     },
     "status": "resolved"
   },
   "doctor-strange": {
-    "fetchedAt": "2026-12-16T21:22:35.047Z",
+    "fetchedAt": "2026-12-28T16:03:06.013Z",
     "requestedTitle": "Doctor Strange",
     "source": {
       "description": "After his career is destroyed, a brilliant but arrogant surgeon gets a new lease on life when a sorcerer takes him under her wing and trains him to defend the world against evil.",
       "genres": ["Fantasy", "Adventure", "Action"],
       "imdbUrl": "https://www.imdb.com/title/tt1211837/",
       "posterUrl": "https://image.tmdb.org/t/p/w780/xf8PbyQcR5ucXErmZNzdKR0s8ya.jpg",
-      "rating": 7.425,
+      "rating": 7.424,
       "runtime": "1h 55m",
       "traktUrl": "https://app.trakt.tv/movies/doctor-strange-2016"
     },
     "status": "resolved"
   },
   "thor-ragnarok": {
-    "fetchedAt": "2026-12-16T21:22:42.757Z",
+    "fetchedAt": "2026-12-28T16:03:14.404Z",
     "requestedTitle": "Thor: Ragnarok",
     "source": {
       "description": "Thor is imprisoned on the other side of the universe and finds himself in a race against time to get back to Asgard to stop Ragnarok, the destruction of his home-world and the end of Asgardian civilization, at the hands of a powerful new threat, the ruthless Hela.",
       "genres": ["Action", "Adventure", "Comedy", "Science Fiction"],
       "imdbUrl": "https://www.imdb.com/title/tt3501632/",
       "posterUrl": "https://image.tmdb.org/t/p/w780/rzRwTcFvttcN1ZpX2xv4j3tSdJu.jpg",
-      "rating": 7.576,
+      "rating": 7.6,
       "runtime": "2h 11m",
       "traktUrl": "https://app.trakt.tv/movies/thor-ragnarok-2017"
     },
     "status": "resolved"
   },
   "avengers-infinity-war": {
-    "fetchedAt": "2026-12-16T21:22:48.024Z",
+    "fetchedAt": "2026-12-28T16:03:20.170Z",
     "requestedTitle": "Avengers: Infinity War",
     "source": {
       "description": "As the Avengers and their allies have continued to protect the world from threats too large for any one hero to handle, a new danger has emerged from the cosmic shadows: Thanos. A despot of intergalactic infamy, his goal is to collect all six Infinity Stones, artifacts of unimaginable power, and use them to inflict his twisted will on all of reality. Everything the Avengers have fought for has led up to this moment - the fate of Earth and existence itself has never been more uncertain.",
       "genres": ["Adventure", "Action", "Science Fiction"],
       "imdbUrl": "https://www.imdb.com/title/tt4154756/",
       "posterUrl": "https://image.tmdb.org/t/p/w780/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
-      "rating": 8.2,
+      "rating": 8.247,
       "runtime": "2h 29m",
       "traktUrl": "https://app.trakt.tv/movies/avengers-infinity-war-2018"
     },
     "status": "resolved"
   },
   "avengers-endgame": {
-    "fetchedAt": "2026-12-16T21:22:48.937Z",
+    "fetchedAt": "2026-12-28T16:03:21.216Z",
     "requestedTitle": "Avengers: Endgame",
     "source": {
       "description": "After the devastating events of Avengers: Infinity War, the universe is in ruins due to the efforts of the Mad Titan, Thanos. With the help of remaining allies, the Avengers must assemble once more in order to undo Thanos' actions and restore order to the universe once and for all, no matter what consequences may be in store.",
       "genres": ["Adventure", "Science Fiction", "Action"],
       "imdbUrl": "https://www.imdb.com/title/tt4154796/",
       "posterUrl": "https://image.tmdb.org/t/p/w780/jtDv3lCnST0fZRvdYFwR5CVwK2x.jpg",
-      "rating": 8.2,
+      "rating": 8.245,
       "runtime": "3h 1m",
       "traktUrl": "https://app.trakt.tv/movies/avengers-endgame-2019"
     },
     "status": "resolved"
   },
   "the-falcon-and-the-winter-soldier": {
-    "fetchedAt": "2026-12-16T21:23:28.893Z",
+    "fetchedAt": "2026-12-28T16:03:58.741Z",
     "requestedTitle": "The Falcon and the Winter Soldier",
     "source": {
       "description": "Following the events of 'Avengers: Endgame,' Sam Wilson/Falcon and Bucky Barnes/Winter Soldier team up in a global adventure that tests their abilities -- and their patience.",
-      "genres": ["action", "adventure", "drama", "sciFi"],
+      "genres": ["Action", "Adventure", "Drama", "Science Fiction"],
       "imdbUrl": "https://www.imdb.com/title/tt9208876/",
       "posterUrl": "https://m.media-amazon.com/images/M/MV5BYmJkOGNlNmEtMmQyOS00YjZiLTgxM2EtNmEzNzUzNTU5ODYwXkEyXkFqcGc@._V1_.jpg",
       "rating": 7.1,
@@ -500,32 +514,32 @@
     "status": "resolved"
   },
   "loki-season-1": {
-    "fetchedAt": "2026-12-16T21:22:52.192Z",
+    "fetchedAt": "2026-12-28T16:03:23.130Z",
     "requestedTitle": "Loki Season 1",
     "source": {
       "description": "The mercurial villain Loki resumes his role as the God of Mischief in a new series that takes place after the events of “Avengers: Endgame.”",
-      "genres": ["action", "adventure", "fantasy", "sciFi"],
+      "genres": ["Action", "Adventure", "Fantasy", "Science Fiction"],
       "imdbUrl": "https://www.imdb.com/title/tt9140554/",
-      "posterUrl": "https://m.media-amazon.com/images/M/MV5BYzA2YjM2ZWQtYTZhMS00OTI3LTlhYzQtZjBiZWZkMDdlNjA5XkEyXkFqcGc@._V1_.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w780/8uVqe9ThcuYVNdh4O0kuijIWMLL.jpg",
       "rating": 8.2,
       "runtime": "50m",
-      "traktUrl": "https://app.trakt.tv/shows/loki"
+      "traktUrl": "https://app.trakt.tv/shows/loki/seasons/1"
     },
     "status": "resolved"
   },
   "wandavision": {
-    "fetchedAt": "2026-12-16T21:23:25.345Z",
+    "fetchedAt": "2026-12-28T16:03:56.194Z",
     "requestedTitle": "WandaVision",
     "source": {
       "description": "Blends the style of classic sitcoms with the MCU, in which Wanda Maximoff and Vision - two super-powered beings living their ideal suburban lives - begin to suspect that everything is not as it seems.",
       "genres": [
-        "action",
-        "comedy",
-        "drama",
-        "fantasy",
-        "mystery",
-        "romance",
-        "sciFi"
+        "Action",
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Mystery",
+        "Romance",
+        "Science Fiction"
       ],
       "imdbUrl": "https://www.imdb.com/title/tt9140560/",
       "posterUrl": "https://m.media-amazon.com/images/M/MV5BZTMxMmM1ODItMTZiMS00NjI1LWEwODctMjQ4ZjY4ODliNDI0XkEyXkFqcGc@._V1_.jpg",
@@ -536,11 +550,11 @@
     "status": "resolved"
   },
   "peters-to-do-list": {
-    "fetchedAt": "2026-12-16T21:23:30.828Z",
+    "fetchedAt": "2026-12-28T16:04:00.131Z",
     "requestedTitle": "Peter's To-Do List",
     "source": {
       "description": "On the eve of his departure to Europe, Peter Parker tells Ned Leeds that he has several things to do before they leave.",
-      "genres": ["short", "action", "adventure", "sciFi"],
+      "genres": ["Short", "Action", "Adventure", "Science Fiction"],
       "imdbUrl": "https://www.imdb.com/title/tt11107678/",
       "posterUrl": "https://m.media-amazon.com/images/M/MV5BY2MyMzFlYmMtYWEyZC00MjExLTk2ODItODEzZmQ1ZGUyNGQwXkEyXkFqcGc@._V1_.jpg",
       "rating": 7,
@@ -550,53 +564,60 @@
     "status": "resolved"
   },
   "spider-man-far-from-home": {
-    "fetchedAt": "2026-12-16T21:23:31.743Z",
+    "fetchedAt": "2026-12-28T16:04:01.115Z",
     "requestedTitle": "Spider-Man: Far From Home",
     "source": {
       "description": "Peter Parker and his friends go on a summer trip to Europe. However, they will hardly be able to rest - Peter will have to agree to help Nick Fury uncover the mystery of creatures that cause natural disasters and destruction throughout the continent.",
       "genres": ["Action", "Adventure", "Science Fiction"],
       "imdbUrl": "https://www.imdb.com/title/tt6320628/",
       "posterUrl": "https://image.tmdb.org/t/p/w780/4q2NNj4S5dG2RLF9CpXsej7yXl.jpg",
-      "rating": 7.384,
+      "rating": 7.382,
       "runtime": "2h 9m",
       "traktUrl": "https://app.trakt.tv/movies/spider-man-far-from-home-2019"
     },
     "status": "resolved"
   },
   "shang-chi-and-the-legend-of-the-ten-rings": {
-    "fetchedAt": "2026-12-16T21:23:26.275Z",
+    "fetchedAt": "2026-12-28T16:03:57.170Z",
     "requestedTitle": "Shang-Chi and the Legend of the Ten Rings",
     "source": {
       "description": "Shang-Chi must confront the past he thought he left behind when he is drawn into the web of the mysterious Ten Rings organization.",
       "genres": ["Action", "Adventure", "Fantasy"],
       "imdbUrl": "https://www.imdb.com/title/tt9376612/",
       "posterUrl": "https://image.tmdb.org/t/p/w780/9f2Q0U3IOsLgrI2HkvldwSABZy5.jpg",
-      "rating": 7.47,
+      "rating": 7.468,
       "runtime": "2h 12m",
       "traktUrl": "https://app.trakt.tv/movies/shang-chi-and-the-legend-of-the-ten-rings-2021"
     },
     "status": "resolved"
   },
   "eternals": {
-    "fetchedAt": "2026-12-16T21:23:32.728Z",
+    "fetchedAt": "2026-12-28T16:04:02.124Z",
     "requestedTitle": "Eternals",
     "source": {
       "description": "The Eternals are a team of ancient aliens who have been living on Earth in secret for thousands of years. When an unexpected tragedy forces them out of the shadows, they are forced to reunite against mankind’s most ancient enemy, the Deviants.",
       "genres": ["Science Fiction", "Action", "Adventure"],
       "imdbUrl": "https://www.imdb.com/title/tt9032400/",
       "posterUrl": "https://image.tmdb.org/t/p/w780/lFByFSLV5WDJEv3KabbdAF959F2.jpg",
-      "rating": 6.731,
+      "rating": 6.727,
       "runtime": "2h 36m",
       "traktUrl": "https://app.trakt.tv/movies/eternals-2021"
     },
     "status": "resolved"
   },
   "hawkeye": {
-    "fetchedAt": "2026-12-16T21:23:37.282Z",
+    "fetchedAt": "2026-12-28T16:04:05.860Z",
     "requestedTitle": "Hawkeye",
     "source": {
       "description": "Clint Barton aka Hawkeye has the mission to get back to his family for Christmas. But when a threat from his past shows up, Hawkeye reluctantly teams up with Kate Bishop, a skilled archer and his biggest fan, to unravel a conspiracy.",
-      "genres": ["action", "adventure", "crime", "drama", "mystery", "sciFi"],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Crime",
+        "Drama",
+        "Mystery",
+        "Science Fiction"
+      ],
       "imdbUrl": "https://www.imdb.com/title/tt10160804/",
       "posterUrl": "https://m.media-amazon.com/images/M/MV5BOGU5ZDBlOTAtOTZmYS00MWE0LTg0NzktNDcxZGJhN2FhZmM2XkEyXkFqcGc@._V1_.jpg",
       "rating": 7.4,
@@ -606,39 +627,39 @@
     "status": "resolved"
   },
   "spider-man-no-way-home": {
-    "fetchedAt": "2026-12-16T21:23:33.735Z",
+    "fetchedAt": "2026-12-28T16:04:03.147Z",
     "requestedTitle": "Spider-Man: No Way Home",
     "source": {
       "description": "Peter Parker is unmasked and no longer able to separate his normal life from the high-stakes of being a super-hero. When he asks for help from Doctor Strange the stakes become even more dangerous, forcing him to discover what it truly means to be Spider-Man.",
       "genres": ["Action", "Adventure", "Science Fiction"],
       "imdbUrl": "https://www.imdb.com/title/tt10872600/",
       "posterUrl": "https://image.tmdb.org/t/p/w780/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg",
-      "rating": 7.943,
+      "rating": 7.942,
       "runtime": "2h 28m",
       "traktUrl": "https://app.trakt.tv/movies/spider-man-no-way-home-2021"
     },
     "status": "resolved"
   },
   "doctor-strange-in-the-multiverse-of-madness": {
-    "fetchedAt": "2026-12-16T21:23:34.814Z",
+    "fetchedAt": "2026-12-28T16:04:04.226Z",
     "requestedTitle": "Doctor Strange in the Multiverse of Madness",
     "source": {
       "description": "Doctor Strange, with the help of mystical allies both old and new, traverses the mind-bending and dangerous alternate realities of the Multiverse to confront a mysterious new adversary.",
       "genres": ["Fantasy", "Action", "Adventure"],
       "imdbUrl": "https://www.imdb.com/title/tt9419884/",
       "posterUrl": "https://image.tmdb.org/t/p/w780/dS7WNjAy8kD3Ad096IlpmKFxzN5.jpg",
-      "rating": 7.213,
+      "rating": 7.21,
       "runtime": "2h 6m",
       "traktUrl": "https://app.trakt.tv/movies/doctor-strange-in-the-multiverse-of-madness-2022"
     },
     "status": "resolved"
   },
   "moon-knight": {
-    "fetchedAt": "2026-12-16T21:23:40.174Z",
+    "fetchedAt": "2026-12-28T16:04:07.452Z",
     "requestedTitle": "Moon Knight",
     "source": {
       "description": "Steven Grant discovers he's been granted the powers of an Egyptian moon god. But he soon finds out that these newfound powers can be both a blessing and a curse to his troubled life.",
-      "genres": ["action", "adventure", "fantasy"],
+      "genres": ["Action", "Adventure", "Fantasy"],
       "imdbUrl": "https://www.imdb.com/title/tt10234724/",
       "posterUrl": "https://m.media-amazon.com/images/M/MV5BNDAzNmYwZjgtNDc3YS00ZDMyLTk0MjktMTg4MGNmNGU3MjlhXkEyXkFqcGc@._V1_.jpg",
       "rating": 7.3,
@@ -648,25 +669,32 @@
     "status": "resolved"
   },
   "black-panther-wakanda-forever": {
-    "fetchedAt": "2026-12-16T21:23:41.102Z",
+    "fetchedAt": "2026-12-28T16:04:08.443Z",
     "requestedTitle": "Black Panther: Wakanda Forever",
     "source": {
       "description": "Queen Ramonda, Shuri, M’Baku, Okoye and the Dora Milaje fight to protect their nation from intervening world powers in the wake of King T’Challa’s death.  As the Wakandans strive to embrace their next chapter, the heroes must band together with the help of War Dog Nakia and Everett Ross and forge a new path for the kingdom of Wakanda.",
       "genres": ["Action", "Adventure", "Science Fiction"],
       "imdbUrl": "https://www.imdb.com/title/tt9114286/",
       "posterUrl": "https://image.tmdb.org/t/p/w780/sv1xJUazXeYqALzczSZ3O6nkH75.jpg",
-      "rating": 6.971,
+      "rating": 6.968,
       "runtime": "2h 42m",
       "traktUrl": "https://app.trakt.tv/movies/black-panther-wakanda-forever-2022"
     },
     "status": "resolved"
   },
   "echo": {
-    "fetchedAt": "2026-12-16T21:23:43.317Z",
+    "fetchedAt": "2026-12-28T16:04:10.140Z",
     "requestedTitle": "Echo",
     "source": {
       "description": "Maya Lopez must face her past, reconnect with her Native American roots, and embrace the meaning of family and community if she ever hopes to move forward.",
-      "genres": ["action", "adventure", "crime", "drama", "mystery", "sciFi"],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Crime",
+        "Drama",
+        "Mystery",
+        "Science Fiction"
+      ],
       "imdbUrl": "https://www.imdb.com/title/tt13966962/",
       "posterUrl": "https://m.media-amazon.com/images/M/MV5BOGFiYzI1ZDctM2U1Zi00ZWI5LWFiMmQtNGU0NTU5MTg3OWM3XkEyXkFqcGc@._V1_.jpg",
       "rating": 5.9,
@@ -676,11 +704,11 @@
     "status": "resolved"
   },
   "she-hulk-attorney-at-law": {
-    "fetchedAt": "2026-12-16T21:23:46.073Z",
+    "fetchedAt": "2026-12-28T16:04:11.738Z",
     "requestedTitle": "She-Hulk: Attorney at Law",
     "source": {
       "description": "Jennifer Walters navigates the complicated life of a single, 30-something attorney who also happens to be a green 6-foot-7-inch superpowered Hulk.",
-      "genres": ["action", "adventure", "comedy", "drama", "sciFi"],
+      "genres": ["Action", "Adventure", "Comedy", "Drama", "Science Fiction"],
       "imdbUrl": "https://www.imdb.com/title/tt10857160/",
       "posterUrl": "https://m.media-amazon.com/images/M/MV5BNjg4ZTQ1MjctNzEyMS00YWM2LTk1ZTQtNDU3ZDJjNjhhMDhkXkEyXkFqcGc@._V1_.jpg",
       "rating": 5.2,
@@ -690,18 +718,18 @@
     "status": "resolved"
   },
   "ms-marvel": {
-    "fetchedAt": "2026-12-16T21:23:48.289Z",
+    "fetchedAt": "2026-12-28T16:04:13.202Z",
     "requestedTitle": "Ms. Marvel",
     "source": {
       "description": "Kamala, a superhero fan with an imagination--particularly when it comes to Captain Marvel--feels like she doesn't fit in at school and sometimes even at home, that is until she gets superpowers like the heroes she admires.",
       "genres": [
-        "action",
-        "adventure",
-        "comedy",
-        "family",
-        "fantasy",
-        "mystery",
-        "sciFi"
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Family",
+        "Fantasy",
+        "Mystery",
+        "Science Fiction"
       ],
       "imdbUrl": "https://www.imdb.com/title/tt10857164/",
       "posterUrl": "https://m.media-amazon.com/images/M/MV5BNzlkNjBmOWUtOTgzZS00OWIzLThkNWEtZTg5MGY2ODAyYzZjXkEyXkFqcGc@._V1_.jpg",
@@ -712,25 +740,25 @@
     "status": "resolved"
   },
   "thor-love-and-thunder": {
-    "fetchedAt": "2026-12-16T21:23:49.196Z",
+    "fetchedAt": "2026-12-28T16:04:14.204Z",
     "requestedTitle": "Thor: Love and Thunder",
     "source": {
       "description": "After his retirement is interrupted by Gorr the God Butcher, a galactic killer who seeks the extinction of the gods, Thor Odinson enlists the help of King Valkyrie, Korg, and ex-girlfriend Jane Foster, who now wields Mjolnir as the Mighty Thor. Together they embark upon a harrowing cosmic adventure to uncover the mystery of the God Butcher’s vengeance and stop him before it’s too late.",
       "genres": ["Fantasy", "Action", "Comedy"],
       "imdbUrl": "https://www.imdb.com/title/tt10648342/",
       "posterUrl": "https://image.tmdb.org/t/p/w780/pIkRyD18kl4FhoCNQuWxWu5cBLM.jpg",
-      "rating": 6.34,
+      "rating": 6.335,
       "runtime": "1h 59m",
       "traktUrl": "https://app.trakt.tv/movies/thor-love-and-thunder-2022"
     },
     "status": "resolved"
   },
   "the-guardians-of-the-galaxy-holiday-special": {
-    "fetchedAt": "2026-12-16T21:23:55.858Z",
+    "fetchedAt": "2026-12-28T16:04:18.960Z",
     "requestedTitle": "The Guardians of the Galaxy Holiday Special",
     "source": {
       "description": "Star-Lord, Drax, Rocket, Mantis, and Groot engage in some spirited shenanigans in an all-new original special created for Disney+.",
-      "genres": ["action", "adventure", "comedy", "sciFi"],
+      "genres": ["Action", "Adventure", "Comedy", "Science Fiction"],
       "imdbUrl": "https://www.imdb.com/title/tt13623136/",
       "posterUrl": "https://m.media-amazon.com/images/M/MV5BZDA3MzdlYTQtMTUxNi00ZjJmLTkyOTYtNDkzYmIzYTJkZjMzXkEyXkFqcGc@._V1_.jpg",
       "rating": 6.9,
@@ -740,25 +768,31 @@
     "status": "resolved"
   },
   "the-guardians-of-the-galaxy-vol-3": {
-    "fetchedAt": "2026-12-16T21:23:57.752Z",
-    "requestedTitle": "The Guardians of the Galaxy Vol. 3",
+    "fetchedAt": "2026-12-28T16:04:20.982Z",
+    "requestedTitle": "Guardians of the Galaxy Vol. 3",
     "source": {
       "description": "Peter Quill, still reeling from the loss of Gamora, must rally his team around him to defend the universe along with protecting one of their own. A mission that, if not completed successfully, could quite possibly lead to the end of the Guardians as we know them.",
       "genres": ["Science Fiction", "Adventure", "Action"],
       "imdbUrl": "https://www.imdb.com/title/tt6791350/",
       "posterUrl": "https://image.tmdb.org/t/p/w780/r2J02Z2OpNTctfOSN1Ydgii51I3.jpg",
-      "rating": 7.9,
+      "rating": 7.928,
       "runtime": "2h 30m",
       "traktUrl": "https://app.trakt.tv/movies/guardians-of-the-galaxy-volume-3-2023"
     },
     "status": "resolved"
   },
   "secret-invasion": {
-    "fetchedAt": "2026-12-16T21:24:00.099Z",
+    "fetchedAt": "2026-12-28T16:04:22.673Z",
     "requestedTitle": "Secret Invasion",
     "source": {
       "description": "Fury and Talos try to stop the Skrulls who have infiltrated the highest spheres of the Marvel Universe.",
-      "genres": ["action", "adventure", "mystery", "sciFi", "thriller"],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Mystery",
+        "Science Fiction",
+        "Thriller"
+      ],
       "imdbUrl": "https://www.imdb.com/title/tt13157618/",
       "posterUrl": "https://m.media-amazon.com/images/M/MV5BNmYzYzA2NzMtOTVmMC00ZDY4LThlMDctZmUyN2NlMjQ2ODViXkEyXkFqcGc@._V1_.jpg",
       "rating": 5.8,
@@ -768,116 +802,116 @@
     "status": "resolved"
   },
   "the-marvels": {
-    "fetchedAt": "2026-12-16T21:24:01.033Z",
+    "fetchedAt": "2026-12-28T16:04:23.662Z",
     "requestedTitle": "The Marvels",
     "source": {
       "description": "When her duties send her to an anomalous wormhole linked to a Kree revolutionary, Carol's powers become entangled with that of Jersey City super-fan Kamala Khan, aka Ms. Marvel, and Carol's estranged niece, now S.A.B.E.R. astronaut Captain Monica Rambeau. Together, this unlikely trio must team up and learn to work in concert to save the universe.",
       "genres": ["Science Fiction", "Adventure", "Action"],
       "imdbUrl": "https://www.imdb.com/title/tt10676048/",
       "posterUrl": "https://image.tmdb.org/t/p/w780/9GBhzXMFjgcZ3FdR9w3bUMMTps5.jpg",
-      "rating": 5.89,
+      "rating": 5.88,
       "runtime": "1h 45m",
       "traktUrl": "https://app.trakt.tv/movies/the-marvels-2023"
     },
     "status": "resolved"
   },
   "ant-man-and-the-wasp-quantumania": {
-    "fetchedAt": "2026-12-16T21:23:56.831Z",
+    "fetchedAt": "2026-12-28T16:04:19.948Z",
     "requestedTitle": "Ant-Man and the Wasp: Quantumania",
     "source": {
       "description": "Super-Hero partners Scott Lang and Hope van Dyne, along with with Hope's parents Janet van Dyne and Hank Pym, and Scott's daughter Cassie Lang, find themselves exploring the Quantum Realm, interacting with strange new creatures and embarking on an adventure that will push them beyond the limits of what they thought possible.",
       "genres": ["Action", "Adventure", "Science Fiction"],
       "imdbUrl": "https://www.imdb.com/title/tt10954600/",
       "posterUrl": "https://image.tmdb.org/t/p/w780/14SLpyaZRyld83ERrxbjvD73D6Q.jpg",
-      "rating": 6.187,
+      "rating": 6.2,
       "runtime": "2h 5m",
       "traktUrl": "https://app.trakt.tv/movies/ant-man-and-the-wasp-quantumania-2023"
     },
     "status": "resolved"
   },
   "deadpool-and-wolverine": {
-    "fetchedAt": "2026-12-16T21:24:03.699Z",
+    "fetchedAt": "2026-12-28T16:04:26.526Z",
     "requestedTitle": "Deadpool & Wolverine",
     "source": {
       "description": "A listless Wade Wilson toils away in civilian life with his days as the morally flexible mercenary, Deadpool, behind him. But when his homeworld faces an existential threat, Wade must reluctantly suit-up again with an even more reluctant Wolverine.",
       "genres": ["Action", "Comedy", "Science Fiction"],
       "imdbUrl": "https://www.imdb.com/title/tt6263850/",
       "posterUrl": "https://image.tmdb.org/t/p/w780/8cdWjvZQUExUUTzyp4t6EDMubfO.jpg",
-      "rating": 7.58,
+      "rating": 7.576,
       "runtime": "2h 8m",
       "traktUrl": "https://app.trakt.tv/movies/deadpool-wolverine-2024"
     },
     "status": "resolved"
   },
   "loki-season-2": {
-    "fetchedAt": "2026-12-16T21:24:02.779Z",
+    "fetchedAt": "2026-12-28T16:04:25.497Z",
     "requestedTitle": "Loki Season 2",
     "source": {
       "description": "The mercurial villain Loki resumes his role as the God of Mischief in a new series that takes place after the events of “Avengers: Endgame.”",
-      "genres": ["action", "adventure", "fantasy", "sciFi"],
+      "genres": ["Action", "Adventure", "Fantasy", "Science Fiction"],
       "imdbUrl": "https://www.imdb.com/title/tt9140554/",
-      "posterUrl": "https://m.media-amazon.com/images/M/MV5BYzA2YjM2ZWQtYTZhMS00OTI3LTlhYzQtZjBiZWZkMDdlNjA5XkEyXkFqcGc@._V1_.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w780/oJdVHUYrjdS2IqiNztVIP4GPB1p.jpg",
       "rating": 8.2,
       "runtime": "50m",
-      "traktUrl": "https://app.trakt.tv/shows/loki"
+      "traktUrl": "https://app.trakt.tv/shows/loki/seasons/2"
     },
     "status": "resolved"
   },
   "what-if-season-1": {
-    "fetchedAt": "2026-12-16T21:23:20.010Z",
+    "fetchedAt": "2026-12-28T16:03:53.091Z",
     "requestedTitle": "What If...? Season 1",
     "source": {
       "description": "Exploring pivotal moments from the Marvel Cinematic Universe and turning them on their head, leading the audience into uncharted territory.",
-      "genres": ["animation", "action", "adventure", "sciFi"],
+      "genres": ["Animation", "Action", "Adventure", "Science Fiction"],
       "imdbUrl": "https://www.imdb.com/title/tt10168312/",
-      "posterUrl": "https://m.media-amazon.com/images/M/MV5BYWFiOTcwNzItMTg5Mi00ZTU4LThkZWYtYWNmZWQ1ODE5ZTVmXkEyXkFqcGc@._V1_.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w780/tOpGZLH334to80RVGB4H6Xu0X43.jpg",
       "rating": 7.3,
       "runtime": "32m",
-      "traktUrl": "https://app.trakt.tv/shows/what-if-2021"
+      "traktUrl": "https://app.trakt.tv/shows/what-if-2021/seasons/1"
     },
     "status": "resolved"
   },
   "what-if-season-2": {
-    "fetchedAt": "2026-12-16T21:24:05.448Z",
+    "fetchedAt": "2026-12-28T16:04:28.293Z",
     "requestedTitle": "What If...? Season 2",
     "source": {
       "description": "Exploring pivotal moments from the Marvel Cinematic Universe and turning them on their head, leading the audience into uncharted territory.",
-      "genres": ["animation", "action", "adventure", "sciFi"],
+      "genres": ["Animation", "Action", "Adventure", "Science Fiction"],
       "imdbUrl": "https://www.imdb.com/title/tt10168312/",
-      "posterUrl": "https://m.media-amazon.com/images/M/MV5BYWFiOTcwNzItMTg5Mi00ZTU4LThkZWYtYWNmZWQ1ODE5ZTVmXkEyXkFqcGc@._V1_.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w780/q3SDeBfvn5mNMeHSMBoRhNtv2Bv.jpg",
       "rating": 7.3,
       "runtime": "32m",
-      "traktUrl": "https://app.trakt.tv/shows/what-if-2021"
+      "traktUrl": "https://app.trakt.tv/shows/what-if-2021/seasons/2"
     },
     "status": "resolved"
   },
   "what-if-season-3": {
-    "fetchedAt": "2026-12-16T21:24:09.575Z",
+    "fetchedAt": "2026-12-28T16:04:31.454Z",
     "requestedTitle": "What If...? Season 3",
     "source": {
       "description": "Exploring pivotal moments from the Marvel Cinematic Universe and turning them on their head, leading the audience into uncharted territory.",
-      "genres": ["animation", "action", "adventure", "sciFi"],
+      "genres": ["Animation", "Action", "Adventure", "Science Fiction"],
       "imdbUrl": "https://www.imdb.com/title/tt10168312/",
-      "posterUrl": "https://m.media-amazon.com/images/M/MV5BYWFiOTcwNzItMTg5Mi00ZTU4LThkZWYtYWNmZWQ1ODE5ZTVmXkEyXkFqcGc@._V1_.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w780/fxeYn4Vvo5AZHkotzjQucF4gY2T.jpg",
       "rating": 7.3,
       "runtime": "32m",
-      "traktUrl": "https://app.trakt.tv/shows/what-if-2021"
+      "traktUrl": "https://app.trakt.tv/shows/what-if-2021/seasons/3"
     },
     "status": "resolved"
   },
   "marvel-zombies": {
-    "fetchedAt": "2026-12-16T21:23:21.937Z",
+    "fetchedAt": "2026-12-28T16:03:54.649Z",
     "requestedTitle": "Marvel Zombies",
     "source": {
       "description": "After the Avengers are overtaken by a zombie plague, a group of survivors discover the key to bringing an end to the super-powered undead, racing across a dystopian landscape and risking their lives to save their world.",
       "genres": [
-        "animation",
-        "action",
-        "adventure",
-        "drama",
-        "fantasy",
-        "horror",
-        "sciFi"
+        "Animation",
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Horror",
+        "Science Fiction"
       ],
       "imdbUrl": "https://www.imdb.com/title/tt16027014/",
       "posterUrl": "https://m.media-amazon.com/images/M/MV5BNGNkYjI3ZWUtN2MzMS00NDg5LWE5MmYtZGE4Zjc0OGVhODM4XkEyXkFqcGc@._V1_.jpg",
@@ -888,25 +922,32 @@
     "status": "resolved"
   },
   "agatha-all-along": {
-    "fetchedAt": "2026-12-16T21:24:07.687Z",
+    "fetchedAt": "2026-12-28T16:04:29.896Z",
     "requestedTitle": "Agatha All Along",
     "source": {
       "description": "A spell-bound Agatha Harkness regains freedom thanks to a teen's help. Intrigued by his plea, she embarks on the Witches' Road trials to reclaim her powers and discover the teen's motivations.",
-      "genres": ["action", "adventure", "comedy", "drama", "fantasy", "sciFi"],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Science Fiction"
+      ],
       "imdbUrl": "https://www.imdb.com/title/tt15571732/",
       "posterUrl": "https://m.media-amazon.com/images/M/MV5BMDcyZTNjOTEtNzc5Yy00Y2UzLThkMWYtNTY4YmM4OWI5OTMzXkEyXkFqcGc@._V1_.jpg",
-      "rating": 7.2,
+      "rating": 7.1,
       "runtime": "40m",
       "traktUrl": "https://app.trakt.tv/shows/agatha-all-along"
     },
     "status": "resolved"
   },
   "ironheart": {
-    "fetchedAt": "2026-12-16T21:23:51.434Z",
+    "fetchedAt": "2026-12-28T16:04:15.801Z",
     "requestedTitle": "Ironheart",
     "source": {
       "description": "Genius teenage inventor Riri Williams creates the most advanced suit of armor since Iron Man.",
-      "genres": ["action", "adventure", "fantasy", "sciFi"],
+      "genres": ["Action", "Adventure", "Fantasy", "Science Fiction"],
       "imdbUrl": "https://www.imdb.com/title/tt13623126/",
       "posterUrl": "https://m.media-amazon.com/images/M/MV5BN2EzMGZhOTktYjVhZi00NmIwLWIxZDEtNWUxZTQyNjhkYWQ4XkEyXkFqcGc@._V1_.jpg",
       "rating": 4.5,
@@ -916,25 +957,39 @@
     "status": "resolved"
   },
   "daredevil-born-again-season-1": {
-    "fetchedAt": "2026-12-16T21:24:12.264Z",
+    "fetchedAt": "2026-12-28T16:04:33.360Z",
     "requestedTitle": "Daredevil: Born Again Season 1",
     "source": {
       "description": "Matt Murdock finds himself on a collision course with Wilson Fisk when their past identities begin to emerge.",
-      "genres": ["action", "crime", "drama", "fantasy", "sciFi", "thriller"],
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama",
+        "Fantasy",
+        "Science Fiction",
+        "Thriller"
+      ],
       "imdbUrl": "https://www.imdb.com/title/tt18923754/",
-      "posterUrl": "https://m.media-amazon.com/images/M/MV5BNDBkMWRhMzEtM2M0Ny00OGZhLThkZGMtMTY1NWUwZWNhODdiXkEyXkFqcGc@._V1_.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w780/9lLuhV703HGCbnz6FxnqCwIwzAZ.jpg",
       "rating": 8.1,
       "runtime": "1h",
-      "traktUrl": "https://app.trakt.tv/shows/daredevil-born-again"
+      "traktUrl": "https://app.trakt.tv/shows/daredevil-born-again/seasons/1"
     },
     "status": "resolved"
   },
   "wonder-man": {
-    "fetchedAt": "2026-12-16T21:24:17.023Z",
+    "fetchedAt": "2026-12-28T16:04:37.919Z",
     "requestedTitle": "Wonder Man",
     "source": {
       "description": "Small-time actor Simon Williams struggles to reckon with his personal life while hiding his super-powers as he tries to land his dream role. Meanwhile, a shady government agent leverages a new friendship in order to save his own job.",
-      "genres": ["action", "adventure", "comedy", "drama", "fantasy", "sciFi"],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Science Fiction"
+      ],
       "imdbUrl": "https://www.imdb.com/title/tt21066182/",
       "posterUrl": "https://m.media-amazon.com/images/M/MV5BMDk5YzQ3NjQtNzY3MC00NzM3LWE4NzYtZGRkNDQxYjdiZDkyXkEyXkFqcGc@._V1_.jpg",
       "rating": 7.4,
@@ -944,53 +999,60 @@
     "status": "resolved"
   },
   "captain-america-brave-new-world": {
-    "fetchedAt": "2026-12-16T21:24:13.185Z",
+    "fetchedAt": "2026-12-28T16:04:34.391Z",
     "requestedTitle": "Captain America: Brave New World",
     "source": {
       "description": "After meeting with newly elected U.S. President Thaddeus Ross, Sam finds himself in the middle of an international incident. He must discover the reason behind a nefarious global plot before the true mastermind has the entire world seeing red.",
       "genres": ["Action", "Thriller", "Science Fiction"],
       "imdbUrl": "https://www.imdb.com/title/tt14513804/",
       "posterUrl": "https://image.tmdb.org/t/p/w780/pzIddUEMWhWzfvLI3TwxUG2wGoi.jpg",
-      "rating": 5.933,
+      "rating": 5.92,
       "runtime": "1h 59m",
       "traktUrl": "https://app.trakt.tv/movies/captain-america-brave-new-world-2025"
     },
     "status": "resolved"
   },
   "thunderbolts": {
-    "fetchedAt": "2026-12-16T21:24:14.128Z",
+    "fetchedAt": "2026-12-28T16:04:35.438Z",
     "requestedTitle": "Thunderbolts*",
     "source": {
       "description": "After finding themselves ensnared in a death trap, seven disillusioned castoffs must embark on a dangerous mission that will force them to confront the darkest corners of their pasts.",
       "genres": ["Action", "Science Fiction", "Adventure"],
       "imdbUrl": "https://www.imdb.com/title/tt20969586/",
       "posterUrl": "https://image.tmdb.org/t/p/w780/hqcexYHbiTBfDIdDWxrxPtVndBX.jpg",
-      "rating": 7.28,
+      "rating": 7.276,
       "runtime": "2h 7m",
       "traktUrl": "https://app.trakt.tv/movies/thunderbolts-2025"
     },
     "status": "resolved"
   },
   "daredevil-born-again-season-2": {
-    "fetchedAt": "2026-12-16T21:24:18.389Z",
+    "fetchedAt": "2026-12-28T16:04:39.650Z",
     "requestedTitle": "Daredevil: Born Again Season 2",
     "source": {
       "description": "Matt Murdock finds himself on a collision course with Wilson Fisk when their past identities begin to emerge.",
-      "genres": ["action", "crime", "drama", "fantasy", "sciFi", "thriller"],
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama",
+        "Fantasy",
+        "Science Fiction",
+        "Thriller"
+      ],
       "imdbUrl": "https://www.imdb.com/title/tt18923754/",
-      "posterUrl": "https://m.media-amazon.com/images/M/MV5BNDBkMWRhMzEtM2M0Ny00OGZhLThkZGMtMTY1NWUwZWNhODdiXkEyXkFqcGc@._V1_.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w780/timvsedxh5ce795tsv6EDTZmmXW.jpg",
       "rating": 8.1,
       "runtime": "1h",
-      "traktUrl": "https://app.trakt.tv/shows/daredevil-born-again"
+      "traktUrl": "https://app.trakt.tv/shows/daredevil-born-again/seasons/2"
     },
     "status": "resolved"
   },
   "visionquest": {
-    "fetchedAt": "2026-12-16T21:24:23.418Z",
+    "fetchedAt": "2026-12-28T16:04:43.690Z",
     "requestedTitle": "VisionQuest",
     "source": {
       "description": "Vision is faced with many challenges while trying to regain his memory and humanity.",
-      "genres": ["action", "drama", "sciFi"],
+      "genres": ["Action", "Drama", "Science Fiction"],
       "imdbUrl": "https://www.imdb.com/title/tt23112594/",
       "posterUrl": "https://m.media-amazon.com/images/M/MV5BY2FlNjIxMDktMGYyZi00NjY3LWI4YjctYTcxNzc2MDUwYjZmXkEyXkFqcGc@._V1_.jpg",
       "rating": 7.6,
@@ -1000,137 +1062,136 @@
     "status": "resolved"
   },
   "spider-man-brand-new-day": {
-    "fetchedAt": "2026-12-16T21:24:21.461Z",
+    "fetchedAt": "2026-12-28T16:04:41.982Z",
     "requestedTitle": "Spider-Man: Brand New Day",
     "source": {
       "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
       "genres": ["Science Fiction", "Action", "Adventure"],
       "imdbUrl": "https://www.imdb.com/title/tt22084616/",
       "posterUrl": "https://image.tmdb.org/t/p/w780/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-      "rating": 8.416,
+      "rating": 8.397,
       "runtime": "2h 25m",
       "traktUrl": "https://app.trakt.tv/movies/spider-man-brand-new-day-2026"
     },
     "status": "resolved"
   },
   "avengers-doomsday": {
-    "fetchedAt": "2026-12-16T21:24:24.326Z",
+    "fetchedAt": "2026-12-28T16:04:44.689Z",
     "requestedTitle": "Avengers: Doomsday",
     "source": {
       "description": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
       "genres": ["Science Fiction", "Action", "Adventure"],
       "imdbUrl": "https://www.imdb.com/title/tt21357150/",
-      "posterUrl": "https://image.tmdb.org/t/p/w780/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
-      "rating": 7.1,
+      "posterUrl": "https://image.tmdb.org/t/p/w780/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
+      "rating": 6.552,
       "runtime": "2h 32m",
       "traktUrl": "https://app.trakt.tv/movies/avengers-doomsday-2026"
     },
     "status": "resolved"
   },
   "avengers-secret-wars": {
-    "fetchedAt": "2026-09-14T10:48:16.761Z",
+    "fetchedAt": "2026-12-28T16:04:45.660Z",
     "requestedTitle": "Avengers: Secret Wars",
     "source": {
-      "description": "Plot Under Wraps",
-      "genres": ["action", "adventure", "sciFi"],
+      "description": "An upcoming film in Phase Six of the Marvel Cinematic Universe (MCU) and the finale of The Multiverse Saga. Plot TBA.",
+      "genres": ["Science Fiction", "Action", "Adventure"],
       "imdbUrl": "https://www.imdb.com/title/tt21361444/",
-      "posterUrl": "https://m.media-amazon.com/images/M/MV5BYTQyZTQ5MWQtN2M4NC00YWQwLTg3ZTctM2JiZDE4NDBkZDJkXkEyXkFqcGc@._V1_.jpg",
-      "rating": 0,
+      "posterUrl": "https://image.tmdb.org/t/p/w780/f0YBuh4hyiAheXhh4JnJWoKi9g5.jpg",
       "runtime": "",
       "traktUrl": "https://app.trakt.tv/movies/avengers-secret-wars-2027"
     },
     "status": "resolved"
   },
   "ant-man-and-the-wasp": {
-    "fetchedAt": "2026-12-16T21:22:47.106Z",
+    "fetchedAt": "2026-12-28T16:03:19.131Z",
     "requestedTitle": "Ant-Man and the Wasp",
     "source": {
       "description": "Just when his time under house arrest is about to end, Scott Lang once again puts his freedom at risk to help Hope van Dyne and Dr. Hank Pym dive into the quantum realm and try to accomplish, against time and any chance of success, a very dangerous rescue mission.",
       "genres": ["Action", "Adventure", "Science Fiction"],
       "imdbUrl": "https://www.imdb.com/title/tt5095030/",
-      "posterUrl": "https://image.tmdb.org/t/p/w780/4YDAODnSkxtPjvDDSJjm1JLIz0i.jpg",
-      "rating": 6.889,
+      "posterUrl": "https://image.tmdb.org/t/p/w780/cFQEO687n1K6umXbInzocxcnAQz.jpg",
+      "rating": 6.9,
       "runtime": "1h 59m",
       "traktUrl": "https://app.trakt.tv/movies/ant-man-and-the-wasp-2018"
     },
     "status": "resolved"
   },
   "daredevil-season-1": {
-    "fetchedAt": "2026-12-16T21:22:13.006Z",
+    "fetchedAt": "2026-12-28T16:02:48.372Z",
     "requestedTitle": "Marvel's Daredevil Season 1",
     "source": {
       "description": "A blind lawyer by day, vigilante by night. Matt Murdock fights the crime of New York as Daredevil.",
-      "genres": ["action", "crime", "drama", "sciFi", "thriller"],
+      "genres": ["Action", "Crime", "Drama", "Science Fiction", "Thriller"],
       "imdbUrl": "https://www.imdb.com/title/tt3322312/",
-      "posterUrl": "https://m.media-amazon.com/images/M/MV5BODcwOTg2MDE3NF5BMl5BanBnXkFtZTgwNTUyNTY1NjM@._V1_.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w780/zFmJQzl6bFrdpHhDkxXmboyykqD.jpg",
       "rating": 8.6,
       "runtime": "1h",
-      "traktUrl": "https://app.trakt.tv/shows/marvel-s-daredevil"
+      "traktUrl": "https://app.trakt.tv/shows/marvel-s-daredevil/seasons/1"
     },
     "status": "resolved"
   },
   "jessica-jones-season-1": {
-    "fetchedAt": "2026-12-16T21:22:15.765Z",
+    "fetchedAt": "2026-12-28T16:02:50.099Z",
     "requestedTitle": "Marvel's Jessica Jones Season 1",
     "source": {
       "description": "Following the tragic end of her brief superhero career, Jessica Jones tries to rebuild her life as a private investigator, dealing with cases involving people with remarkable abilities in New York City.",
-      "genres": ["action", "crime", "drama", "sciFi", "thriller"],
+      "genres": ["Action", "Crime", "Drama", "Science Fiction", "Thriller"],
       "imdbUrl": "https://www.imdb.com/title/tt2357547/",
-      "posterUrl": "https://m.media-amazon.com/images/M/MV5BMDhhY2VlMWItMjM3Yi00MDc1LTlmYjctNjMzNDIxZjc5NGEwXkEyXkFqcGc@._V1_.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w780/9wwfowgVJDouHQdUsIcNhgbIUlG.jpg",
       "rating": 7.8,
       "runtime": "56m",
-      "traktUrl": "https://app.trakt.tv/shows/marvel-s-jessica-jones"
+      "traktUrl": "https://app.trakt.tv/shows/marvel-s-jessica-jones/seasons/1"
     },
     "status": "resolved"
   },
   "daredevil-season-2": {
-    "fetchedAt": "2026-12-16T21:22:19.409Z",
+    "fetchedAt": "2026-12-28T16:02:53.936Z",
     "requestedTitle": "Marvel's Daredevil Season 2",
     "source": {
       "description": "A blind lawyer by day, vigilante by night. Matt Murdock fights the crime of New York as Daredevil.",
-      "genres": ["action", "crime", "drama", "sciFi", "thriller"],
+      "genres": ["Action", "Crime", "Drama", "Science Fiction", "Thriller"],
       "imdbUrl": "https://www.imdb.com/title/tt3322312/",
-      "posterUrl": "https://m.media-amazon.com/images/M/MV5BODcwOTg2MDE3NF5BMl5BanBnXkFtZTgwNTUyNTY1NjM@._V1_.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w780/opHoslNCxkgoCaGhfO66fvCSH83.jpg",
       "rating": 8.6,
       "runtime": "1h",
-      "traktUrl": "https://app.trakt.tv/shows/marvel-s-daredevil"
+      "traktUrl": "https://app.trakt.tv/shows/marvel-s-daredevil/seasons/2"
     },
     "status": "resolved"
   },
   "luke-cage-season-1": {
-    "fetchedAt": "2026-12-16T21:22:22.579Z",
+    "fetchedAt": "2026-12-28T16:02:55.844Z",
     "requestedTitle": "Marvel's Luke Cage Season 1",
     "source": {
       "description": "When a sabotaged experiment gives him super strength and unbreakable skin, Luke Cage becomes a fugitive attempting to rebuild his life in Harlem and must confront his past and fight a battle for the heart of his city.",
-      "genres": ["action", "crime", "drama", "sciFi", "thriller"],
+      "genres": ["Action", "Crime", "Drama", "Science Fiction", "Thriller"],
       "imdbUrl": "https://www.imdb.com/title/tt3322314/",
-      "posterUrl": "https://m.media-amazon.com/images/M/MV5BMTcyMzc1MjI5MF5BMl5BanBnXkFtZTgwMzE4ODY2OTE@._V1_.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w780/8Z875pkCNeufkTQrHjdPcaHi7NP.jpg",
       "rating": 7.2,
       "runtime": "1h",
-      "traktUrl": "https://app.trakt.tv/shows/marvel-s-luke-cage"
+      "traktUrl": "https://app.trakt.tv/shows/marvel-s-luke-cage/seasons/1"
     },
     "status": "resolved"
   },
   "iron-fist-season-1": {
-    "fetchedAt": "2026-12-16T21:22:25.315Z",
+    "fetchedAt": "2026-12-28T16:02:57.423Z",
     "requestedTitle": "Marvel's Iron Fist Season 1",
     "source": {
       "description": "A young man is bestowed with incredible martial arts skills and a mystical force known as the Iron Fist.",
-      "genres": ["action", "adventure", "crime", "fantasy", "sciFi"],
+      "genres": ["Action", "Adventure", "Crime", "Fantasy", "Science Fiction"],
       "imdbUrl": "https://www.imdb.com/title/tt3322310/",
-      "posterUrl": "https://m.media-amazon.com/images/M/MV5BMjI5Mjg1NDcyOV5BMl5BanBnXkFtZTgwMjAxOTQ5MTI@._V1_.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w780/usGfoL4RfX15f1sQcX3Sgw4YRf4.jpg",
       "rating": 6.4,
       "runtime": "1h",
-      "traktUrl": "https://app.trakt.tv/shows/marvel-s-iron-fist"
+      "traktUrl": "https://app.trakt.tv/shows/marvel-s-iron-fist/seasons/1"
     },
     "status": "resolved"
   },
   "the-defenders": {
-    "fetchedAt": "2026-12-16T21:22:27.552Z",
+    "fetchedAt": "2026-12-28T16:02:58.973Z",
     "requestedTitle": "Marvel's The Defenders",
     "source": {
       "description": "Set a few months after the events of the second season of Daredevil, and a month after the events of Iron Fist, the vigilantes Daredevil, Jessica Jones, Luke Cage, and Iron Fist team up in New York City to fight a common enemy: The Hand.",
-      "genres": ["action", "adventure", "crime", "fantasy", "sciFi"],
+      "genres": ["Action", "Adventure", "Crime", "Fantasy", "Science Fiction"],
       "imdbUrl": "https://www.imdb.com/title/tt4230076/",
       "posterUrl": "https://m.media-amazon.com/images/M/MV5BMTUwMjA5NTg4MF5BMl5BanBnXkFtZTgwODUyODkwMzI@._V1_.jpg",
       "rating": 7.2,
@@ -1140,109 +1201,109 @@
     "status": "resolved"
   },
   "the-punisher-season-1": {
-    "fetchedAt": "2026-12-16T21:22:33.975Z",
+    "fetchedAt": "2026-12-28T16:03:04.960Z",
     "requestedTitle": "Marvel's The Punisher Season 1",
     "source": {
       "description": "After his revenge on those who murdered his family, aimless Marine veteran Frank Castle finds a new meaning in life as a vigilante known as \"The Punisher\".",
-      "genres": ["action", "crime", "drama", "thriller"],
+      "genres": ["Action", "Crime", "Drama", "Thriller"],
       "imdbUrl": "https://www.imdb.com/title/tt5675620/",
-      "posterUrl": "https://m.media-amazon.com/images/M/MV5BZTI2NDllMjgtOWEyYi00Y2YxLThhYjQtNTQ0NTgwNDE1YmYzXkEyXkFqcGc@._V1_.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w780/dOkJ6TJKQjsz2XwXyp2VYpkeE5g.jpg",
       "rating": 8.4,
       "runtime": "1h",
-      "traktUrl": "https://app.trakt.tv/shows/marvel-s-the-punisher"
+      "traktUrl": "https://app.trakt.tv/shows/marvel-s-the-punisher/seasons/1"
     },
     "status": "resolved"
   },
   "jessica-jones-season-2": {
-    "fetchedAt": "2026-12-16T21:22:36.729Z",
+    "fetchedAt": "2026-12-28T16:03:07.919Z",
     "requestedTitle": "Marvel's Jessica Jones Season 2",
     "source": {
       "description": "Following the tragic end of her brief superhero career, Jessica Jones tries to rebuild her life as a private investigator, dealing with cases involving people with remarkable abilities in New York City.",
-      "genres": ["action", "crime", "drama", "sciFi", "thriller"],
+      "genres": ["Action", "Crime", "Drama", "Science Fiction", "Thriller"],
       "imdbUrl": "https://www.imdb.com/title/tt2357547/",
-      "posterUrl": "https://m.media-amazon.com/images/M/MV5BMDhhY2VlMWItMjM3Yi00MDc1LTlmYjctNjMzNDIxZjc5NGEwXkEyXkFqcGc@._V1_.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w780/tKirVNmDmwYjqehjPpyjr1n3U2F.jpg",
       "rating": 7.8,
       "runtime": "56m",
-      "traktUrl": "https://app.trakt.tv/shows/marvel-s-jessica-jones"
+      "traktUrl": "https://app.trakt.tv/shows/marvel-s-jessica-jones/seasons/2"
     },
     "status": "resolved"
   },
   "luke-cage-season-2": {
-    "fetchedAt": "2026-12-16T21:22:38.383Z",
+    "fetchedAt": "2026-12-28T16:03:09.488Z",
     "requestedTitle": "Marvel's Luke Cage Season 2",
     "source": {
       "description": "When a sabotaged experiment gives him super strength and unbreakable skin, Luke Cage becomes a fugitive attempting to rebuild his life in Harlem and must confront his past and fight a battle for the heart of his city.",
-      "genres": ["action", "crime", "drama", "sciFi", "thriller"],
+      "genres": ["Action", "Crime", "Drama", "Science Fiction", "Thriller"],
       "imdbUrl": "https://www.imdb.com/title/tt3322314/",
-      "posterUrl": "https://m.media-amazon.com/images/M/MV5BMTcyMzc1MjI5MF5BMl5BanBnXkFtZTgwMzE4ODY2OTE@._V1_.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w780/quTfV803fGaSADzTeEqCbIZnt9d.jpg",
       "rating": 7.2,
       "runtime": "1h",
-      "traktUrl": "https://app.trakt.tv/shows/marvel-s-luke-cage"
+      "traktUrl": "https://app.trakt.tv/shows/marvel-s-luke-cage/seasons/2"
     },
     "status": "resolved"
   },
   "iron-fist-season-2": {
-    "fetchedAt": "2026-12-16T21:22:40.136Z",
+    "fetchedAt": "2026-12-28T16:03:11.556Z",
     "requestedTitle": "Marvel's Iron Fist Season 2",
     "source": {
       "description": "A young man is bestowed with incredible martial arts skills and a mystical force known as the Iron Fist.",
-      "genres": ["action", "adventure", "crime", "fantasy", "sciFi"],
+      "genres": ["Action", "Adventure", "Crime", "Fantasy", "Science Fiction"],
       "imdbUrl": "https://www.imdb.com/title/tt3322310/",
-      "posterUrl": "https://m.media-amazon.com/images/M/MV5BMjI5Mjg1NDcyOV5BMl5BanBnXkFtZTgwMjAxOTQ5MTI@._V1_.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w780/vXYvfCWvz5W0rErCpNIq09urhzW.jpg",
       "rating": 6.4,
       "runtime": "1h",
-      "traktUrl": "https://app.trakt.tv/shows/marvel-s-iron-fist"
+      "traktUrl": "https://app.trakt.tv/shows/marvel-s-iron-fist/seasons/2"
     },
     "status": "resolved"
   },
   "daredevil-season-3": {
-    "fetchedAt": "2026-12-16T21:22:41.707Z",
+    "fetchedAt": "2026-12-28T16:03:13.350Z",
     "requestedTitle": "Marvel's Daredevil Season 3",
     "source": {
       "description": "A blind lawyer by day, vigilante by night. Matt Murdock fights the crime of New York as Daredevil.",
-      "genres": ["action", "crime", "drama", "sciFi", "thriller"],
+      "genres": ["Action", "Crime", "Drama", "Science Fiction", "Thriller"],
       "imdbUrl": "https://www.imdb.com/title/tt3322312/",
-      "posterUrl": "https://m.media-amazon.com/images/M/MV5BODcwOTg2MDE3NF5BMl5BanBnXkFtZTgwNTUyNTY1NjM@._V1_.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w780/zH6sgePlr1XX0jSZypbfQmr70Lf.jpg",
       "rating": 8.6,
       "runtime": "1h",
-      "traktUrl": "https://app.trakt.tv/shows/marvel-s-daredevil"
+      "traktUrl": "https://app.trakt.tv/shows/marvel-s-daredevil/seasons/3"
     },
     "status": "resolved"
   },
   "the-punisher-season-2": {
-    "fetchedAt": "2026-12-16T21:22:44.491Z",
+    "fetchedAt": "2026-12-28T16:03:16.289Z",
     "requestedTitle": "Marvel's The Punisher Season 2",
     "source": {
       "description": "After his revenge on those who murdered his family, aimless Marine veteran Frank Castle finds a new meaning in life as a vigilante known as \"The Punisher\".",
-      "genres": ["action", "crime", "drama", "thriller"],
+      "genres": ["Action", "Crime", "Drama", "Thriller"],
       "imdbUrl": "https://www.imdb.com/title/tt5675620/",
-      "posterUrl": "https://m.media-amazon.com/images/M/MV5BZTI2NDllMjgtOWEyYi00Y2YxLThhYjQtNTQ0NTgwNDE1YmYzXkEyXkFqcGc@._V1_.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w780/agNYq5XZnGfmYetUMyyM2RdPY70.jpg",
       "rating": 8.4,
       "runtime": "1h",
-      "traktUrl": "https://app.trakt.tv/shows/marvel-s-the-punisher"
+      "traktUrl": "https://app.trakt.tv/shows/marvel-s-the-punisher/seasons/2"
     },
     "status": "resolved"
   },
   "jessica-jones-season-3": {
-    "fetchedAt": "2026-12-16T21:22:46.112Z",
+    "fetchedAt": "2026-12-28T16:03:18.103Z",
     "requestedTitle": "Marvel's Jessica Jones Season 3",
     "source": {
       "description": "Following the tragic end of her brief superhero career, Jessica Jones tries to rebuild her life as a private investigator, dealing with cases involving people with remarkable abilities in New York City.",
-      "genres": ["action", "crime", "drama", "sciFi", "thriller"],
+      "genres": ["Action", "Crime", "Drama", "Science Fiction", "Thriller"],
       "imdbUrl": "https://www.imdb.com/title/tt2357547/",
-      "posterUrl": "https://m.media-amazon.com/images/M/MV5BMDhhY2VlMWItMjM3Yi00MDc1LTlmYjctNjMzNDIxZjc5NGEwXkEyXkFqcGc@._V1_.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w780/dOPx3bj3x6eXYXQJUUIHXvWRSSB.jpg",
       "rating": 7.8,
       "runtime": "56m",
-      "traktUrl": "https://app.trakt.tv/shows/marvel-s-jessica-jones"
+      "traktUrl": "https://app.trakt.tv/shows/marvel-s-jessica-jones/seasons/3"
     },
     "status": "resolved"
   },
   "werewolf-by-night": {
-    "fetchedAt": "2026-12-16T21:23:53.398Z",
+    "fetchedAt": "2026-12-28T16:04:17.394Z",
     "requestedTitle": "Werewolf by Night",
     "source": {
       "description": "Follows a lycanthrope superhero who fights evil using the abilities given to him by a curse brought on by his bloodline.",
-      "genres": ["action", "drama", "fantasy", "horror", "mystery", "thriller"],
+      "genres": ["Action", "Drama", "Fantasy", "Horror", "Mystery", "Thriller"],
       "imdbUrl": "https://www.imdb.com/title/tt15318872/",
       "posterUrl": "https://m.media-amazon.com/images/M/MV5BODUzMGFkYzgtYzhjNC00ZmFjLTg3ZTYtYWJkMWRjMzJmYTQ2XkEyXkFqcGc@._V1_.jpg",
       "rating": 7.1,
@@ -1252,7 +1313,7 @@
     "status": "resolved"
   },
   "spider-man-2002": {
-    "fetchedAt": "2026-12-16T21:23:05.201Z",
+    "fetchedAt": "2026-12-28T16:03:38.017Z",
     "requestedTitle": "Spider-Man",
     "source": {
       "description": "After being bitten by a genetically altered spider at Oscorp, nerdy but endearing high school student Peter Parker is endowed with amazing powers to become the superhero known as Spider-Man.",
@@ -1266,7 +1327,7 @@
     "status": "resolved"
   },
   "spider-man-2-2004": {
-    "fetchedAt": "2026-12-16T21:23:06.113Z",
+    "fetchedAt": "2026-12-28T16:03:39.052Z",
     "requestedTitle": "Spider-Man 2",
     "source": {
       "description": "Peter Parker is going through a major identity crisis. Burned out from being Spider-Man, he decides to shelve his superhero alter ego, which leaves the city suffering in the wake of carnage left by the evil Doc Ock. In the meantime, Parker still can't act on his feelings for Mary Jane Watson, a girl he's loved since childhood. A certain anger begins to brew in his best friend Harry Osborn as well...",
@@ -1280,7 +1341,7 @@
     "status": "resolved"
   },
   "spider-man-3-2007": {
-    "fetchedAt": "2026-12-16T21:23:07.040Z",
+    "fetchedAt": "2026-12-28T16:03:40.115Z",
     "requestedTitle": "Spider-Man 3",
     "source": {
       "description": "Peter Parker finally has the girl of his dreams, Mary Jane Watson, and New York City is in the throes of Spider-mania! But when a strange alien symbiote turns Spider-Man's suit black, his darkest demons come to light changing Spider-Man inside as well as out. Spider-Man is in for the fight of his life against a lethal mix of villains - the deadly Sandman, Venom, and the New Goblin - as well as the enemy within himself.",
@@ -1294,7 +1355,7 @@
     "status": "resolved"
   },
   "the-amazing-spider-man-2012": {
-    "fetchedAt": "2026-12-16T21:23:07.944Z",
+    "fetchedAt": "2026-12-28T16:03:41.151Z",
     "requestedTitle": "The Amazing Spider-Man",
     "source": {
       "description": "A teenage Peter Parker grapples with both high school and amazing super-human crises as his alter-ego Spider-Man.",
@@ -1308,7 +1369,7 @@
     "status": "resolved"
   },
   "the-amazing-spider-man-2-2014": {
-    "fetchedAt": "2026-12-16T21:23:08.865Z",
+    "fetchedAt": "2026-12-28T16:03:42.187Z",
     "requestedTitle": "The Amazing Spider-Man 2",
     "source": {
       "description": "For Peter Parker, life is busy. Between taking out the bad guys as Spider-Man and spending time with the person he loves, Gwen Stacy, high school graduation cannot come quickly enough. Peter has not forgotten about the promise he made to Gwen’s father to protect her by staying away, but that is a promise he cannot keep. Things will change for Peter when a new villain, Electro, emerges, an old friend, Harry Osborn, returns, and Peter uncovers new clues about his past.",
@@ -1322,91 +1383,91 @@
     "status": "resolved"
   },
   "x-men-2000": {
-    "fetchedAt": "2026-12-16T21:22:57.707Z",
+    "fetchedAt": "2026-12-28T16:03:29.602Z",
     "requestedTitle": "X-Men",
     "source": {
       "description": "Two mutants, Rogue and Wolverine, come to a private academy for their kind whose resident superhero team, the X-Men, must oppose a terrorist organization with similar powers.",
       "genres": ["Adventure", "Action", "Science Fiction"],
       "imdbUrl": "https://www.imdb.com/title/tt0120903/",
       "posterUrl": "https://image.tmdb.org/t/p/w780/bRDAc4GogyS9ci3ow7UnInOcriN.jpg",
-      "rating": 7.027,
+      "rating": 7,
       "runtime": "1h 44m",
       "traktUrl": "https://app.trakt.tv/movies/x-men-2000"
     },
     "status": "resolved"
   },
   "x2-2003": {
-    "fetchedAt": "2026-12-16T21:22:58.659Z",
+    "fetchedAt": "2026-12-28T16:03:30.647Z",
     "requestedTitle": "X2",
     "source": {
       "description": "Professor Charles Xavier and his team of genetically gifted superheroes face a rising tide of anti-mutant sentiment led by Col. William Stryker. Storm, Wolverine and Jean Grey must join Magneto and Mystique to unhinge Stryker's scheme to exterminate all mutants.",
       "genres": ["Adventure", "Action", "Science Fiction"],
       "imdbUrl": "https://www.imdb.com/title/tt0290334/",
       "posterUrl": "https://image.tmdb.org/t/p/w780/bst4alFUXCxISwdRUKSMhhkrX1M.jpg",
-      "rating": 7.05,
+      "rating": 7.048,
       "runtime": "2h 13m",
       "traktUrl": "https://app.trakt.tv/movies/x2-2003"
     },
     "status": "resolved"
   },
   "x-men-the-last-stand-2006": {
-    "fetchedAt": "2026-12-16T21:22:59.650Z",
+    "fetchedAt": "2026-12-28T16:03:31.702Z",
     "requestedTitle": "X-Men: The Last Stand",
     "source": {
       "description": "When a cure is found to treat mutations, lines are drawn amongst the X-Men led by Professor Charles Xavier, and Magneto's Brotherhood of Mutants.",
       "genres": ["Adventure", "Action", "Science Fiction"],
       "imdbUrl": "https://www.imdb.com/title/tt0376994/",
       "posterUrl": "https://image.tmdb.org/t/p/w780/a2xicU8DpKtRizOHjQLC1JyCSRS.jpg",
-      "rating": 6.429,
+      "rating": 6.4,
       "runtime": "1h 44m",
       "traktUrl": "https://app.trakt.tv/movies/x-men-the-last-stand-2006"
     },
     "status": "resolved"
   },
   "x-men-origins-wolverine-2009": {
-    "fetchedAt": "2026-12-16T21:22:54.975Z",
+    "fetchedAt": "2026-12-28T16:03:26.495Z",
     "requestedTitle": "X-Men Origins: Wolverine",
     "source": {
       "description": "After seeking to live a normal life after 200 years, Logan sets out to avenge a death by undergoing the mutant Weapon X program and becoming Wolverine.",
       "genres": ["Adventure", "Action", "Science Fiction"],
       "imdbUrl": "https://www.imdb.com/title/tt0458525/",
       "posterUrl": "https://image.tmdb.org/t/p/w780/yj8LbTju1p7CUJg7US2unSBk33s.jpg",
-      "rating": 6.3,
+      "rating": 6.302,
       "runtime": "1h 47m",
       "traktUrl": "https://app.trakt.tv/movies/x-men-origins-wolverine-2009"
     },
     "status": "resolved"
   },
   "x-men-first-class-2011": {
-    "fetchedAt": "2026-12-16T21:22:53.114Z",
+    "fetchedAt": "2026-12-28T16:03:24.530Z",
     "requestedTitle": "X-Men: First Class",
     "source": {
       "description": "Before Charles Xavier and Erik Lensherr took the names Professor X and Magneto, they were two young men discovering their powers for the first time. Before they were arch-enemies, they were closest of friends, working together with other mutants (some familiar, some new), to stop the greatest threat the world has ever known.",
       "genres": ["Action", "Science Fiction", "Adventure"],
       "imdbUrl": "https://www.imdb.com/title/tt1270798/",
       "posterUrl": "https://image.tmdb.org/t/p/w780/hNEokmUke0dazoBhttFN0o3L7Xv.jpg",
-      "rating": 7.31,
+      "rating": 7.308,
       "runtime": "2h 12m",
       "traktUrl": "https://app.trakt.tv/movies/x-men-first-class-2011"
     },
     "status": "resolved"
   },
   "the-wolverine-2013": {
-    "fetchedAt": "2026-12-16T21:23:00.582Z",
+    "fetchedAt": "2026-12-28T16:03:32.738Z",
     "requestedTitle": "The Wolverine",
     "source": {
       "description": "Wolverine faces his ultimate nemesis - and tests of his physical, emotional, and mortal limits - in a life-changing voyage to modern-day Japan.",
       "genres": ["Action", "Science Fiction", "Adventure"],
       "imdbUrl": "https://www.imdb.com/title/tt1430132/",
       "posterUrl": "https://image.tmdb.org/t/p/w780/t2wVAcoRlKvEIVSbiYDb8d0QqqS.jpg",
-      "rating": 6.436,
+      "rating": 6.434,
       "runtime": "2h 6m",
       "traktUrl": "https://app.trakt.tv/movies/the-wolverine-2013"
     },
     "status": "resolved"
   },
   "x-men-days-of-future-past-2014": {
-    "fetchedAt": "2026-12-16T21:22:54.015Z",
+    "fetchedAt": "2026-12-28T16:03:25.514Z",
     "requestedTitle": "X-Men: Days of Future Past",
     "source": {
       "description": "The ultimate X-Men ensemble fights a war for the survival of the species across two time periods as they join forces with their younger selves in an epic battle that must change the past – to save our future.",
@@ -1420,7 +1481,7 @@
     "status": "resolved"
   },
   "deadpool-2016": {
-    "fetchedAt": "2026-12-16T21:23:01.517Z",
+    "fetchedAt": "2026-12-28T16:03:33.821Z",
     "requestedTitle": "Deadpool",
     "source": {
       "description": "The origin story of former Special Forces operative turned mercenary Wade Wilson, who, after being subjected to a rogue experiment that leaves him with accelerated healing powers, adopts the alter ego Deadpool. Armed with his new abilities and a dark, twisted sense of humor, Deadpool hunts down the man who nearly destroyed his life.",
@@ -1434,7 +1495,7 @@
     "status": "resolved"
   },
   "x-men-apocalypse-2016": {
-    "fetchedAt": "2026-12-16T21:22:55.880Z",
+    "fetchedAt": "2026-12-28T16:03:27.514Z",
     "requestedTitle": "X-Men: Apocalypse",
     "source": {
       "description": "After the re-emergence of the world's first mutant, world-destroyer Apocalypse, the X-Men must unite to defeat his extinction level plan.",
@@ -1448,7 +1509,7 @@
     "status": "resolved"
   },
   "logan-2017": {
-    "fetchedAt": "2026-12-16T21:23:04.261Z",
+    "fetchedAt": "2026-12-28T16:03:37.023Z",
     "requestedTitle": "Logan",
     "source": {
       "description": "In the near future, a weary Logan cares for an ailing Professor X in a hideout on the Mexican border. But Logan's attempts to hide from the world and his legacy are upended when a young mutant arrives, pursued by dark forces.",
@@ -1462,154 +1523,154 @@
     "status": "resolved"
   },
   "deadpool-2-2018": {
-    "fetchedAt": "2026-12-16T21:23:02.435Z",
+    "fetchedAt": "2026-12-28T16:03:34.849Z",
     "requestedTitle": "Deadpool 2",
     "source": {
       "description": "Wisecracking mercenary Deadpool battles the evil and powerful Cable and other bad guys to save a boy's life.",
       "genres": ["Action", "Comedy", "Adventure"],
       "imdbUrl": "https://www.imdb.com/title/tt5463162/",
       "posterUrl": "https://image.tmdb.org/t/p/w780/gyfPKfFYcVW54MoqhYlwwDDIfJR.jpg",
-      "rating": 7.486,
+      "rating": 7.485,
       "runtime": "2h",
       "traktUrl": "https://app.trakt.tv/movies/deadpool-2-2018"
     },
     "status": "resolved"
   },
   "dark-phoenix-2019": {
-    "fetchedAt": "2026-12-16T21:22:56.795Z",
+    "fetchedAt": "2026-12-28T16:03:28.557Z",
     "requestedTitle": "Dark Phoenix",
     "source": {
       "description": "The X-Men face their most formidable and powerful foe when one of their own, Jean Grey, starts to spiral out of control. During a rescue mission in outer space, Jean is nearly killed when she's hit by a mysterious cosmic force. Once she returns home, this force not only makes her infinitely more powerful, but far more unstable. The X-Men must now band together to save her soul and battle aliens that want to use Grey's new abilities to rule the galaxy.",
       "genres": ["Science Fiction", "Action", "Adventure"],
       "imdbUrl": "https://www.imdb.com/title/tt6565702/",
       "posterUrl": "https://image.tmdb.org/t/p/w780/cCTJPelKGLhALq3r51A9uMonxKj.jpg",
-      "rating": 5.955,
+      "rating": 6,
       "runtime": "1h 54m",
       "traktUrl": "https://app.trakt.tv/movies/dark-phoenix-2019"
     },
     "status": "resolved"
   },
   "the-new-mutants-2020": {
-    "fetchedAt": "2026-12-16T21:23:03.355Z",
+    "fetchedAt": "2026-12-28T16:03:35.888Z",
     "requestedTitle": "The New Mutants",
     "source": {
       "description": "Five young mutants, just discovering their abilities while held in a secret facility against their will, fight to escape their past sins and save themselves.",
       "genres": ["Science Fiction", "Horror"],
       "imdbUrl": "https://www.imdb.com/title/tt4682266/",
       "posterUrl": "https://image.tmdb.org/t/p/w780/xiDGcXJTvu1lazFRYip6g1eLt9c.jpg",
-      "rating": 6.035,
+      "rating": 6,
       "runtime": "1h 34m",
       "traktUrl": "https://app.trakt.tv/movies/the-new-mutants-2020"
     },
     "status": "resolved"
   },
   "fantastic-four-2005": {
-    "fetchedAt": "2026-12-16T21:23:09.801Z",
+    "fetchedAt": "2026-12-28T16:03:43.249Z",
     "requestedTitle": "Fantastic Four",
     "source": {
       "description": "During a space voyage, four scientists are altered by cosmic rays: Reed Richards gains the ability to stretch his body; Sue Storm can become invisible; Johnny Storm controls fire; and Ben Grimm is turned into a super-strong … thing. Together, these \"Fantastic Four\" must now thwart the evil plans of Dr. Doom and save the world from certain destruction.",
       "genres": ["Action", "Fantasy", "Science Fiction"],
       "imdbUrl": "https://www.imdb.com/title/tt0120667/",
       "posterUrl": "https://image.tmdb.org/t/p/w780/4YMcYEFS8sFuW3soP1HVmgR3cSm.jpg",
-      "rating": 5.816,
+      "rating": 5.8,
       "runtime": "2h 5m",
       "traktUrl": "https://app.trakt.tv/movies/fantastic-four-2005"
     },
     "status": "resolved"
   },
   "fantastic-four-rise-of-the-silver-surfer": {
-    "fetchedAt": "2026-12-16T21:23:10.724Z",
+    "fetchedAt": "2026-12-28T16:03:44.285Z",
     "requestedTitle": "Fantastic Four: Rise of the Silver Surfer",
     "source": {
       "description": "The Fantastic Four return to the big screen as a new and all powerful enemy threatens the Earth. The seemingly unstoppable 'Silver Surfer', but all is not what it seems and there are old and new enemies that pose a greater threat than the intrepid superheroes realize.",
       "genres": ["Science Fiction", "Adventure", "Action"],
       "imdbUrl": "https://www.imdb.com/title/tt0486576/",
       "posterUrl": "https://image.tmdb.org/t/p/w780/9wRfzTcMyyzkQxVDqBHv8RwuZOv.jpg",
-      "rating": 5.64,
+      "rating": 5.641,
       "runtime": "1h 32m",
       "traktUrl": "https://app.trakt.tv/movies/fantastic-four-rise-of-the-silver-surfer-2007"
     },
     "status": "resolved"
   },
   "fantastic-four-2015": {
-    "fetchedAt": "2026-12-16T21:23:11.732Z",
+    "fetchedAt": "2026-12-28T16:03:45.352Z",
     "requestedTitle": "Fantastic Four",
     "source": {
       "description": "Four young outsiders teleport to a dangerous universe, which alters their physical form in shocking ways. Their lives irrevocably upended, the team must learn to harness their daunting new abilities and work together to save Earth from a former friend turned enemy.",
       "genres": ["Action", "Adventure", "Science Fiction"],
       "imdbUrl": "https://www.imdb.com/title/tt1502712/",
       "posterUrl": "https://image.tmdb.org/t/p/w780/cDroz5qSlP8xZ6tOpeYoPkBvKyL.jpg",
-      "rating": 4.433,
+      "rating": 4.4,
       "runtime": "1h 40m",
       "traktUrl": "https://app.trakt.tv/movies/fantastic-four-2015"
     },
     "status": "resolved"
   },
   "blade-1998": {
-    "fetchedAt": "2026-12-16T21:23:12.649Z",
+    "fetchedAt": "2026-12-28T16:03:46.375Z",
     "requestedTitle": "Blade",
     "source": {
       "description": "The Daywalker known as \"Blade\" - a half-vampire, half-mortal man - becomes the protector of humanity against an underground army of vampires.",
       "genres": ["Horror", "Action"],
       "imdbUrl": "https://www.imdb.com/title/tt0120611/",
       "posterUrl": "https://image.tmdb.org/t/p/w780/oWT70TvbsmQaqyphCZpsnQR7R32.jpg",
-      "rating": 6.862,
+      "rating": 6.864,
       "runtime": "2h 1m",
       "traktUrl": "https://app.trakt.tv/movies/blade-1998"
     },
     "status": "resolved"
   },
   "blade-ii-2002": {
-    "fetchedAt": "2026-12-16T21:23:13.544Z",
+    "fetchedAt": "2026-12-28T16:03:47.435Z",
     "requestedTitle": "Blade II",
     "source": {
       "description": "Blade forms an uneasy alliance with the vampire council in order to combat the Reapers, who are feeding on vampires.",
-      "genres": ["Fantasy", "Horror", "Action", "Thriller"],
+      "genres": ["Horror", "Action", "Science Fiction"],
       "imdbUrl": "https://www.imdb.com/title/tt0187738/",
       "posterUrl": "https://image.tmdb.org/t/p/w780/wAn6VYamKbnOtfyTZ6arVtkMzDv.jpg",
-      "rating": 6.6,
+      "rating": 6.578,
       "runtime": "1h 57m",
       "traktUrl": "https://app.trakt.tv/movies/blade-ii-2002"
     },
     "status": "resolved"
   },
   "blade-trinity-2004": {
-    "fetchedAt": "2026-12-16T21:23:14.461Z",
+    "fetchedAt": "2026-12-28T16:03:48.480Z",
     "requestedTitle": "Blade: Trinity",
     "source": {
       "description": "For years, Blade has fought against the vampires in the cover of the night. But now, after falling into the crosshairs of the FBI, he is forced out into the daylight, where he is driven to join forces with a clan of human vampire hunters he never knew existed—The Nightstalkers. Together with Abigail and Hannibal, two deftly trained Nightstalkers, Blade follows a trail of blood to the ancient creature that is also hunting him—the original vampire, Dracula.",
-      "genres": ["Action", "Horror", "Science Fiction"],
+      "genres": ["Action", "Horror"],
       "imdbUrl": "https://www.imdb.com/title/tt0359013/",
       "posterUrl": "https://image.tmdb.org/t/p/w780/6f7iXvPOnf83MaLB1JmPzUor1rr.jpg",
-      "rating": 5.86,
+      "rating": 5.9,
       "runtime": "1h 53m",
       "traktUrl": "https://app.trakt.tv/movies/blade-trinity-2004"
     },
     "status": "resolved"
   },
   "daredevil-2003": {
-    "fetchedAt": "2026-12-16T21:23:15.462Z",
+    "fetchedAt": "2026-12-28T16:03:49.606Z",
     "requestedTitle": "Daredevil",
     "source": {
       "description": "By day, blind attorney Matt Murdock toils for justice in Hell's Kitchen. By night, he's Daredevil, The Man Without Fear - a powerful, masked vigilante stalking the dark streets with an uncanny \"radar sense\" that allows him to \"see\" with superhuman capabilities. But when the love of his life, fiery Elektra Natchios, is targeted by New York City's ruthless Kingpin of crime and his deadly assassin Bullseye, Daredevil may be about to meet his match.",
       "genres": ["Fantasy", "Action"],
       "imdbUrl": "https://www.imdb.com/title/tt0287978/",
       "posterUrl": "https://image.tmdb.org/t/p/w780/oCDBwSkntYamuw8VJIxMRCtDBmi.jpg",
-      "rating": 5.302,
+      "rating": 5.3,
       "runtime": "1h 43m",
       "traktUrl": "https://app.trakt.tv/movies/daredevil-2003"
     },
     "status": "resolved"
   },
   "elektra-2005": {
-    "fetchedAt": "2026-12-16T21:23:16.450Z",
+    "fetchedAt": "2026-12-28T16:03:50.594Z",
     "requestedTitle": "Elektra",
     "source": {
       "description": "Elektra the warrior survives a near-death experience, becomes an assassin-for-hire, and tries to protect her two latest targets, a single father and his young daughter, from a group of supernatural assassins.",
       "genres": ["Action", "Fantasy", "Adventure"],
       "imdbUrl": "https://www.imdb.com/title/tt0357277/",
       "posterUrl": "https://image.tmdb.org/t/p/w780/delKBZg2QeVH2FMdU7YOuZSIG4Q.jpg",
-      "rating": 5.038,
+      "rating": 5.036,
       "runtime": "1h 37m",
       "traktUrl": "https://app.trakt.tv/movies/elektra-2005"
     },
