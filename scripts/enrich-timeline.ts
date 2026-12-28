@@ -3,7 +3,7 @@
 import { resolve } from "node:path";
 import type { ITitle } from "@valhalladev/movier";
 import { getTitleDetailsByIMDBId, getTitleDetailsByName } from "@valhalladev/movier";
-import { isMetadataCacheRecordStale } from "../app/data/metadata-freshness";
+import { isMetadataCacheRecordStale, matchesMetadataSeed } from "../app/data/metadata-freshness";
 import { log } from "../app/lib/console";
 import { fetchSeasonPoster, fetchSeededMovieMetadata } from "./tmdb-metadata";
 
@@ -176,13 +176,8 @@ let failed = 0;
 for (const entry of curatedChronology) {
     const cachedEntry = cache[entry.slug];
     if (
-        !(
-            refresh ||
-            isMetadataCacheRecordStale(cachedEntry) ||
-            (entry.status === "released" &&
-                entry.season &&
-                !cachedEntry?.source?.traktUrl.endsWith(`/seasons/${entry.season}`))
-        )
+        !(refresh || isMetadataCacheRecordStale(cachedEntry)) &&
+        matchesMetadataSeed(entry, cachedEntry)
     ) {
         skipped += 1;
         log.info(`Skipping ${entry.title}, cached metadata is current.`);
