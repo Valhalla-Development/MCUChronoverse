@@ -1,5 +1,5 @@
 import { expect, test } from "bun:test";
-import { chronology, curatedChronology } from "./chronology";
+import { chronology, curatedChronology, validateChronology } from "./chronology";
 import titleMetadata from "./title-metadata.json";
 
 test("every seed has one resolved provider record with its own identity and artwork", () => {
@@ -30,4 +30,27 @@ test("released entries have real runtimes and scores, upcoming titles have no ra
             expect(entry.rating).toBeUndefined();
         }
     }
+});
+
+test("only announcements allow partial dates and impossible dates are rejected", () => {
+    const [entry] = chronology;
+    for (const releaseDate of ["2028", "2028-10"]) {
+        expect(validateChronology([{ ...entry, releaseDate }])).toHaveLength(1);
+        expect(validateChronology([{ ...entry, status: "announced", releaseDate }])).toEqual([]);
+    }
+    for (const releaseDate of ["2027-02-29", "2027-13", "2027-0", "2027-02-30"]) {
+        expect(validateChronology([{ ...entry, status: "announced", releaseDate }])).toHaveLength(
+            1
+        );
+    }
+});
+
+test("a show can share an IMDb ID across seasons but never repeat a season", () => {
+    const first = { ...chronology[0], season: 1 };
+    const second = { ...first, chronologyOrder: 20, slug: "second-season" };
+    expect(validateChronology([first, second])).toEqual([
+        { message: "Duplicate IMDb title and season", slug: second.slug },
+    ]);
+    expect(validateChronology([first, { ...second, season: 2 }])).toEqual([]);
+    expect(validateChronology([{ ...first, season: 0 }])).toHaveLength(1);
 });

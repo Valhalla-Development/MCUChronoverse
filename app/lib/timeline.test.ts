@@ -297,12 +297,28 @@ describe("timeline filters", () => {
         expect(filters.order).toBe("chronology");
     });
 
+    test("keeps imprecise announcements at the end of their own release window", () => {
+        const dates = ["2028", "2028-10", "2029-01-01", "2028-10-30", "2028-11-02"];
+        const entries = dates.map((releaseDate) => ({
+            ...chronology[0],
+            status: "announced" as const,
+            releaseDate,
+        }));
+        expect(
+            filterTimeline(entries, { ...emptyTimelineFilters, order: "release" }).map(
+                (entry) => entry.releaseDate
+            )
+        ).toEqual(["2028-10-30", "2028-10", "2028-11-02", "2028", "2029-01-01"]);
+    });
+
     test("sorts and serializes release order", () => {
         const entries = filterTimeline(chronology, {
             ...emptyTimelineFilters,
             order: "release",
         });
-        const releaseDates = entries.map((entry) => entry.releaseDate);
+        const releaseDates = entries
+            .map((entry) => entry.releaseDate)
+            .filter((date) => date.length === 10);
 
         expect(releaseDates).toEqual([...releaseDates].sort());
         expect(

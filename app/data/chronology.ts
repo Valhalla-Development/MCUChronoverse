@@ -1817,10 +1817,25 @@ export interface ChronologyIssue {
     slug: string;
 }
 
+const releaseDatePattern = /^\d{4}(?:-\d{2}(?:-\d{2})?)?$/u;
+const imdbUrlPattern = /^https:\/\/www\.imdb\.com\/title\/tt\d+\/$/u;
+
+function validReleaseDate({ releaseDate, status }: TimelineEntry) {
+    if (
+        !releaseDatePattern.test(releaseDate) ||
+        (status === "released" && releaseDate.length !== 10)
+    ) {
+        return false;
+    }
+    const date = new Date(releaseDate);
+    return Number.isFinite(date.getTime()) && date.toISOString().startsWith(releaseDate);
+}
+
 export function validateChronology(entries: readonly TimelineEntry[]): ChronologyIssue[] {
     const issues: ChronologyIssue[] = [];
     const orders = new Set<number>();
     const slugs = new Set<string>();
+    const identities = new Set<string>();
 
     for (const entry of entries) {
         if (orders.has(entry.chronologyOrder)) {
@@ -1829,14 +1844,24 @@ export function validateChronology(entries: readonly TimelineEntry[]): Chronolog
                 slug: entry.slug,
             });
         }
+        const identity = `${entry.imdbUrl}:${entry.season ?? "title"}`;
         if (slugs.has(entry.slug)) {
             issues.push({ message: "Duplicate slug", slug: entry.slug });
+        } else if (identities.has(identity)) {
+            issues.push({ message: "Duplicate IMDb title and season", slug: entry.slug });
         }
-        if (Number.isNaN(Date.parse(entry.releaseDate))) {
+        if (!(entry.imdbUrl && imdbUrlPattern.test(entry.imdbUrl))) {
+            issues.push({ message: "Invalid IMDb URL", slug: entry.slug });
+        }
+        if (entry.season !== undefined && !(Number.isInteger(entry.season) && entry.season > 0)) {
+            issues.push({ message: "Invalid season", slug: entry.slug });
+        }
+        if (!validReleaseDate(entry)) {
             issues.push({ message: "Invalid release date", slug: entry.slug });
         }
         orders.add(entry.chronologyOrder);
         slugs.add(entry.slug);
+        identities.add(identity);
     }
 
     return issues;

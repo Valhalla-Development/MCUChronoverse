@@ -132,7 +132,8 @@ function compareTimelineEntries(
 ): number {
     if (order === "release") {
         return (
-            left.releaseDate.localeCompare(right.releaseDate) ||
+            // Show dates with unknown days or months last within their announced window.
+            left.releaseDate.padEnd(10, "9").localeCompare(right.releaseDate.padEnd(10, "9")) ||
             left.chronologyOrder - right.chronologyOrder
         );
     }

@@ -28,6 +28,7 @@ export type Saga =
     | "Daredevil and Elektra Universe"
     | "Fantastic Four Universe"
     | "Infinity Saga"
+    | "Marvel Studios"
     | "Multiverse Saga"
     | "Sony Spider-Man Universe"
     | "Fox X-Men Universe";
@@ -52,6 +53,7 @@ export interface TimelineEntry {
     rating?: number;
     /** Other histories represented by a shared story or a time-travel junction. */
     relatedUniverses?: readonly string[];
+    /** ISO calendar date. Announcements may specify only a year or year and month. */
     releaseDate: string;
     runtime: string;
     saga: Saga;
