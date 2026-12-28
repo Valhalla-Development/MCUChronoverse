@@ -76,7 +76,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         imdbUrl: "https://www.imdb.com/title/tt3067038/",
         phase: "Phase Two",
         placement: "1946",
-        releaseDate: "2013-09-24",
+        releaseDate: "2013-09-03",
         saga: "Infinity Saga",
         slug: "agent-carter-one-shot",
         status: "released",
@@ -246,7 +246,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         imdbUrl: "https://www.imdb.com/title/tt3438640/",
         phase: "Phase Two",
         placement: "Early 2014",
-        releaseDate: "2014-02-25",
+        releaseDate: "2014-02-04",
         saga: "Infinity Saga",
         slug: "all-hail-the-king",
         status: "released",
@@ -257,6 +257,8 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         chronologyOrder: 170,
         contentType: "film",
         creditScenes: { after: true, during: true },
+        description:
+            "Steve Rogers and Natasha Romanoff investigate a conspiracy in Washington, DC, while a mysterious assassin closes in.",
         imdbUrl: "https://www.imdb.com/title/tt1843866/",
         phase: "Phase Two",
         placement: "2014",
@@ -529,6 +531,8 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
     {
         chronologyOrder: 360,
         contentType: "series",
+        description:
+            "A former Marine uncovers a conspiracy that reaches far beyond his own family as he seeks justice in New York.",
         imdbUrl: "https://www.imdb.com/title/tt5675620/",
         phase: "Phase Three",
         placement: "2016",
@@ -1088,6 +1092,8 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         chronologyOrder: 740,
         contentType: "film",
         creditScenes: { after: true, during: true },
+        description:
+            "Hunted by the authorities, Blade teams up with a group of vampire hunters to confront an ancient threat.",
         imdbUrl: "https://www.imdb.com/title/tt0359013/",
         note: "The final film in the original Blade trilogy.",
         placement: "2004",
@@ -1425,6 +1431,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
     {
         chronologyOrder: 980,
         contentType: "special",
+        creditScenes: { after: false, during: false },
         imdbUrl: "https://www.imdb.com/title/tt15318872/",
         phase: "Phase Four",
         placement: "Late 2025",
@@ -1438,6 +1445,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
     {
         chronologyOrder: 990,
         contentType: "special",
+        creditScenes: { after: true, during: false },
         imdbUrl: "https://www.imdb.com/title/tt13623136/",
         phase: "Phase Four",
         placement: "Christmas 2025",
@@ -1716,6 +1724,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
     {
         chronologyOrder: 1180,
         contentType: "special",
+        creditScenes: { after: false, during: false },
         imdbUrl: "https://www.imdb.com/title/tt36042156/",
         phase: "Phase Six",
         placement: "2027",

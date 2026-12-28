@@ -9,6 +9,8 @@ Reviewed 28 December 2026. The order is a viewing guide. A branch’s position i
 - [Disney UK](https://press.disney.co.uk/press-kit/visionquest-press-kit) dates VisionQuest to 14 October 2026. [Terry Matalas](https://www.techradar.com/streaming/disney-plus/visionquest-marvel-timeline) places it near Spider-Man: Brand New Day.
 - [Disney UK](https://press.disney.co.uk/news/marvel-studios-avengers-doomsday-debuts-new-trailer-and-poster/) confirms 16 December 2026 for Avengers: Doomsday. Its position after VisionQuest remains appropriate. [GamesRadar](https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-timeline/) points to 2028 on Earth-616, while [The Direct](https://thedirect.com/article/avengers-endgame-encore-doomsday-mcu-timeline-placement) interprets a January 2029 timestamp differently. Keep the year open.
 
+For shorts, use the first documented public home release when it predates the disc. [Agent Carter](https://cinemovie.tv/index.php/coming-soon/marvel-one-shot-agent-carter-movie-clip) accompanied Iron Man 3 digitally on 3 September 2013. [All Hail the King](https://voicesfromkrypton.net/all-hail-the-king-writerdirector-drew-pearce-vfk-exclusive/) followed on 4 February 2014 with Thor: The Dark World.
+
 ## Credit scenes
 
 Count additional scenes in the standard cut. Audio, text and tributes alone do not count. Alternative cuts and promotions may differ. The linked coverage can contain spoilers.
@@ -22,6 +24,8 @@ Count additional scenes in the standard cut. Audio, text and tributes alone do n
 | The Marvels                | Yes    | No    | [Digital Spy](https://www.digitalspy.com/movies/a45766341/the-marvels-credit-scenes-how-many/)                                                                                                                                             |
 | Spider-Man: Brand New Day  | No     | Yes   | [Looper](https://www.looper.com/2226983/spider-man-brand-new-day-post-credits-scene/)                                                                                                                                                      |
 | Avengers: Doomsday         | No     | Yes   | [TheWrap](https://www.thewrap.com/creative-content/movies/how-many-post-credits-scenes-avengers-doomsday/) and [the wider rollout](https://www.thewrap.com/creative-content/movies/avengers-doomsday-post-credits-scene-on-every-showing/) |
+
+For the standalone specials, [Werewolf by Night](https://comicbook.com/tv-shows/news/werewolf-by-night-why-no-post-credit-scene-revealed/) and [The Punisher: One Last Kill](https://comicbook.com/tv-shows/feature/punisher-one-last-kills-post-credits-scene-decision-was-the-right-choice-continues-an-mcu-trend/) have no additional scene. [The Guardians of the Galaxy Holiday Special](https://www.thedigitalfix.com/marvel-cinematic-universe/does-the-guardians-holiday-special-post-credit-scene) has one at the end.
 
 ## Provider data
 

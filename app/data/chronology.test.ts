@@ -54,3 +54,15 @@ test("a show can share an IMDb ID across seasons but never repeat a season", () 
     expect(validateChronology([first, { ...second, season: 2 }])).toEqual([]);
     expect(validateChronology([{ ...first, season: 0 }])).toHaveLength(1);
 });
+
+test("released films and specials have explicit credit scene information", () => {
+    for (const entry of chronology) {
+        if (
+            entry.status === "released" &&
+            (entry.contentType === "film" || entry.contentType === "special")
+        ) {
+            expect(typeof entry.creditScenes?.during).toBe("boolean");
+            expect(typeof entry.creditScenes?.after).toBe("boolean");
+        }
+    }
+});
