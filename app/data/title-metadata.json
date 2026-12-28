@@ -900,7 +900,7 @@
     "status": "resolved"
   },
   "marvel-zombies": {
-    "fetchedAt": "2026-12-28T16:03:54.649Z",
+    "fetchedAt": "2026-12-28T16:12:50.586Z",
     "requestedTitle": "Marvel Zombies",
     "source": {
       "description": "After the Avengers are overtaken by a zombie plague, a group of survivors discover the key to bringing an end to the super-powered undead, racing across a dystopian landscape and risking their lives to save their world.",
@@ -914,10 +914,10 @@
         "Science Fiction"
       ],
       "imdbUrl": "https://www.imdb.com/title/tt16027014/",
-      "posterUrl": "https://m.media-amazon.com/images/M/MV5BNGNkYjI3ZWUtN2MzMS00NDg5LWE5MmYtZGE4Zjc0OGVhODM4XkEyXkFqcGc@._V1_.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w780/wofiHMsXxmp0lTafcBrgciSxBVx.jpg",
       "rating": 7,
       "runtime": "32m",
-      "traktUrl": "https://app.trakt.tv/shows/marvel-zombies"
+      "traktUrl": "https://app.trakt.tv/shows/marvel-zombies/seasons/1"
     },
     "status": "resolved"
   },
@@ -1833,6 +1833,181 @@
       "rating": 7.5,
       "runtime": "33m",
       "traktUrl": "https://app.trakt.tv/shows/your-friendly-neighborhood-spider-man/seasons/1"
+    },
+    "status": "resolved"
+  },
+  "your-friendly-neighborhood-spider-man-season-2": {
+    "fetchedAt": "2026-12-28T16:12:52.446Z",
+    "requestedTitle": "Your Friendly Neighborhood Spider-Man Season 2",
+    "source": {
+      "description": "Peter Parker is on his way to becoming a hero, but his path to get there is anything but ordinary.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Science Fiction"
+      ],
+      "imdbUrl": "https://www.imdb.com/title/tt16027074/",
+      "posterUrl": "https://image.tmdb.org/t/p/w780/rAgl03cfcLgPSzeozownXAdhDkw.jpg",
+      "runtime": "",
+      "traktUrl": "https://app.trakt.tv/shows/your-friendly-neighborhood-spider-man/seasons/2"
+    },
+    "status": "resolved"
+  },
+  "marvel-zombies-winter-soldier": {
+    "fetchedAt": "2026-12-28T16:12:54.053Z",
+    "requestedTitle": "Marvel Zombies: Winter Soldier",
+    "source": {
+      "description": "After the Avengers are overtaken by a zombie plague, a group of survivors discover the key to bringing an end to the super-powered undead, racing across a dystopian landscape and risking their lives to save their world.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Horror",
+        "Science Fiction"
+      ],
+      "imdbUrl": "https://www.imdb.com/title/tt16027014/",
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BNGNkYjI3ZWUtN2MzMS00NDg5LWE5MmYtZGE4Zjc0OGVhODM4XkEyXkFqcGc@._V1_.jpg",
+      "runtime": "",
+      "traktUrl": "https://app.trakt.tv/shows/marvel-zombies"
+    },
+    "status": "resolved"
+  },
+  "daredevil-born-again-season-3": {
+    "fetchedAt": "2026-12-28T16:12:55.672Z",
+    "requestedTitle": "Daredevil: Born Again Season 3",
+    "source": {
+      "description": "Matt Murdock finds himself on a collision course with Wilson Fisk when their past identities begin to emerge.",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama",
+        "Fantasy",
+        "Science Fiction",
+        "Thriller"
+      ],
+      "imdbUrl": "https://www.imdb.com/title/tt18923754/",
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BNDBkMWRhMzEtM2M0Ny00OGZhLThkZGMtMTY1NWUwZWNhODdiXkEyXkFqcGc@._V1_.jpg",
+      "runtime": "",
+      "traktUrl": "https://app.trakt.tv/shows/daredevil-born-again"
+    },
+    "status": "resolved"
+  },
+  "x-men-97-season-3": {
+    "fetchedAt": "2026-12-28T16:12:57.471Z",
+    "requestedTitle": "X-Men '97 Season 3",
+    "source": {
+      "description": "A band of mutants use their uncanny gifts to protect a world that hates and fears them; they're challenged like never before, forced to face a dangerous and unexpected new future.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Drama",
+        "Science Fiction"
+      ],
+      "imdbUrl": "https://www.imdb.com/title/tt16026746/",
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BZDE0Zjk5OGYtZTk3OC00ZDZhLWE2NGQtNzc3NmJhNjljYzY5XkEyXkFqcGc@._V1_.jpg",
+      "runtime": "",
+      "traktUrl": "https://app.trakt.tv/shows/x-men-97"
+    },
+    "status": "resolved"
+  },
+  "x-men-2028": {
+    "fetchedAt": "2026-12-28T16:12:58.526Z",
+    "requestedTitle": "Untitled X-Men Film",
+    "source": {
+      "description": "A film set in the Marvel Cinematic Universe (MCU) based on the Marvel Comics team. Plot TBA.",
+      "genres": ["Science Fiction", "Action", "Adventure"],
+      "imdbUrl": "https://www.imdb.com/title/tt29347085/",
+      "posterUrl": "https://image.tmdb.org/t/p/w780/jSn3jOzI91dOx4aVdfMrirWXH6R.jpg",
+      "runtime": "",
+      "traktUrl": "https://app.trakt.tv/movies/untitled-x-men-film-2028"
+    },
+    "status": "resolved"
+  },
+  "ghost-rider-2028": {
+    "fetchedAt": "2026-12-28T16:12:59.517Z",
+    "requestedTitle": "Ghost Rider",
+    "source": {
+      "description": "A film set in the Marvel Cinematic Universe (MCU) based on the Marvel Comics character of the same name. Plot TBA.",
+      "genres": ["Fantasy"],
+      "imdbUrl": "https://www.imdb.com/title/tt43711959/",
+      "posterUrl": "https://image.tmdb.org/t/p/w780/zgC1zo3lyujoEiIMnUrHltvPmZg.jpg",
+      "runtime": "",
+      "traktUrl": "https://app.trakt.tv/movies/ghost-rider-2028"
+    },
+    "status": "resolved"
+  },
+  "marvel-zombies-fist-of-khonshu": {
+    "fetchedAt": "2026-12-28T16:13:01.265Z",
+    "requestedTitle": "Marvel Zombies: Fist of Khonshu",
+    "source": {
+      "description": "After the Avengers are overtaken by a zombie plague, a group of survivors discover the key to bringing an end to the super-powered undead, racing across a dystopian landscape and risking their lives to save their world.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Horror",
+        "Science Fiction"
+      ],
+      "imdbUrl": "https://www.imdb.com/title/tt16027014/",
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BNGNkYjI3ZWUtN2MzMS00NDg5LWE5MmYtZGE4Zjc0OGVhODM4XkEyXkFqcGc@._V1_.jpg",
+      "runtime": "",
+      "traktUrl": "https://app.trakt.tv/shows/marvel-zombies"
+    },
+    "status": "resolved"
+  },
+  "black-panther-3": {
+    "fetchedAt": "2026-12-28T16:13:02.248Z",
+    "requestedTitle": "Black Panther 3",
+    "source": {
+      "description": "T'Challa's son, T'Challa, comes of age with eyes on the crown of Wakanda.",
+      "genres": ["Science Fiction", "Action", "Adventure"],
+      "imdbUrl": "https://www.imdb.com/title/tt37884905/",
+      "posterUrl": "https://image.tmdb.org/t/p/w780/zJc9fYZxgq4yzI0Oru2e1Cf3a3V.jpg",
+      "runtime": "",
+      "traktUrl": "https://app.trakt.tv/movies/black-panther-3-2028"
+    },
+    "status": "resolved"
+  },
+  "zodiac": {
+    "fetchedAt": "2026-12-28T16:13:03.606Z",
+    "requestedTitle": "Zodiac",
+    "source": {
+      "description": "Two spies pursue targets who possess special abilities.",
+      "genres": ["Action", "Adventure", "Science Fiction", "Thriller"],
+      "imdbUrl": "https://www.imdb.com/title/tt48440833/",
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BNDAwMTc4ZDctOWVlOC00NjA3LWExMTctZmQ2YjVkOWFjODRmXkEyXkFqcGc@._V1_.jpg",
+      "runtime": "",
+      "traktUrl": "https://app.trakt.tv/shows/zodiac-329329"
+    },
+    "status": "resolved"
+  },
+  "marvel-zombies-the-last-guardian": {
+    "fetchedAt": "2026-12-28T16:13:05.242Z",
+    "requestedTitle": "Marvel Zombies: The Last Guardian",
+    "source": {
+      "description": "After the Avengers are overtaken by a zombie plague, a group of survivors discover the key to bringing an end to the super-powered undead, racing across a dystopian landscape and risking their lives to save their world.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Horror",
+        "Science Fiction"
+      ],
+      "imdbUrl": "https://www.imdb.com/title/tt16027014/",
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BNGNkYjI3ZWUtN2MzMS00NDg5LWE5MmYtZGE4Zjc0OGVhODM4XkEyXkFqcGc@._V1_.jpg",
+      "runtime": "",
+      "traktUrl": "https://app.trakt.tv/shows/marvel-zombies"
     },
     "status": "resolved"
   }

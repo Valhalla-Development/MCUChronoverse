@@ -117,17 +117,41 @@ describe("timeline branches", () => {
         const expected = new Map([
             ["TVA / Multiverse", ["loki-season-1", "loki-season-2"]],
             ["Multiverse", ["what-if-season-1", "what-if-season-2", "what-if-season-3"]],
-            ["Earth-89521", ["marvel-zombies"]],
+            [
+                "Earth-89521",
+                [
+                    "marvel-zombies",
+                    "marvel-zombies-winter-soldier",
+                    "marvel-zombies-fist-of-khonshu",
+                    "marvel-zombies-the-last-guardian",
+                ],
+            ],
             ["Team Thor", ["team-thor-part-1", "team-thor-part-2", "team-darryl"]],
             ["Venom", ["venom-2018", "venom-let-there-be-carnage", "venom-the-last-dance"]],
-            ["X-Men '97", ["x-men-97-season-1", "x-men-97-season-2"]],
-            ["Animated Spider-Man", ["your-friendly-neighborhood-spider-man-season-1"]],
+            ["X-Men '97", ["x-men-97-season-1", "x-men-97-season-2", "x-men-97-season-3"]],
+            [
+                "Animated Spider-Man",
+                [
+                    "your-friendly-neighborhood-spider-man-season-1",
+                    "your-friendly-neighborhood-spider-man-season-2",
+                ],
+            ],
             ["Earth-121698", ["fantastic-four-2005", "fantastic-four-rise-of-the-silver-surfer"]],
             ["Earth-15866", ["fantastic-four-2015"]],
             ["Earth-26320", ["blade-1998", "blade-ii-2002", "blade-trinity-2004"]],
             ["Earth-701306", ["daredevil-2003", "elektra-2005"]],
             ["Earth-828", ["the-fantastic-four-first-steps"]],
-            ["TBD", ["avengers-secret-wars"]],
+            [
+                "TBD",
+                [
+                    "avengers-secret-wars",
+                    "daredevil-born-again-season-3",
+                    "x-men-2028",
+                    "ghost-rider-2028",
+                    "black-panther-3",
+                    "zodiac",
+                ],
+            ],
         ]);
         for (const order of ["chronology", "release"] as const) {
             const ordered = filterTimeline(chronology, { ...emptyTimelineFilters, order });
@@ -360,7 +384,7 @@ describe("timeline branches", () => {
             Array.from({ length: entries.length - mainEntries.length }, () => 1.7)
         );
         const withoutTail = createTimelineLayout(
-            entries.filter((entry) => entry.universe !== "TBD")
+            entries.filter((entry) => entry.status !== "announced")
         );
         expect(withoutTail.streams[0].curve.getPoints(500)).toEqual(
             original.streams[0].curve.getPoints(500)

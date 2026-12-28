@@ -175,7 +175,15 @@ let failed = 0;
 
 for (const entry of curatedChronology) {
     const cachedEntry = cache[entry.slug];
-    if (!(refresh || isMetadataCacheRecordStale(cachedEntry))) {
+    if (
+        !(
+            refresh ||
+            isMetadataCacheRecordStale(cachedEntry) ||
+            (entry.status === "released" &&
+                entry.season &&
+                !cachedEntry?.source?.traktUrl.endsWith(`/seasons/${entry.season}`))
+        )
+    ) {
         skipped += 1;
         log.info(`Skipping ${entry.title}, cached metadata is current.`);
         continue;
@@ -193,12 +201,15 @@ for (const entry of curatedChronology) {
                   await fetchSeededMovieMetadata(entry.imdbUrl, token, entry.status)
                 : selectTitleData(await lookupTitle(entry.title, entry.releaseDate, entry.imdbUrl));
         const { season } = entry;
-        // biome-ignore lint/performance/noAwaitInLoops: Trakt lookups share the sequential rate limit.
-        const links = await lookupTrakt(
-            metadata.imdbUrl ?? "",
-            entry.contentType === "series" || season ? "show" : "movie",
-            season
-        );
+        // A verified show link can bridge a provider that still uses a retired IMDb ID.
+        const links = entry.traktUrl
+            ? { traktUrl: entry.traktUrl }
+            : // biome-ignore lint/performance/noAwaitInLoops: Trakt lookups share the sequential rate limit.
+              await lookupTrakt(
+                  metadata.imdbUrl ?? "",
+                  entry.contentType === "series" || season ? "show" : "movie",
+                  season
+              );
 
         cache[entry.slug] = {
             fetchedAt: new Date().toISOString(),

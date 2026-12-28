@@ -250,11 +250,11 @@ describe("timeline filters", () => {
             "fantastic-four": 4,
             "fox-x-men": 15,
             "legacy-daredevil": 2,
-            "marvel-zombies": 1,
+            "marvel-zombies": 4,
             mcu: 77,
-            multiverse: 11,
+            multiverse: 13,
             "sony-spider-man": 5,
-            unconfirmed: 1,
+            unconfirmed: 6,
             venom: 3,
         } as const;
         for (const [universe, count] of Object.entries(expectedCounts)) {

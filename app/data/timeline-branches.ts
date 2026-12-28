@@ -138,7 +138,7 @@ const universeBranches: readonly TimelineBranch[] = [
         anchorBefore: "wandavision",
         cardDepthOffset: 1.7,
         detachedOffsetX: -14,
-        offset: [9, -8.4],
+        offset: [14.2, -14],
         showUniverseMarker: true,
         universe: "Earth-89521",
     },
