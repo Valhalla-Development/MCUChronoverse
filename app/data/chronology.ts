@@ -117,6 +117,8 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         chronologyOrder: 70,
         contentType: "film",
         creditScenes: { after: true, during: false },
+        description:
+            "Tony Stark faces pressure to share his technology as a rival develops a weapon of his own.",
         imdbUrl: "https://www.imdb.com/title/tt1228705/",
         phase: "Phase One",
         placement: "2010",
@@ -226,6 +228,8 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         chronologyOrder: 150,
         contentType: "film",
         creditScenes: { after: true, during: false },
+        description:
+            "When a series of explosions hits close to home, Tony Stark has to rely on his ingenuity to uncover the truth.",
         imdbUrl: "https://www.imdb.com/title/tt1300854/",
         phase: "Phase Two",
         placement: "Christmas 2013",
@@ -308,6 +312,8 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
     {
         chronologyOrder: 210,
         contentType: "short",
+        description:
+            "Groot explores a snowy landscape, tries his hand at parenting and takes on the challenges of space travel in five more shorts.",
         imdbUrl: "https://www.imdb.com/title/tt13623148/",
         phase: "Phase Five",
         placement: "2014",
@@ -378,6 +384,8 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
     {
         chronologyOrder: 260,
         contentType: "series",
+        description:
+            "A new vigilante in Hell’s Kitchen challenges Matt Murdock’s ideas about justice.",
         imdbUrl: "https://www.imdb.com/title/tt3322312/",
         phase: "Phase Three",
         placement: "2015",
@@ -519,6 +527,8 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
     {
         chronologyOrder: 360,
         contentType: "series",
+        description:
+            "A new case draws Jessica into an investigation of her own past and the origins of her powers.",
         imdbUrl: "https://www.imdb.com/title/tt2357547/",
         phase: "Phase Three",
         placement: "2017",
@@ -533,6 +543,8 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
     {
         chronologyOrder: 370,
         contentType: "series",
+        description:
+            "A challenger arrives in Harlem as Luke struggles with the demands of being a neighbourhood hero.",
         imdbUrl: "https://www.imdb.com/title/tt3322314/",
         phase: "Phase Three",
         placement: "2017",
@@ -547,6 +559,8 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
     {
         chronologyOrder: 380,
         contentType: "series",
+        description:
+            "Danny Rand tries to prevent a turf war in Chinatown while a familiar rival tests his resolve.",
         imdbUrl: "https://www.imdb.com/title/tt3322310/",
         phase: "Phase Three",
         placement: "2017",
@@ -561,6 +575,8 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
     {
         chronologyOrder: 390,
         contentType: "series",
+        description:
+            "With his faith shaken, Matt must decide how far he will go to protect Hell’s Kitchen.",
         imdbUrl: "https://www.imdb.com/title/tt3322312/",
         phase: "Phase Three",
         placement: "2017",
@@ -589,6 +605,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
     {
         chronologyOrder: 410,
         contentType: "series",
+        description: "A chance encounter on the road draws Frank Castle into a dangerous pursuit.",
         imdbUrl: "https://www.imdb.com/title/tt5675620/",
         phase: "Phase Three",
         placement: "2018",
@@ -603,6 +620,8 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
     {
         chronologyOrder: 420,
         contentType: "series",
+        description:
+            "Jessica pursues a calculating adversary while those closest to her question what it means to be a hero.",
         imdbUrl: "https://www.imdb.com/title/tt2357547/",
         phase: "Phase Three",
         placement: "2018",
@@ -647,7 +666,9 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
     {
         chronologyOrder: 450,
         contentType: "film",
-        creditScenes: { after: true, during: false },
+        creditScenes: { after: false, during: false },
+        description:
+            "The Avengers embark on a mission that will test their ingenuity, their friendships and what they are willing to risk.",
         imdbUrl: "https://www.imdb.com/title/tt4154796/",
         phase: "Phase Three",
         placement: "2018 and 2023",
@@ -677,7 +698,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         contentType: "film",
         creditScenes: { after: false, during: false },
         imdbUrl: "https://www.imdb.com/title/tt1270798/",
-        note: "Shared history before Days of Future Past changes events in 1973. The original and revised Fox histories both inherit these events. Earth-41578 is the Appendix reference designation used here for the original history, not an on-screen label.",
+        note: "Both Fox timelines share this chapter of X-Men history.",
         placement: "1962",
         relatedUniverses: ["Earth-41578", "Earth-10005"],
         releaseDate: "2011-06-03",
@@ -693,9 +714,11 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         chronologyWarning:
             "Contains major spoilers for X-Men, X2, and X-Men: The Last Stand. First-time viewers should watch the original X-Men trilogy before this film.",
         contentType: "film",
-        creditScenes: { after: true, during: true },
+        creditScenes: { after: true, during: false },
+        description:
+            "Two generations of X-Men must work across time to prevent a dangerous future for mutants and humans alike.",
         imdbUrl: "https://www.imdb.com/title/tt1877832/",
-        note: "Wolverine travels from the original history in 2023 to 1973 and changes the future. First Class is shared history; the original trilogy does not carry over unchanged into the revised history. Chronological order uses the 1973 intervention. Earth-41578 follows the Appendix reference classification; Earth-10005 is identified on screen in Deadpool & Wolverine.",
+        note: "This story links the two Fox timelines. Its 1973 setting determines its position here.",
         placement: "1973 and 2023",
         relatedUniverses: ["Earth-41578"],
         releaseDate: "2014-05-23",
@@ -725,7 +748,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         contentType: "film",
         creditScenes: { after: true, during: false },
         imdbUrl: "https://www.imdb.com/title/tt3385516/",
-        note: "Revised Fox timeline following the changes in Days of Future Past.",
+        note: "Part of the revised Fox timeline, following Days of Future Past.",
         placement: "1983",
         releaseDate: "2016-05-27",
         saga: "Fox X-Men Universe",
@@ -753,7 +776,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         contentType: "film",
         creditScenes: { after: false, during: false },
         imdbUrl: "https://www.imdb.com/title/tt0120903/",
-        note: "Original Fox timeline, before its future is rewritten in Days of Future Past.",
+        note: "The first film in the original X-Men trilogy.",
         placement: "Near future, original timeline",
         releaseDate: "2000-07-14",
         saga: "Fox X-Men Universe",
@@ -823,7 +846,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         chronologyWarning:
             "Contains major spoilers for Logan. First-time viewers should watch Logan before this film.",
         contentType: "film",
-        creditScenes: { after: true, during: true },
+        creditScenes: { after: false, during: true },
         imdbUrl: "https://www.imdb.com/title/tt5463162/",
         note: "Fox Deadpool continuity. Release-order mode places Logan first to preserve this film's references.",
         placement: "2018 and time travel",
@@ -853,7 +876,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         contentType: "film",
         creditScenes: { after: false, during: false },
         imdbUrl: "https://www.imdb.com/title/tt3315342/",
-        note: "Set in 2029 on Earth-10005. It is placed with the Fox films as character context for Deadpool & Wolverine, not as a confirmed in-universe placement before that film or Avengers: Doomsday. Choose release order to see Logan before the Deadpool films reveal its ending.",
+        note: "Set in 2029. For a first viewing, watch this before Deadpool 2.",
         placement: "2029",
         releaseDate: "2017-03-03",
         saga: "Fox X-Men Universe",
@@ -879,6 +902,8 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         chronologyOrder: 610,
         contentType: "film",
         creditScenes: { after: false, during: false },
+        description:
+            "Peter struggles to balance college, work and his duties as Spider-Man while a scientist prepares a daring experiment.",
         imdbUrl: "https://www.imdb.com/title/tt0316654/",
         placement: "2004",
         releaseDate: "2004-06-30",
@@ -892,6 +917,8 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         chronologyOrder: 620,
         contentType: "film",
         creditScenes: { after: false, during: false },
+        description:
+            "An unfamiliar force changes Peter’s powers and puts his closest relationships to the test.",
         imdbUrl: "https://www.imdb.com/title/tt0413300/",
         placement: "2007",
         releaseDate: "2007-05-04",
@@ -930,9 +957,9 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
     {
         chronologyOrder: 650,
         contentType: "film",
-        creditScenes: { after: true, during: true },
+        creditScenes: { after: false, during: false },
         imdbUrl: "https://www.imdb.com/title/tt0120667/",
-        note: "The 2005 Fantastic Four continuity. It is placed here as reference context for the Human Torch appearance in Deadpool & Wolverine.",
+        note: "The first of two Fantastic Four films in this continuity.",
         placement: "2005",
         releaseDate: "2005-07-08",
         saga: "Fantastic Four Universe",
@@ -946,7 +973,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         contentType: "film",
         creditScenes: { after: false, during: true },
         imdbUrl: "https://www.imdb.com/title/tt0486576/",
-        note: "Continues the 2005 Fantastic Four continuity. It remains in the early legacy block as reference context for Deadpool & Wolverine.",
+        note: "Continues the 2005 Fantastic Four story.",
         placement: "2007",
         releaseDate: "2007-06-15",
         saga: "Fantastic Four Universe",
@@ -960,7 +987,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         contentType: "film",
         creditScenes: { after: false, during: false },
         imdbUrl: "https://www.imdb.com/title/tt1502712/",
-        note: "A separate Fantastic Four continuity. It is placed in the early legacy block as reference context for Deadpool & Wolverine.",
+        note: "A standalone interpretation of the Fantastic Four.",
         placement: "2015",
         releaseDate: "2015-08-07",
         saga: "Fantastic Four Universe",
@@ -974,7 +1001,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         contentType: "film",
         creditScenes: { after: false, during: false },
         imdbUrl: "https://www.imdb.com/title/tt0120611/",
-        note: "The first film in the Blade trilogy. It is placed in the early legacy block as reference context for Blade in Deadpool & Wolverine.",
+        note: "The first film in the original Blade trilogy.",
         placement: "1998",
         releaseDate: "1998-08-21",
         saga: "Blade Universe",
@@ -988,7 +1015,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         contentType: "film",
         creditScenes: { after: false, during: false },
         imdbUrl: "https://www.imdb.com/title/tt0187738/",
-        note: "Continues the Blade trilogy on Earth-26320. It remains in the early legacy block as reference context for Deadpool & Wolverine.",
+        note: "The second film in the original Blade trilogy.",
         placement: "2002",
         releaseDate: "2002-03-22",
         saga: "Blade Universe",
@@ -1002,7 +1029,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         contentType: "film",
         creditScenes: { after: true, during: true },
         imdbUrl: "https://www.imdb.com/title/tt0359013/",
-        note: "Concludes the Blade trilogy on Earth-26320. It remains in the early legacy block as reference context for Deadpool & Wolverine.",
+        note: "The final film in the original Blade trilogy.",
         placement: "2004",
         releaseDate: "2004-12-08",
         saga: "Blade Universe",
@@ -1016,7 +1043,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         contentType: "film",
         creditScenes: { after: false, during: true },
         imdbUrl: "https://www.imdb.com/title/tt0287978/",
-        note: "The first film in the Earth-701306 continuity. It is placed in the early legacy block as context for Elektra in Deadpool & Wolverine.",
+        note: "The 2003 film and Elektra share a separate continuity from the television series.",
         placement: "2003",
         releaseDate: "2003-02-14",
         saga: "Daredevil and Elektra Universe",
@@ -1029,8 +1056,10 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         chronologyOrder: 720,
         contentType: "film",
         creditScenes: { after: false, during: false },
+        description:
+            "An assignment forces the assassin Elektra to choose between her orders and the safety of a father and his daughter.",
         imdbUrl: "https://www.imdb.com/title/tt0357277/",
-        note: "Continues the Daredevil film continuity on Earth-701306. It is placed in the early legacy block as context for Elektra in Deadpool & Wolverine.",
+        note: "A spin-off of the 2003 Daredevil film.",
         placement: "2005",
         releaseDate: "2005-01-14",
         saga: "Daredevil and Elektra Universe",
@@ -1153,6 +1182,8 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         chronologyOrder: 810,
         contentType: "film",
         creditScenes: { after: true, during: true },
+        description:
+            "Peter Parker turns to Doctor Strange for help, opening the door to dangers from other worlds.",
         imdbUrl: "https://www.imdb.com/title/tt10872600/",
         phase: "Phase Four",
         placement: "Late 2024",
@@ -1207,6 +1238,8 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         chronologyOrder: 850,
         contentType: "film",
         creditScenes: { after: false, during: true },
+        description:
+            "Wakanda’s leaders must defend their nation as a powerful underwater civilisation emerges from isolation.",
         imdbUrl: "https://www.imdb.com/title/tt9114286/",
         phase: "Phase Four",
         placement: "2025",
@@ -1313,6 +1346,8 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         chronologyOrder: 930,
         contentType: "film",
         creditScenes: { after: true, during: true },
+        description:
+            "Scott Lang, Hope van Dyne and their family venture into the Quantum Realm, where strange worlds and a formidable opponent await.",
         imdbUrl: "https://www.imdb.com/title/tt10954600/",
         phase: "Phase Five",
         placement: "2026",
@@ -1327,6 +1362,8 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         chronologyOrder: 940,
         contentType: "film",
         creditScenes: { after: true, during: true },
+        description:
+            "The Guardians set out on a rescue mission that draws them into the mysteries of Rocket’s past.",
         imdbUrl: "https://www.imdb.com/title/tt6791350/",
         phase: "Phase Five",
         placement: "2026",
@@ -1353,7 +1390,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
     {
         chronologyOrder: 960,
         contentType: "film",
-        creditScenes: { after: true, during: true },
+        creditScenes: { after: false, during: true },
         imdbUrl: "https://www.imdb.com/title/tt10676048/",
         phase: "Phase Five",
         placement: "2026",
@@ -1367,6 +1404,8 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
     {
         chronologyOrder: 970,
         contentType: "series",
+        description:
+            "Loki races through the corridors of the TVA in search of a way to protect the branching timelines.",
         imdbUrl: "https://www.imdb.com/title/tt9140554/",
         phase: "Phase Five",
         placement: "Outside linear time",
@@ -1383,7 +1422,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         contentType: "film",
         creditScenes: { after: true, during: true },
         imdbUrl: "https://www.imdb.com/title/tt6263850/",
-        note: "Wade’s home is Earth-10005; the Happy Hogan interview is a visit to Earth-616. The story also visits the TVA and the Void. It follows Loki Season 2 for its TVA context, while the earlier Fox films supply its character context. Its connection before Avengers: Doomsday is a viewing-order crossover, not a confirmed merger of universes or chronology relative to Doomsday.",
+        note: "Watch after Loki Season 2 and the Fox films for context.",
         phase: "Phase Five",
         placement: "2024 and outside linear time",
         releaseDate: "2024-07-26",
@@ -1396,6 +1435,8 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
     {
         chronologyOrder: 990,
         contentType: "series",
+        description:
+            "The Watcher visits more alternate realities, from a different Avengers line-up to a world of heroes in 1602.",
         imdbUrl: "https://www.imdb.com/title/tt10168312/",
         phase: "Phase Five",
         placement: "Multiverse",
@@ -1423,6 +1464,8 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
     {
         chronologyOrder: 1010,
         contentType: "series",
+        description:
+            "In the final season, the Watcher explores alternate worlds of giant machines, frontier outlaws and unlikely alliances.",
         imdbUrl: "https://www.imdb.com/title/tt10168312/",
         phase: "Phase Five",
         placement: "Multiverse",
@@ -1506,6 +1549,8 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
     {
         chronologyOrder: 1070,
         contentType: "series",
+        description:
+            "Matt Murdock takes his fight for New York underground as Wilson Fisk tightens his grip on the city.",
         imdbUrl: "https://www.imdb.com/title/tt18923754/",
         phase: "Phase Six",
         placement: "2027",
@@ -1533,7 +1578,9 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
     {
         chronologyOrder: 1090,
         contentType: "film",
-        creditScenes: { after: true, during: true },
+        creditScenes: { after: true, during: false },
+        description:
+            "Peter Parker devotes himself to protecting New York, but a change in his powers complicates his fight against an emerging threat.",
         imdbUrl: "https://www.imdb.com/title/tt22084616/",
         phase: "Phase Six",
         placement: "2028",
@@ -1560,8 +1607,9 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
     {
         chronologyOrder: 1110,
         contentType: "film",
+        creditScenes: { after: true, during: false },
         imdbUrl: "https://www.imdb.com/title/tt21357150/",
-        note: "The Fox connection marks a viewing-order crossover. It does not mean those films take place on Earth-616. The in-universe date and relationship to Logan’s 2029 setting remain unconfirmed.",
+        note: "The exact year on Earth-616 remains unconfirmed.",
         phase: "Phase Six",
         placement: "TBD",
         releaseDate: "2026-12-16",
@@ -1574,6 +1622,8 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
     {
         chronologyOrder: 1120,
         contentType: "film",
+        description:
+            "The next Avengers film follows Doomsday and concludes Marvel Studios’ Multiverse Saga.",
         imdbUrl: "https://www.imdb.com/title/tt21361444/",
         phase: "Phase Six",
         placement: "TBD",
