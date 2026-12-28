@@ -1580,7 +1580,9 @@ export const chronology: readonly TimelineEntry[] = curatedChronology.map((entry
     };
 
     const missingFields = requiredMetadataFields.filter(
-        (field) => mergedEntry[field] === undefined
+        (field) =>
+            mergedEntry[field] === undefined &&
+            !(field === "rating" && entry.status === "announced")
     );
     if (missingFields.length > 0 && process.env.TIMELINE_ALLOW_INCOMPLETE_METADATA !== "1") {
         throw new Error(`Missing enriched metadata for ${entry.slug}: ${missingFields.join(", ")}`);

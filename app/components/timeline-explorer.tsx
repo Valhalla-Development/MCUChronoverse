@@ -196,7 +196,7 @@ function TimelineDetailMetadata({ entry }: { entry: TimelineEntry }) {
                         <span>/ 10</span>
                     </div>
                 )}
-                <span>{entry.runtime}</span>
+                {entry.runtime ? <span>{entry.runtime}</span> : null}
                 <span>{entry.phase ?? "No MCU phase"}</span>
                 <span>{entry.releaseDate.slice(0, 4)}</span>
             </div>

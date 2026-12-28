@@ -1,12 +1,12 @@
 import { afterEach, expect, mock, test } from "bun:test";
-import { fetchSeededMovieMetadata } from "./tmdb-metadata";
+import { fetchSeasonPoster, fetchSeededMovieMetadata } from "./tmdb-metadata";
 
 const originalFetch = globalThis.fetch;
 afterEach(() => {
     globalThis.fetch = originalFetch;
 });
 
-function mockMovieLookup(imdbId: string, ids = [557]) {
+function mockMovieLookup(imdbId: string, ids = [557], runtime: number | null = 121) {
     const requests: string[] = [];
     globalThis.fetch = mock((input: string | URL | Request) => {
         const url = String(input);
@@ -20,7 +20,7 @@ function mockMovieLookup(imdbId: string, ids = [557]) {
                           imdb_id: imdbId,
                           overview: "Provider description",
                           poster_path: "/provider-poster.jpg",
-                          runtime: 121,
+                          runtime,
                           vote_average: 7.3,
                       }
             )
@@ -58,4 +58,33 @@ test("rejects mismatched or ambiguous provider identities instead of searching b
     await expect(
         fetchSeededMovieMetadata("https://www.imdb.com/title/tt0145487/", "test-token")
     ).rejects.toThrow("one unique movie");
+});
+
+test("only announced films can omit runtime and withhold pre-release votes", async () => {
+    const url = "https://www.imdb.com/title/tt21361444/";
+    mockMovieLookup("tt21361444", [1_003_598], 0);
+    const metadata = await fetchSeededMovieMetadata(url, "test-token", "announced");
+    expect(metadata.runtime).toBe("");
+    expect(metadata.rating).toBeUndefined();
+    await expect(fetchSeededMovieMetadata(url, "test-token")).rejects.toThrow(
+        "incomplete metadata"
+    );
+});
+
+test("season artwork belongs to the seeded show and requested season", async () => {
+    globalThis.fetch = mock(() =>
+        Promise.resolve(
+            Response.json({
+                external_ids: { imdb_id: "tt16026746" },
+                seasons: [{ season_number: 2, poster_path: "/second.jpg" }],
+            })
+        )
+    ) as unknown as typeof fetch;
+    expect(await fetchSeasonPoster(138_502, "tt16026746", 2, "test-token")).toBe(
+        "https://image.tmdb.org/t/p/w780/second.jpg"
+    );
+    expect(await fetchSeasonPoster(138_502, "tt16026746", 3, "test-token")).toBeUndefined();
+    await expect(fetchSeasonPoster(138_502, "tt16027074", 2, "test-token")).rejects.toThrow(
+        "different IMDb identity"
+    );
 });
