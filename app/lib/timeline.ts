@@ -11,6 +11,7 @@ export type TimelinePhaseFilter = McuPhase;
 export const universeFilters = [
     { label: "MCU", value: "mcu" },
     { label: "Sony Spider-Man", value: "sony-spider-man" },
+    { label: "Venom", value: "venom" },
     { label: "Fox X-Men", value: "fox-x-men" },
     { label: "Blade", value: "blade" },
     { label: "Legacy Daredevil", value: "legacy-daredevil" },
@@ -147,6 +148,9 @@ export function universeFilterForEntry(entry: TimelineEntry): TimelineUniverseFi
     }
     if (["Earth-10005", "Earth-41578", "Shared Fox history"].includes(entry.universe)) {
         return "fox-x-men";
+    }
+    if (entry.universe === "Venom") {
+        return "venom";
     }
     if (entry.universe === "Earth-89521") {
         return "marvel-zombies";

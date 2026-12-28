@@ -1675,5 +1675,165 @@
       "traktUrl": "https://app.trakt.tv/movies/elektra-2005"
     },
     "status": "resolved"
+  },
+  "team-thor-part-1": {
+    "fetchedAt": "2026-12-28T16:07:57.495Z",
+    "requestedTitle": "Team Thor: Part 1",
+    "source": {
+      "description": "The story of what the hammer-wielding Nordic god Thor was up to while the rest of the Avengers were battling each other in \"Captain America: Civil War\". He moves into a flat with office worker Darryl Jacobson in Australia.",
+      "genres": ["Short", "Comedy", "Fantasy", "Science Fiction"],
+      "imdbUrl": "https://www.imdb.com/title/tt6016776/",
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BNDZiNWVjZDMtOTNkOS00NzdiLTljMTEtOGM0NWExNGJjZjYzXkEyXkFqcGc@._V1_.jpg",
+      "rating": 7.7,
+      "runtime": "4m",
+      "traktUrl": "https://app.trakt.tv/movies/team-thor-2016"
+    },
+    "status": "resolved"
+  },
+  "team-thor-part-2": {
+    "fetchedAt": "2026-12-28T16:07:58.955Z",
+    "requestedTitle": "Team Thor: Part 2",
+    "source": {
+      "description": "Thor enjoys some time away from battle.",
+      "genres": ["Short", "Comedy", "Science Fiction"],
+      "imdbUrl": "https://www.imdb.com/title/tt6599818/",
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BZDVlZDNjNGUtOWI0ZS00YmJhLTg1YzEtOTE5MTk3YWJmYmRiXkEyXkFqcGc@._V1_.jpg",
+      "rating": 7.2,
+      "runtime": "5m",
+      "traktUrl": "https://app.trakt.tv/movies/team-thor-part-2-2017"
+    },
+    "status": "resolved"
+  },
+  "team-darryl": {
+    "fetchedAt": "2026-12-28T16:08:00.243Z",
+    "requestedTitle": "Team Darryl",
+    "source": {
+      "description": "With Thor gone, Darryl searches for a new roommate, but only the Grandmaster responds to his ad.",
+      "genres": ["Short", "Comedy", "Science Fiction"],
+      "imdbUrl": "https://www.imdb.com/title/tt8023090/",
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BMmI4MTgxYjEtZWNmMC00OWM2LTk3MzEtN2MzNmM1ODljODQ1XkEyXkFqcGc@._V1_.jpg",
+      "rating": 6.5,
+      "runtime": "6m",
+      "traktUrl": "https://app.trakt.tv/movies/team-darryl-2018"
+    },
+    "status": "resolved"
+  },
+  "deadpool-no-good-deed": {
+    "fetchedAt": "2026-12-28T16:08:01.512Z",
+    "requestedTitle": "Deadpool: No Good Deed",
+    "source": {
+      "description": "Deadpool sees an opportunity to save the day, but it doesn't go entirely as planned.",
+      "genres": ["Short", "Comedy", "Crime"],
+      "imdbUrl": "https://www.imdb.com/title/tt6612630/",
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BM2IzODI5YTQtNTQ0NS00Y2U5LTk4ZWMtOTI0ZDI4OWUxZjdhXkEyXkFqcGc@._V1_.jpg",
+      "rating": 7.9,
+      "runtime": "4m",
+      "traktUrl": "https://app.trakt.tv/movies/deadpool-no-good-deed-2017"
+    },
+    "status": "resolved"
+  },
+  "venom-2018": {
+    "fetchedAt": "2026-12-28T16:08:02.545Z",
+    "requestedTitle": "Venom",
+    "source": {
+      "description": "Investigative journalist Eddie Brock attempts a comeback following a scandal, but accidentally becomes the host of Venom, a violent, super powerful alien symbiote. Soon, he must rely on his newfound powers to protect the world from a shadowy organization looking for a symbiote of their own.",
+      "genres": ["Science Fiction", "Action"],
+      "imdbUrl": "https://www.imdb.com/title/tt1270797/",
+      "posterUrl": "https://image.tmdb.org/t/p/w780/2uNW4WbgBXL25BAbXGLnLqX71Sw.jpg",
+      "rating": 6.816,
+      "runtime": "1h 52m",
+      "traktUrl": "https://app.trakt.tv/movies/venom-2018"
+    },
+    "status": "resolved"
+  },
+  "venom-let-there-be-carnage": {
+    "fetchedAt": "2026-12-28T16:08:03.573Z",
+    "requestedTitle": "Venom: Let There Be Carnage",
+    "source": {
+      "description": "After finding a host body in investigative reporter Eddie Brock, the alien symbiote must face a new enemy, Carnage, the alter ego of serial killer Cletus Kasady.",
+      "genres": ["Science Fiction", "Action", "Adventure"],
+      "imdbUrl": "https://www.imdb.com/title/tt7097896/",
+      "posterUrl": "https://image.tmdb.org/t/p/w780/pzKsRuKLFmYrW5Q0q8E8G78Tcgo.jpg",
+      "rating": 6.708,
+      "runtime": "1h 37m",
+      "traktUrl": "https://app.trakt.tv/movies/venom-let-there-be-carnage-2021"
+    },
+    "status": "resolved"
+  },
+  "venom-the-last-dance": {
+    "fetchedAt": "2026-12-28T16:08:04.622Z",
+    "requestedTitle": "Venom: The Last Dance",
+    "source": {
+      "description": "Eddie and Venom are on the run. Hunted by both of their worlds and with the net closing in, the duo are forced into a devastating decision that will bring the curtains down on Venom and Eddie's last dance.",
+      "genres": ["Science Fiction", "Action", "Adventure"],
+      "imdbUrl": "https://www.imdb.com/title/tt16366836/",
+      "posterUrl": "https://image.tmdb.org/t/p/w780/vGXptEdgZIhPg3cGlc7e8sNPC2e.jpg",
+      "rating": 6.653,
+      "runtime": "1h 49m",
+      "traktUrl": "https://app.trakt.tv/movies/venom-the-last-dance-2024"
+    },
+    "status": "resolved"
+  },
+  "x-men-97-season-1": {
+    "fetchedAt": "2026-12-28T16:08:06.378Z",
+    "requestedTitle": "X-Men '97 Season 1",
+    "source": {
+      "description": "A band of mutants use their uncanny gifts to protect a world that hates and fears them; they're challenged like never before, forced to face a dangerous and unexpected new future.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Drama",
+        "Science Fiction"
+      ],
+      "imdbUrl": "https://www.imdb.com/title/tt16026746/",
+      "posterUrl": "https://image.tmdb.org/t/p/w780/383PV0WolYYQvTriH0NfvMUA28R.jpg",
+      "rating": 8.7,
+      "runtime": "22m",
+      "traktUrl": "https://app.trakt.tv/shows/x-men-97/seasons/1"
+    },
+    "status": "resolved"
+  },
+  "x-men-97-season-2": {
+    "fetchedAt": "2026-12-28T16:08:07.884Z",
+    "requestedTitle": "X-Men '97 Season 2",
+    "source": {
+      "description": "A band of mutants use their uncanny gifts to protect a world that hates and fears them; they're challenged like never before, forced to face a dangerous and unexpected new future.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Drama",
+        "Science Fiction"
+      ],
+      "imdbUrl": "https://www.imdb.com/title/tt16026746/",
+      "posterUrl": "https://image.tmdb.org/t/p/w780/2HKBc5UiFw8JrruHq8S1Y7TnlW0.jpg",
+      "rating": 8.7,
+      "runtime": "22m",
+      "traktUrl": "https://app.trakt.tv/shows/x-men-97/seasons/2"
+    },
+    "status": "resolved"
+  },
+  "your-friendly-neighborhood-spider-man-season-1": {
+    "fetchedAt": "2026-12-28T16:08:09.664Z",
+    "requestedTitle": "Your Friendly Neighborhood Spider-Man Season 1",
+    "source": {
+      "description": "Peter Parker is on his way to becoming a hero, but his path to get there is anything but ordinary.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Science Fiction"
+      ],
+      "imdbUrl": "https://www.imdb.com/title/tt16027074/",
+      "posterUrl": "https://image.tmdb.org/t/p/w780/pvGnnnCpxUMorOcFtuNElwSRrim.jpg",
+      "rating": 7.5,
+      "runtime": "33m",
+      "traktUrl": "https://app.trakt.tv/shows/your-friendly-neighborhood-spider-man/seasons/1"
+    },
+    "status": "resolved"
   }
 }
