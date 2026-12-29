@@ -41,11 +41,7 @@ export async function fetchSeasonPoster(
 }
 
 /** Resolve films only by their curated IMDb identity, never by a title search. */
-export async function fetchSeededMovieMetadata(
-    imdbUrl: string,
-    token: string,
-    status: ContentStatus = "released"
-) {
+async function fetchSeededMovie(imdbUrl: string, token: string): Promise<TmdbMovie> {
     const imdbId = imdbUrl.match(imdbIdPattern)?.[0];
     if (!(imdbId && canonicalImdbUrl.test(imdbUrl))) {
         throw new Error("Seeded movies require a canonical IMDb title URL");
@@ -64,12 +60,27 @@ export async function fetchSeededMovieMetadata(
     if (movie.imdb_id !== imdbId) {
         throw new Error(`TMDB returned a different IMDb identity for ${imdbId}`);
     }
+    return movie;
+}
+
+function formatRuntime(runtime: number): string {
+    const hours = Math.floor(runtime / 60);
+    const minutes = runtime % 60;
+    return [hours ? `${hours}h` : "", minutes ? `${minutes}m` : ""].filter(Boolean).join(" ");
+}
+
+export async function fetchSeededMovieMetadata(
+    imdbUrl: string,
+    token: string,
+    status: ContentStatus = "released"
+) {
+    const movie = await fetchSeededMovie(imdbUrl, token);
     const runtime = movie.runtime ?? 0;
     if (
         !(movie.overview && movie.poster_path && movie.genres.length) ||
         (status === "released" && runtime <= 0)
     ) {
-        throw new Error(`TMDB returned incomplete metadata for ${imdbId}`);
+        throw new Error(`TMDB returned incomplete metadata for ${movie.imdb_id}`);
     }
     return {
         description: movie.overview,
@@ -77,11 +88,6 @@ export async function fetchSeededMovieMetadata(
         imdbUrl,
         posterUrl: `https://image.tmdb.org/t/p/w780${movie.poster_path}`,
         rating: status === "released" ? movie.vote_average : undefined,
-        runtime: [
-            Math.floor(runtime / 60) ? `${Math.floor(runtime / 60)}h` : "",
-            runtime % 60 ? `${runtime % 60}m` : "",
-        ]
-            .filter(Boolean)
-            .join(" "),
+        runtime: formatRuntime(runtime),
     };
 }

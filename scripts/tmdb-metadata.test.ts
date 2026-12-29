@@ -49,6 +49,22 @@ test("uses the exact IMDb seed for TMDB lookup and preserves provider fields", a
     });
 });
 
+test("rejects a noncanonical IMDb seed before contacting TMDB", async () => {
+    const requests = mockMovieLookup("tt0145487");
+    await expect(
+        fetchSeededMovieMetadata("https://www.imdb.com/title/tt0145487/reviews", "test-token")
+    ).rejects.toThrow("canonical IMDb title URL");
+    expect(requests).toEqual([]);
+});
+
+test("omits empty hours and minutes from movie runtimes", async () => {
+    const url = "https://www.imdb.com/title/tt0145487/";
+    mockMovieLookup("tt0145487", [557], 120);
+    expect((await fetchSeededMovieMetadata(url, "test-token")).runtime).toBe("2h");
+    mockMovieLookup("tt0145487", [557], 45);
+    expect((await fetchSeededMovieMetadata(url, "test-token")).runtime).toBe("45m");
+});
+
 test("rejects mismatched or ambiguous provider identities instead of searching by title", async () => {
     mockMovieLookup("tt9999999");
     await expect(
