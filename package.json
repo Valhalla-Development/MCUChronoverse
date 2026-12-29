@@ -1,6 +1,6 @@
 {
   "name": "mcuchronoverse",
-  "version": "0.1.30",
+  "version": "0.1.31",
   "description": "An interactive chronological guide to the Marvel Cinematic Universe.",
   "homepage": "https://github.com/Valhalla-Development/McuChronoverse#readme",
   "bugs": {
@@ -17,6 +17,9 @@
     "lint:fix": "biome check --write --no-errors-on-unmatched --files-ignore-unknown=true app",
     "start": "next start",
     "type-check": "tsc --noEmit -p tsconfig.json"
+  },
+  "overrides": {
+    "troika-three-text": "0.54.0"
   },
   "dependencies": {
     "@react-three/drei": "^10.7.9",
@@ -42,8 +45,5 @@
     "tailwindcss": "^4.3.5",
     "typescript": "^7.0.2",
     "ultracite": "^8.3.2"
-  },
-  "overrides": {
-    "troika-three-text": "0.54.0"
   }
 }

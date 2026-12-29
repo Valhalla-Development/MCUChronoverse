@@ -118,16 +118,18 @@ function extendMainStream(
     branches: readonly TimelineBranch[]
 ): void {
     const finalMain = mainEntries.at(-1);
-    const tail = branches.some(
-        (branch) =>
-            branch.mergeAfter &&
-            branch.mergeAfter === finalMain?.slug &&
-            entriesForBranch(entries, branch).length > 0
+    const tailLength = Math.max(
+        0,
+        ...branches
+            .filter((branch) => branch.mergeAfter && branch.mergeAfter === finalMain?.slug)
+            .map((branch) => entriesForBranch(entries, branch).length)
     );
     const last = points.at(-1);
-    if (tail && last) {
+    if (tailLength && last) {
+        // Leave space for every announced card beyond the last confirmed story.
         // Regularly spaced support points keep the continuation monotonic for plasma sampling.
-        for (let step = 1; step <= 7; step += 1) {
+        const steps = 7 + Math.ceil(((tailLength - 1) * 2.5) / 2);
+        for (let step = 1; step <= steps; step += 1) {
             points.push(last.clone().add(new Vector3(step * 2, 0, 0)));
         }
     }

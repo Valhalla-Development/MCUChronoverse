@@ -76,7 +76,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         imdbUrl: "https://www.imdb.com/title/tt3067038/",
         phase: "Phase Two",
         placement: "1946",
-        releaseDate: "2013-09-24",
+        releaseDate: "2013-09-03",
         saga: "Infinity Saga",
         slug: "agent-carter-one-shot",
         status: "released",
@@ -117,6 +117,8 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         chronologyOrder: 70,
         contentType: "film",
         creditScenes: { after: true, during: false },
+        description:
+            "Tony Stark faces pressure to share his technology as a rival develops a weapon of his own.",
         imdbUrl: "https://www.imdb.com/title/tt1228705/",
         phase: "Phase One",
         placement: "2010",
@@ -226,6 +228,8 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         chronologyOrder: 150,
         contentType: "film",
         creditScenes: { after: true, during: false },
+        description:
+            "When a series of explosions hits close to home, Tony Stark has to rely on his ingenuity to uncover the truth.",
         imdbUrl: "https://www.imdb.com/title/tt1300854/",
         phase: "Phase Two",
         placement: "Christmas 2013",
@@ -242,7 +246,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         imdbUrl: "https://www.imdb.com/title/tt3438640/",
         phase: "Phase Two",
         placement: "Early 2014",
-        releaseDate: "2014-02-25",
+        releaseDate: "2014-02-04",
         saga: "Infinity Saga",
         slug: "all-hail-the-king",
         status: "released",
@@ -253,6 +257,8 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         chronologyOrder: 170,
         contentType: "film",
         creditScenes: { after: true, during: true },
+        description:
+            "Steve Rogers and Natasha Romanoff investigate a conspiracy in Washington, DC, while a mysterious assassin closes in.",
         imdbUrl: "https://www.imdb.com/title/tt1843866/",
         phase: "Phase Two",
         placement: "2014",
@@ -299,6 +305,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         placement: "2014",
         releaseDate: "2022-08-10",
         saga: "Multiverse Saga",
+        season: 1,
         slug: "i-am-groot-season-1",
         status: "released",
         title: "I Am Groot Season 1",
@@ -307,11 +314,14 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
     {
         chronologyOrder: 210,
         contentType: "short",
+        description:
+            "Groot explores a snowy landscape, tries his hand at parenting and takes on the challenges of space travel in five more shorts.",
         imdbUrl: "https://www.imdb.com/title/tt13623148/",
         phase: "Phase Five",
         placement: "2014",
         releaseDate: "2023-09-06",
         saga: "Multiverse Saga",
+        season: 2,
         slug: "i-am-groot-season-2",
         status: "released",
         title: "I Am Groot Season 2",
@@ -325,6 +335,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         placement: "2014",
         releaseDate: "2015-04-10",
         saga: "Infinity Saga",
+        season: 1,
         slug: "daredevil-season-1",
         status: "released",
         title: "Marvel's Daredevil Season 1",
@@ -338,6 +349,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         placement: "2015",
         releaseDate: "2015-11-20",
         saga: "Infinity Saga",
+        season: 1,
         slug: "jessica-jones-season-1",
         status: "released",
         title: "Marvel's Jessica Jones Season 1",
@@ -374,11 +386,14 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
     {
         chronologyOrder: 260,
         contentType: "series",
+        description:
+            "A new vigilante in Hell’s Kitchen challenges Matt Murdock’s ideas about justice.",
         imdbUrl: "https://www.imdb.com/title/tt3322312/",
         phase: "Phase Three",
         placement: "2015",
         releaseDate: "2016-03-18",
         saga: "Infinity Saga",
+        season: 2,
         slug: "daredevil-season-2",
         status: "released",
         title: "Marvel's Daredevil Season 2",
@@ -392,6 +407,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         placement: "2015",
         releaseDate: "2016-09-30",
         saga: "Infinity Saga",
+        season: 1,
         slug: "luke-cage-season-1",
         status: "released",
         title: "Marvel's Luke Cage Season 1",
@@ -405,6 +421,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         placement: "2016",
         releaseDate: "2017-03-17",
         saga: "Infinity Saga",
+        season: 1,
         slug: "iron-fist-season-1",
         status: "released",
         title: "Marvel's Iron Fist Season 1",
@@ -439,6 +456,36 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
     },
     {
         chronologyOrder: 310,
+        contentType: "one-shot",
+        description:
+            "A mock documentary checks in on Thor as he takes a break from saving the world and moves in with an Australian flatmate.",
+        imdbUrl: "https://www.imdb.com/title/tt6016776/",
+        phase: "Phase Three",
+        placement: "During Civil War",
+        releaseDate: "2016-08-28",
+        saga: "Infinity Saga",
+        slug: "team-thor-part-1",
+        status: "released",
+        title: "Team Thor: Part 1",
+        universe: "Team Thor",
+    },
+    {
+        chronologyOrder: 320,
+        contentType: "one-shot",
+        description:
+            "Thor and Darryl have very different ideas about sharing a flat, splitting the rent and finding a job.",
+        imdbUrl: "https://www.imdb.com/title/tt6599818/",
+        phase: "Phase Three",
+        placement: "After Team Thor",
+        releaseDate: "2017-02-14",
+        saga: "Infinity Saga",
+        slug: "team-thor-part-2",
+        status: "released",
+        title: "Team Thor: Part 2",
+        universe: "Team Thor",
+    },
+    {
+        chronologyOrder: 330,
         chronologyWarning:
             "The after-credits scene contains a major spoiler for Avengers: Endgame. First-time viewers should watch it after Avengers: Endgame.",
         contentType: "film",
@@ -454,7 +501,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-616",
     },
     {
-        chronologyOrder: 320,
+        chronologyOrder: 340,
         contentType: "film",
         creditScenes: { after: true, during: true },
         imdbUrl: "https://www.imdb.com/title/tt1825683/",
@@ -468,7 +515,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-616",
     },
     {
-        chronologyOrder: 330,
+        chronologyOrder: 350,
         contentType: "film",
         creditScenes: { after: true, during: true },
         imdbUrl: "https://www.imdb.com/title/tt2250912/",
@@ -482,20 +529,23 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-616",
     },
     {
-        chronologyOrder: 340,
+        chronologyOrder: 360,
         contentType: "series",
+        description:
+            "A former Marine uncovers a conspiracy that reaches far beyond his own family as he seeks justice in New York.",
         imdbUrl: "https://www.imdb.com/title/tt5675620/",
         phase: "Phase Three",
         placement: "2016",
         releaseDate: "2017-11-17",
         saga: "Infinity Saga",
+        season: 1,
         slug: "the-punisher-season-1",
         status: "released",
         title: "Marvel's The Punisher Season 1",
         universe: "Earth-616",
     },
     {
-        chronologyOrder: 350,
+        chronologyOrder: 370,
         contentType: "film",
         creditScenes: { after: true, during: true },
         imdbUrl: "https://www.imdb.com/title/tt1211837/",
@@ -509,59 +559,71 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-616",
     },
     {
-        chronologyOrder: 360,
+        chronologyOrder: 380,
         contentType: "series",
+        description:
+            "A new case draws Jessica into an investigation of her own past and the origins of her powers.",
         imdbUrl: "https://www.imdb.com/title/tt2357547/",
         phase: "Phase Three",
         placement: "2017",
         releaseDate: "2018-03-08",
         saga: "Infinity Saga",
+        season: 2,
         slug: "jessica-jones-season-2",
         status: "released",
         title: "Marvel's Jessica Jones Season 2",
         universe: "Earth-616",
     },
     {
-        chronologyOrder: 370,
+        chronologyOrder: 390,
         contentType: "series",
+        description:
+            "A challenger arrives in Harlem as Luke struggles with the demands of being a neighbourhood hero.",
         imdbUrl: "https://www.imdb.com/title/tt3322314/",
         phase: "Phase Three",
         placement: "2017",
         releaseDate: "2018-06-22",
         saga: "Infinity Saga",
+        season: 2,
         slug: "luke-cage-season-2",
         status: "released",
         title: "Marvel's Luke Cage Season 2",
         universe: "Earth-616",
     },
     {
-        chronologyOrder: 380,
+        chronologyOrder: 400,
         contentType: "series",
+        description:
+            "Danny Rand tries to prevent a turf war in Chinatown while a familiar rival tests his resolve.",
         imdbUrl: "https://www.imdb.com/title/tt3322310/",
         phase: "Phase Three",
         placement: "2017",
         releaseDate: "2018-09-07",
         saga: "Infinity Saga",
+        season: 2,
         slug: "iron-fist-season-2",
         status: "released",
         title: "Marvel's Iron Fist Season 2",
         universe: "Earth-616",
     },
     {
-        chronologyOrder: 390,
+        chronologyOrder: 410,
         contentType: "series",
+        description:
+            "With his faith shaken, Matt must decide how far he will go to protect Hell’s Kitchen.",
         imdbUrl: "https://www.imdb.com/title/tt3322312/",
         phase: "Phase Three",
         placement: "2017",
         releaseDate: "2018-10-19",
         saga: "Infinity Saga",
+        season: 3,
         slug: "daredevil-season-3",
         status: "released",
         title: "Marvel's Daredevil Season 3",
         universe: "Earth-616",
     },
     {
-        chronologyOrder: 400,
+        chronologyOrder: 420,
         contentType: "film",
         creditScenes: { after: true, during: true },
         imdbUrl: "https://www.imdb.com/title/tt3501632/",
@@ -575,33 +637,53 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-616",
     },
     {
-        chronologyOrder: 410,
+        chronologyOrder: 430,
+        contentType: "one-shot",
+        description:
+            "Darryl moves to Los Angeles and looks for a new flatmate in the final Team Thor mockumentary.",
+        imdbUrl: "https://www.imdb.com/title/tt8023090/",
+        phase: "Phase Three",
+        placement: "After Ragnarok",
+        releaseDate: "2018-02-20",
+        saga: "Infinity Saga",
+        slug: "team-darryl",
+        status: "released",
+        title: "Team Darryl",
+        universe: "Team Thor",
+    },
+    {
+        chronologyOrder: 440,
         contentType: "series",
+        description: "A chance encounter on the road draws Frank Castle into a dangerous pursuit.",
         imdbUrl: "https://www.imdb.com/title/tt5675620/",
         phase: "Phase Three",
         placement: "2018",
         releaseDate: "2019-01-18",
         saga: "Infinity Saga",
+        season: 2,
         slug: "the-punisher-season-2",
         status: "released",
         title: "Marvel's The Punisher Season 2",
         universe: "Earth-616",
     },
     {
-        chronologyOrder: 420,
+        chronologyOrder: 450,
         contentType: "series",
+        description:
+            "Jessica pursues a calculating adversary while those closest to her question what it means to be a hero.",
         imdbUrl: "https://www.imdb.com/title/tt2357547/",
         phase: "Phase Three",
         placement: "2018",
         releaseDate: "2019-06-14",
         saga: "Infinity Saga",
+        season: 3,
         slug: "jessica-jones-season-3",
         status: "released",
         title: "Marvel's Jessica Jones Season 3",
         universe: "Earth-616",
     },
     {
-        chronologyOrder: 430,
+        chronologyOrder: 460,
         chronologyWarning:
             "Both credit scenes contain major spoilers for Avengers: Infinity War. First-time viewers should watch them after Avengers: Infinity War.",
         contentType: "film",
@@ -617,7 +699,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-616",
     },
     {
-        chronologyOrder: 440,
+        chronologyOrder: 470,
         contentType: "film",
         creditScenes: { after: true, during: false },
         imdbUrl: "https://www.imdb.com/title/tt4154756/",
@@ -631,9 +713,11 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-616",
     },
     {
-        chronologyOrder: 450,
+        chronologyOrder: 480,
         contentType: "film",
-        creditScenes: { after: true, during: false },
+        creditScenes: { after: false, during: false },
+        description:
+            "The Avengers embark on a mission that will test their ingenuity, their friendships and what they are willing to risk.",
         imdbUrl: "https://www.imdb.com/title/tt4154796/",
         phase: "Phase Three",
         placement: "2018 and 2023",
@@ -645,24 +729,25 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-616",
     },
     {
-        chronologyOrder: 460,
+        chronologyOrder: 490,
         contentType: "series",
         imdbUrl: "https://www.imdb.com/title/tt9140554/",
         phase: "Phase Four",
         placement: "Outside linear time",
         releaseDate: "2021-06-09",
         saga: "Multiverse Saga",
+        season: 1,
         slug: "loki-season-1",
         status: "released",
         title: "Loki Season 1",
         universe: "TVA / Multiverse",
     },
     {
-        chronologyOrder: 470,
+        chronologyOrder: 500,
         contentType: "film",
         creditScenes: { after: false, during: false },
         imdbUrl: "https://www.imdb.com/title/tt1270798/",
-        note: "Shared history before Days of Future Past changes events in 1973. The original and revised Fox histories both inherit these events. Earth-41578 is the Appendix reference designation used here for the original history, not an on-screen label.",
+        note: "Both Fox timelines share this chapter of X-Men history.",
         placement: "1962",
         relatedUniverses: ["Earth-41578", "Earth-10005"],
         releaseDate: "2011-06-03",
@@ -674,13 +759,15 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Shared Fox history",
     },
     {
-        chronologyOrder: 480,
+        chronologyOrder: 510,
         chronologyWarning:
             "Contains major spoilers for X-Men, X2, and X-Men: The Last Stand. First-time viewers should watch the original X-Men trilogy before this film.",
         contentType: "film",
-        creditScenes: { after: true, during: true },
+        creditScenes: { after: true, during: false },
+        description:
+            "Two generations of X-Men must work across time to prevent a dangerous future for mutants and humans alike.",
         imdbUrl: "https://www.imdb.com/title/tt1877832/",
-        note: "Wolverine travels from the original history in 2023 to 1973 and changes the future. First Class is shared history; the original trilogy does not carry over unchanged into the revised history. Chronological order uses the 1973 intervention. Earth-41578 follows the Appendix reference classification; Earth-10005 is identified on screen in Deadpool & Wolverine.",
+        note: "This story links the two Fox timelines. Its 1973 setting determines its position here.",
         placement: "1973 and 2023",
         relatedUniverses: ["Earth-41578"],
         releaseDate: "2014-05-23",
@@ -692,7 +779,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-10005",
     },
     {
-        chronologyOrder: 490,
+        chronologyOrder: 520,
         contentType: "film",
         creditScenes: { after: true, during: true },
         imdbUrl: "https://www.imdb.com/title/tt0458525/",
@@ -706,11 +793,11 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-41578",
     },
     {
-        chronologyOrder: 500,
+        chronologyOrder: 530,
         contentType: "film",
         creditScenes: { after: true, during: false },
         imdbUrl: "https://www.imdb.com/title/tt3385516/",
-        note: "Revised Fox timeline following the changes in Days of Future Past.",
+        note: "Part of the revised Fox timeline, following Days of Future Past.",
         placement: "1983",
         releaseDate: "2016-05-27",
         saga: "Fox X-Men Universe",
@@ -720,7 +807,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-10005",
     },
     {
-        chronologyOrder: 510,
+        chronologyOrder: 540,
         contentType: "film",
         creditScenes: { after: false, during: false },
         imdbUrl: "https://www.imdb.com/title/tt6565702/",
@@ -734,11 +821,11 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-10005",
     },
     {
-        chronologyOrder: 520,
+        chronologyOrder: 550,
         contentType: "film",
         creditScenes: { after: false, during: false },
         imdbUrl: "https://www.imdb.com/title/tt0120903/",
-        note: "Original Fox timeline, before its future is rewritten in Days of Future Past.",
+        note: "The first film in the original X-Men trilogy.",
         placement: "Near future, original timeline",
         releaseDate: "2000-07-14",
         saga: "Fox X-Men Universe",
@@ -748,7 +835,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-41578",
     },
     {
-        chronologyOrder: 530,
+        chronologyOrder: 560,
         contentType: "film",
         creditScenes: { after: false, during: false },
         imdbUrl: "https://www.imdb.com/title/tt0290334/",
@@ -762,7 +849,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-41578",
     },
     {
-        chronologyOrder: 540,
+        chronologyOrder: 570,
         contentType: "film",
         creditScenes: { after: true, during: false },
         imdbUrl: "https://www.imdb.com/title/tt0376994/",
@@ -776,7 +863,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-41578",
     },
     {
-        chronologyOrder: 550,
+        chronologyOrder: 580,
         contentType: "film",
         creditScenes: { after: false, during: true },
         imdbUrl: "https://www.imdb.com/title/tt1430132/",
@@ -790,7 +877,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-41578",
     },
     {
-        chronologyOrder: 560,
+        chronologyOrder: 590,
         contentType: "film",
         creditScenes: { after: true, during: true },
         imdbUrl: "https://www.imdb.com/title/tt1431045/",
@@ -804,11 +891,26 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-10005",
     },
     {
-        chronologyOrder: 570,
+        chronologyOrder: 600,
+        contentType: "short",
+        description:
+            "Wade Wilson spots a street crime and discovers the drawbacks of a quick costume change.",
+        imdbUrl: "https://www.imdb.com/title/tt6612630/",
+        note: "A standalone short with no confirmed story year.",
+        placement: "Between Deadpool films",
+        releaseDate: "2017-03-03",
+        saga: "Fox X-Men Universe",
+        slug: "deadpool-no-good-deed",
+        status: "released",
+        title: "Deadpool: No Good Deed",
+        universe: "Earth-10005",
+    },
+    {
+        chronologyOrder: 610,
         chronologyWarning:
             "Contains major spoilers for Logan. First-time viewers should watch Logan before this film.",
         contentType: "film",
-        creditScenes: { after: true, during: true },
+        creditScenes: { after: false, during: true },
         imdbUrl: "https://www.imdb.com/title/tt5463162/",
         note: "Fox Deadpool continuity. Release-order mode places Logan first to preserve this film's references.",
         placement: "2018 and time travel",
@@ -820,7 +922,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-10005",
     },
     {
-        chronologyOrder: 580,
+        chronologyOrder: 620,
         contentType: "film",
         creditScenes: { after: false, during: false },
         imdbUrl: "https://www.imdb.com/title/tt4682266/",
@@ -834,11 +936,11 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-10005",
     },
     {
-        chronologyOrder: 590,
+        chronologyOrder: 630,
         contentType: "film",
         creditScenes: { after: false, during: false },
         imdbUrl: "https://www.imdb.com/title/tt3315342/",
-        note: "Set in 2029 on Earth-10005. It is placed with the Fox films as character context for Deadpool & Wolverine, not as a confirmed in-universe placement before that film or Avengers: Doomsday. Choose release order to see Logan before the Deadpool films reveal its ending.",
+        note: "Set in 2029. For a first viewing, watch this before Deadpool 2.",
         placement: "2029",
         releaseDate: "2017-03-03",
         saga: "Fox X-Men Universe",
@@ -848,7 +950,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-10005",
     },
     {
-        chronologyOrder: 600,
+        chronologyOrder: 640,
         contentType: "film",
         creditScenes: { after: false, during: false },
         imdbUrl: "https://www.imdb.com/title/tt0145487/",
@@ -861,9 +963,11 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-96283",
     },
     {
-        chronologyOrder: 610,
+        chronologyOrder: 650,
         contentType: "film",
         creditScenes: { after: false, during: false },
+        description:
+            "Peter struggles to balance college, work and his duties as Spider-Man while a scientist prepares a daring experiment.",
         imdbUrl: "https://www.imdb.com/title/tt0316654/",
         placement: "2004",
         releaseDate: "2004-06-30",
@@ -874,9 +978,11 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-96283",
     },
     {
-        chronologyOrder: 620,
+        chronologyOrder: 660,
         contentType: "film",
         creditScenes: { after: false, during: false },
+        description:
+            "An unfamiliar force changes Peter’s powers and puts his closest relationships to the test.",
         imdbUrl: "https://www.imdb.com/title/tt0413300/",
         placement: "2007",
         releaseDate: "2007-05-04",
@@ -887,7 +993,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-96283",
     },
     {
-        chronologyOrder: 630,
+        chronologyOrder: 670,
         contentType: "film",
         creditScenes: { after: false, during: true },
         imdbUrl: "https://www.imdb.com/title/tt0948470/",
@@ -900,7 +1006,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-120703",
     },
     {
-        chronologyOrder: 640,
+        chronologyOrder: 680,
         contentType: "film",
         creditScenes: { after: false, during: false },
         imdbUrl: "https://www.imdb.com/title/tt1872181/",
@@ -913,11 +1019,11 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-120703",
     },
     {
-        chronologyOrder: 650,
+        chronologyOrder: 690,
         contentType: "film",
-        creditScenes: { after: true, during: true },
+        creditScenes: { after: false, during: false },
         imdbUrl: "https://www.imdb.com/title/tt0120667/",
-        note: "The 2005 Fantastic Four continuity. It is placed here as reference context for the Human Torch appearance in Deadpool & Wolverine.",
+        note: "The first of two Fantastic Four films in this continuity.",
         placement: "2005",
         releaseDate: "2005-07-08",
         saga: "Fantastic Four Universe",
@@ -927,11 +1033,11 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-121698",
     },
     {
-        chronologyOrder: 660,
+        chronologyOrder: 700,
         contentType: "film",
         creditScenes: { after: false, during: true },
         imdbUrl: "https://www.imdb.com/title/tt0486576/",
-        note: "Continues the 2005 Fantastic Four continuity. It remains in the early legacy block as reference context for Deadpool & Wolverine.",
+        note: "Continues the 2005 Fantastic Four story.",
         placement: "2007",
         releaseDate: "2007-06-15",
         saga: "Fantastic Four Universe",
@@ -941,11 +1047,11 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-121698",
     },
     {
-        chronologyOrder: 670,
+        chronologyOrder: 710,
         contentType: "film",
         creditScenes: { after: false, during: false },
         imdbUrl: "https://www.imdb.com/title/tt1502712/",
-        note: "A separate Fantastic Four continuity. It is placed in the early legacy block as reference context for Deadpool & Wolverine.",
+        note: "A standalone interpretation of the Fantastic Four.",
         placement: "2015",
         releaseDate: "2015-08-07",
         saga: "Fantastic Four Universe",
@@ -955,11 +1061,11 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-15866",
     },
     {
-        chronologyOrder: 680,
+        chronologyOrder: 720,
         contentType: "film",
         creditScenes: { after: false, during: false },
         imdbUrl: "https://www.imdb.com/title/tt0120611/",
-        note: "The first film in the Blade trilogy. It is placed in the early legacy block as reference context for Blade in Deadpool & Wolverine.",
+        note: "The first film in the original Blade trilogy.",
         placement: "1998",
         releaseDate: "1998-08-21",
         saga: "Blade Universe",
@@ -969,11 +1075,11 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-26320",
     },
     {
-        chronologyOrder: 690,
+        chronologyOrder: 730,
         contentType: "film",
         creditScenes: { after: false, during: false },
         imdbUrl: "https://www.imdb.com/title/tt0187738/",
-        note: "Continues the Blade trilogy on Earth-26320. It remains in the early legacy block as reference context for Deadpool & Wolverine.",
+        note: "The second film in the original Blade trilogy.",
         placement: "2002",
         releaseDate: "2002-03-22",
         saga: "Blade Universe",
@@ -983,11 +1089,13 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-26320",
     },
     {
-        chronologyOrder: 700,
+        chronologyOrder: 740,
         contentType: "film",
         creditScenes: { after: true, during: true },
+        description:
+            "Hunted by the authorities, Blade teams up with a group of vampire hunters to confront an ancient threat.",
         imdbUrl: "https://www.imdb.com/title/tt0359013/",
-        note: "Concludes the Blade trilogy on Earth-26320. It remains in the early legacy block as reference context for Deadpool & Wolverine.",
+        note: "The final film in the original Blade trilogy.",
         placement: "2004",
         releaseDate: "2004-12-08",
         saga: "Blade Universe",
@@ -997,11 +1105,11 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-26320",
     },
     {
-        chronologyOrder: 710,
+        chronologyOrder: 750,
         contentType: "film",
         creditScenes: { after: false, during: true },
         imdbUrl: "https://www.imdb.com/title/tt0287978/",
-        note: "The first film in the Earth-701306 continuity. It is placed in the early legacy block as context for Elektra in Deadpool & Wolverine.",
+        note: "The 2003 film and Elektra share a separate continuity from the television series.",
         placement: "2003",
         releaseDate: "2003-02-14",
         saga: "Daredevil and Elektra Universe",
@@ -1011,11 +1119,13 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-701306",
     },
     {
-        chronologyOrder: 720,
+        chronologyOrder: 760,
         contentType: "film",
         creditScenes: { after: false, during: false },
+        description:
+            "An assignment forces the assassin Elektra to choose between her orders and the safety of a father and his daughter.",
         imdbUrl: "https://www.imdb.com/title/tt0357277/",
-        note: "Continues the Daredevil film continuity on Earth-701306. It is placed in the early legacy block as context for Elektra in Deadpool & Wolverine.",
+        note: "A spin-off of the 2003 Daredevil film.",
         placement: "2005",
         releaseDate: "2005-01-14",
         saga: "Daredevil and Elektra Universe",
@@ -1025,20 +1135,21 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-701306",
     },
     {
-        chronologyOrder: 730,
+        chronologyOrder: 770,
         contentType: "series",
         imdbUrl: "https://www.imdb.com/title/tt10168312/",
         phase: "Phase Four",
         placement: "Multiverse",
         releaseDate: "2021-08-11",
         saga: "Multiverse Saga",
+        season: 1,
         slug: "what-if-season-1",
         status: "released",
         title: "What If...? Season 1",
         universe: "Multiverse",
     },
     {
-        chronologyOrder: 740,
+        chronologyOrder: 780,
         chronologyWarning:
             "Contains spoilers for character introductions in Shang-Chi and the Legend of the Ten Rings, The Falcon and the Winter Soldier, Hawkeye, Ms. Marvel, and Ironheart. First-time viewers should watch those titles first.",
         contentType: "series",
@@ -1047,13 +1158,14 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         placement: "Multiverse",
         releaseDate: "2025-09-24",
         saga: "Multiverse Saga",
+        season: 1,
         slug: "marvel-zombies",
         status: "released",
         title: "Marvel Zombies",
         universe: "Earth-89521",
     },
     {
-        chronologyOrder: 750,
+        chronologyOrder: 790,
         contentType: "series",
         imdbUrl: "https://www.imdb.com/title/tt9140560/",
         phase: "Phase Four",
@@ -1066,7 +1178,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-616",
     },
     {
-        chronologyOrder: 760,
+        chronologyOrder: 800,
         contentType: "film",
         creditScenes: { after: true, during: true },
         imdbUrl: "https://www.imdb.com/title/tt9376612/",
@@ -1080,7 +1192,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-616",
     },
     {
-        chronologyOrder: 770,
+        chronologyOrder: 810,
         contentType: "series",
         imdbUrl: "https://www.imdb.com/title/tt9208876/",
         phase: "Phase Four",
@@ -1093,7 +1205,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-616",
     },
     {
-        chronologyOrder: 780,
+        chronologyOrder: 820,
         contentType: "short",
         imdbUrl: "https://www.imdb.com/title/tt11107678/",
         phase: "Phase Three",
@@ -1106,7 +1218,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-616",
     },
     {
-        chronologyOrder: 790,
+        chronologyOrder: 830,
         contentType: "film",
         creditScenes: { after: true, during: true },
         imdbUrl: "https://www.imdb.com/title/tt6320628/",
@@ -1120,7 +1232,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-616",
     },
     {
-        chronologyOrder: 800,
+        chronologyOrder: 840,
         contentType: "film",
         creditScenes: { after: true, during: true },
         imdbUrl: "https://www.imdb.com/title/tt9032400/",
@@ -1134,9 +1246,41 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-616",
     },
     {
-        chronologyOrder: 810,
+        chronologyOrder: 850,
         contentType: "film",
         creditScenes: { after: true, during: true },
+        description:
+            "Reporter Eddie Brock investigates the Life Foundation and encounters an alien symbiote with a mind of its own.",
+        imdbUrl: "https://www.imdb.com/title/tt1270797/",
+        placement: "Before Let There Be Carnage",
+        releaseDate: "2018-10-05",
+        saga: "Sony Spider-Man Universe",
+        slug: "venom-2018",
+        status: "released",
+        title: "Venom",
+        universe: "Venom",
+    },
+    {
+        chronologyOrder: 860,
+        contentType: "film",
+        creditScenes: { after: false, during: true },
+        description:
+            "Eddie struggles to live with Venom as an interview with a dangerous prisoner takes an unexpected turn.",
+        imdbUrl: "https://www.imdb.com/title/tt7097896/",
+        placement: "Before No Way Home",
+        releaseDate: "2021-10-01",
+        saga: "Sony Spider-Man Universe",
+        slug: "venom-let-there-be-carnage",
+        status: "released",
+        title: "Venom: Let There Be Carnage",
+        universe: "Venom",
+    },
+    {
+        chronologyOrder: 870,
+        contentType: "film",
+        creditScenes: { after: true, during: true },
+        description:
+            "Peter Parker turns to Doctor Strange for help, opening the door to dangers from other worlds.",
         imdbUrl: "https://www.imdb.com/title/tt10872600/",
         phase: "Phase Four",
         placement: "Late 2024",
@@ -1148,7 +1292,22 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-616",
     },
     {
-        chronologyOrder: 820,
+        chronologyOrder: 880,
+        contentType: "film",
+        creditScenes: { after: true, during: true },
+        description:
+            "Fugitives on the road, Eddie and Venom must stay ahead of pursuers from two worlds.",
+        imdbUrl: "https://www.imdb.com/title/tt16366836/",
+        placement: "After No Way Home",
+        releaseDate: "2024-10-25",
+        saga: "Sony Spider-Man Universe",
+        slug: "venom-the-last-dance",
+        status: "released",
+        title: "Venom: The Last Dance",
+        universe: "Venom",
+    },
+    {
+        chronologyOrder: 890,
         contentType: "film",
         creditScenes: { after: true, during: true },
         imdbUrl: "https://www.imdb.com/title/tt9419884/",
@@ -1162,7 +1321,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-616",
     },
     {
-        chronologyOrder: 830,
+        chronologyOrder: 900,
         contentType: "series",
         imdbUrl: "https://www.imdb.com/title/tt10160804/",
         phase: "Phase Four",
@@ -1175,7 +1334,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-616",
     },
     {
-        chronologyOrder: 840,
+        chronologyOrder: 910,
         contentType: "series",
         imdbUrl: "https://www.imdb.com/title/tt10234724/",
         phase: "Phase Four",
@@ -1188,9 +1347,11 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-616",
     },
     {
-        chronologyOrder: 850,
+        chronologyOrder: 920,
         contentType: "film",
         creditScenes: { after: false, during: true },
+        description:
+            "Wakanda’s leaders must defend their nation as a powerful underwater civilisation emerges from isolation.",
         imdbUrl: "https://www.imdb.com/title/tt9114286/",
         phase: "Phase Four",
         placement: "2025",
@@ -1202,7 +1363,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-616",
     },
     {
-        chronologyOrder: 860,
+        chronologyOrder: 930,
         contentType: "series",
         imdbUrl: "https://www.imdb.com/title/tt13966962/",
         phase: "Phase Five",
@@ -1215,7 +1376,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-616",
     },
     {
-        chronologyOrder: 870,
+        chronologyOrder: 940,
         contentType: "series",
         imdbUrl: "https://www.imdb.com/title/tt10857160/",
         phase: "Phase Four",
@@ -1228,7 +1389,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-616",
     },
     {
-        chronologyOrder: 880,
+        chronologyOrder: 950,
         contentType: "series",
         imdbUrl: "https://www.imdb.com/title/tt10857164/",
         phase: "Phase Four",
@@ -1241,7 +1402,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-616",
     },
     {
-        chronologyOrder: 890,
+        chronologyOrder: 960,
         contentType: "film",
         creditScenes: { after: true, during: true },
         imdbUrl: "https://www.imdb.com/title/tt10648342/",
@@ -1255,7 +1416,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-616",
     },
     {
-        chronologyOrder: 900,
+        chronologyOrder: 970,
         contentType: "series",
         imdbUrl: "https://www.imdb.com/title/tt13623126/",
         phase: "Phase Five",
@@ -1268,8 +1429,9 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-616",
     },
     {
-        chronologyOrder: 910,
+        chronologyOrder: 980,
         contentType: "special",
+        creditScenes: { after: false, during: false },
         imdbUrl: "https://www.imdb.com/title/tt15318872/",
         phase: "Phase Four",
         placement: "Late 2025",
@@ -1281,8 +1443,9 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-616",
     },
     {
-        chronologyOrder: 920,
+        chronologyOrder: 990,
         contentType: "special",
+        creditScenes: { after: true, during: false },
         imdbUrl: "https://www.imdb.com/title/tt13623136/",
         phase: "Phase Four",
         placement: "Christmas 2025",
@@ -1294,9 +1457,11 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-616",
     },
     {
-        chronologyOrder: 930,
+        chronologyOrder: 1000,
         contentType: "film",
         creditScenes: { after: true, during: true },
+        description:
+            "Scott Lang, Hope van Dyne and their family venture into the Quantum Realm, where strange worlds and a formidable opponent await.",
         imdbUrl: "https://www.imdb.com/title/tt10954600/",
         phase: "Phase Five",
         placement: "2026",
@@ -1308,9 +1473,11 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-616",
     },
     {
-        chronologyOrder: 940,
+        chronologyOrder: 1010,
         contentType: "film",
         creditScenes: { after: true, during: true },
+        description:
+            "The Guardians set out on a rescue mission that draws them into the mysteries of Rocket’s past.",
         imdbUrl: "https://www.imdb.com/title/tt6791350/",
         phase: "Phase Five",
         placement: "2026",
@@ -1318,11 +1485,11 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         saga: "Multiverse Saga",
         slug: "the-guardians-of-the-galaxy-vol-3",
         status: "released",
-        title: "The Guardians of the Galaxy Vol. 3",
+        title: "Guardians of the Galaxy Vol. 3",
         universe: "Earth-616",
     },
     {
-        chronologyOrder: 950,
+        chronologyOrder: 1020,
         contentType: "series",
         imdbUrl: "https://www.imdb.com/title/tt13157618/",
         phase: "Phase Five",
@@ -1335,9 +1502,9 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-616",
     },
     {
-        chronologyOrder: 960,
+        chronologyOrder: 1030,
         contentType: "film",
-        creditScenes: { after: true, during: true },
+        creditScenes: { after: false, during: true },
         imdbUrl: "https://www.imdb.com/title/tt10676048/",
         phase: "Phase Five",
         placement: "2026",
@@ -1349,24 +1516,27 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-616",
     },
     {
-        chronologyOrder: 970,
+        chronologyOrder: 1040,
         contentType: "series",
+        description:
+            "Loki races through the corridors of the TVA in search of a way to protect the branching timelines.",
         imdbUrl: "https://www.imdb.com/title/tt9140554/",
         phase: "Phase Five",
         placement: "Outside linear time",
         releaseDate: "2023-10-05",
         saga: "Multiverse Saga",
+        season: 2,
         slug: "loki-season-2",
         status: "released",
         title: "Loki Season 2",
         universe: "TVA / Multiverse",
     },
     {
-        chronologyOrder: 980,
+        chronologyOrder: 1050,
         contentType: "film",
         creditScenes: { after: true, during: true },
         imdbUrl: "https://www.imdb.com/title/tt6263850/",
-        note: "Wade’s home is Earth-10005; the Happy Hogan interview is a visit to Earth-616. The story also visits the TVA and the Void. It follows Loki Season 2 for its TVA context, while the earlier Fox films supply its character context. Its connection before Avengers: Doomsday is a viewing-order crossover, not a confirmed merger of universes or chronology relative to Doomsday.",
+        note: "Watch after Loki Season 2 and the Fox films for context.",
         phase: "Phase Five",
         placement: "2024 and outside linear time",
         releaseDate: "2024-07-26",
@@ -1377,20 +1547,23 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-10005",
     },
     {
-        chronologyOrder: 990,
+        chronologyOrder: 1060,
         contentType: "series",
+        description:
+            "The Watcher visits more alternate realities, from a different Avengers line-up to a world of heroes in 1602.",
         imdbUrl: "https://www.imdb.com/title/tt10168312/",
         phase: "Phase Five",
         placement: "Multiverse",
         releaseDate: "2023-12-22",
         saga: "Multiverse Saga",
+        season: 2,
         slug: "what-if-season-2",
         status: "released",
         title: "What If...? Season 2",
         universe: "Multiverse",
     },
     {
-        chronologyOrder: 1000,
+        chronologyOrder: 1070,
         contentType: "series",
         imdbUrl: "https://www.imdb.com/title/tt15571732/",
         phase: "Phase Five",
@@ -1403,33 +1576,82 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-616",
     },
     {
-        chronologyOrder: 1010,
+        chronologyOrder: 1080,
         contentType: "series",
+        description:
+            "In the final season, the Watcher explores alternate worlds of giant machines, frontier outlaws and unlikely alliances.",
         imdbUrl: "https://www.imdb.com/title/tt10168312/",
         phase: "Phase Five",
         placement: "Multiverse",
         releaseDate: "2024-12-22",
         saga: "Multiverse Saga",
+        season: 3,
         slug: "what-if-season-3",
         status: "released",
         title: "What If...? Season 3",
         universe: "Multiverse",
     },
     {
-        chronologyOrder: 1020,
+        chronologyOrder: 1090,
+        contentType: "series",
+        description:
+            "The X-Men face a changing world in this continuation of the 1990s animated series.",
+        imdbUrl: "https://www.imdb.com/title/tt16026746/",
+        placement: "1990s",
+        releaseDate: "2024-03-20",
+        saga: "Multiverse Saga",
+        season: 1,
+        slug: "x-men-97-season-1",
+        status: "released",
+        title: "X-Men '97 Season 1",
+        universe: "X-Men '97",
+    },
+    {
+        chronologyOrder: 1100,
+        contentType: "series",
+        description:
+            "Separated by time, the X-Men confront old enemies and unfamiliar worlds as they search for a way home.",
+        imdbUrl: "https://www.imdb.com/title/tt16026746/",
+        placement: "Across time",
+        releaseDate: "2026-07-01",
+        saga: "Multiverse Saga",
+        season: 2,
+        slug: "x-men-97-season-2",
+        status: "released",
+        title: "X-Men '97 Season 2",
+        universe: "X-Men '97",
+    },
+    {
+        chronologyOrder: 1110,
+        contentType: "series",
+        description:
+            "A young Peter Parker juggles his first year of high school with the challenges of becoming a neighbourhood hero.",
+        imdbUrl: "https://www.imdb.com/title/tt16027074/",
+        placement: "Alternate timeline",
+        releaseDate: "2025-01-29",
+        saga: "Multiverse Saga",
+        season: 1,
+        slug: "your-friendly-neighborhood-spider-man-season-1",
+        status: "released",
+        title: "Your Friendly Neighborhood Spider-Man Season 1",
+        universe: "Animated Spider-Man",
+    },
+    {
+        chronologyOrder: 1120,
         contentType: "series",
         imdbUrl: "https://www.imdb.com/title/tt18923754/",
         phase: "Phase Five",
         placement: "Late 2026 to early 2027",
         releaseDate: "2025-03-04",
         saga: "Multiverse Saga",
+        season: 1,
         slug: "daredevil-born-again-season-1",
         status: "released",
         title: "Daredevil: Born Again Season 1",
         universe: "Earth-616",
     },
     {
-        chronologyOrder: 1030,
+        chronologyOrder: 1130,
         contentType: "film",
         creditScenes: { after: true, during: false },
         imdbUrl: "https://www.imdb.com/title/tt14513804/",
@@ -1443,7 +1665,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-616",
     },
     {
-        chronologyOrder: 1040,
+        chronologyOrder: 1140,
         contentType: "film",
         creditScenes: { after: true, during: true },
         imdbUrl: "https://www.imdb.com/title/tt20969586/",
@@ -1457,7 +1679,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-616",
     },
     {
-        chronologyOrder: 1050,
+        chronologyOrder: 1150,
         contentType: "film",
         creditScenes: { after: true, during: true },
         imdbUrl: "https://www.imdb.com/title/tt10676052/",
@@ -1471,7 +1693,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-828",
     },
     {
-        chronologyOrder: 1060,
+        chronologyOrder: 1160,
         contentType: "series",
         imdbUrl: "https://www.imdb.com/title/tt21066182/",
         phase: "Phase Six",
@@ -1484,21 +1706,25 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-616",
     },
     {
-        chronologyOrder: 1070,
+        chronologyOrder: 1170,
         contentType: "series",
+        description:
+            "Matt Murdock takes his fight for New York underground as Wilson Fisk tightens his grip on the city.",
         imdbUrl: "https://www.imdb.com/title/tt18923754/",
         phase: "Phase Six",
         placement: "2027",
         releaseDate: "2026-03-24",
         saga: "Multiverse Saga",
+        season: 2,
         slug: "daredevil-born-again-season-2",
         status: "released",
         title: "Daredevil: Born Again Season 2",
         universe: "Earth-616",
     },
     {
-        chronologyOrder: 1080,
+        chronologyOrder: 1180,
         contentType: "special",
+        creditScenes: { after: false, during: false },
         imdbUrl: "https://www.imdb.com/title/tt36042156/",
         phase: "Phase Six",
         placement: "2027",
@@ -1510,9 +1736,11 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-616",
     },
     {
-        chronologyOrder: 1090,
+        chronologyOrder: 1190,
         contentType: "film",
-        creditScenes: { after: true, during: true },
+        creditScenes: { after: true, during: false },
+        description:
+            "Peter Parker devotes himself to protecting New York, but a change in his powers complicates his fight against an emerging threat.",
         imdbUrl: "https://www.imdb.com/title/tt22084616/",
         phase: "Phase Six",
         placement: "2028",
@@ -1524,7 +1752,7 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-616",
     },
     {
-        chronologyOrder: 1100,
+        chronologyOrder: 1200,
         contentType: "series",
         imdbUrl: "https://www.imdb.com/title/tt23112594/",
         phase: "Phase Six",
@@ -1537,10 +1765,11 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-616",
     },
     {
-        chronologyOrder: 1110,
+        chronologyOrder: 1210,
         contentType: "film",
+        creditScenes: { after: true, during: false },
         imdbUrl: "https://www.imdb.com/title/tt21357150/",
-        note: "The Fox connection marks a viewing-order crossover. It does not mean those films take place on Earth-616. The in-universe date and relationship to Logan’s 2029 setting remain unconfirmed.",
+        note: "The exact year on Earth-616 remains unconfirmed.",
         phase: "Phase Six",
         placement: "TBD",
         releaseDate: "2026-12-16",
@@ -1551,8 +1780,40 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         universe: "Earth-616",
     },
     {
-        chronologyOrder: 1120,
+        chronologyOrder: 1220,
+        contentType: "series",
+        description:
+            "Peter Parker returns for a second animated season of school life and web-slinging in New York.",
+        imdbUrl: "https://www.imdb.com/title/tt16027074/",
+        placement: "Alternate timeline",
+        releaseDate: "2027-01-13",
+        saga: "Multiverse Saga",
+        season: 2,
+        slug: "your-friendly-neighborhood-spider-man-season-2",
+        status: "announced",
+        title: "Your Friendly Neighborhood Spider-Man Season 2",
+        universe: "Animated Spider-Man",
+    },
+    {
+        chronologyOrder: 1230,
+        contentType: "special",
+        description:
+            "The Winter Soldier takes the lead in the first of three two-part Marvel Zombies Halloween specials.",
+        imdbUrl: "https://www.imdb.com/title/tt16027014/",
+        placement: "TBD",
+        releaseDate: "2027-10",
+        saga: "Multiverse Saga",
+        season: 2,
+        slug: "marvel-zombies-winter-soldier",
+        status: "announced",
+        title: "Marvel Zombies: Winter Soldier",
+        universe: "Earth-89521",
+    },
+    {
+        chronologyOrder: 1240,
         contentType: "film",
+        description:
+            "The next Avengers film follows Doomsday and concludes Marvel Studios’ Multiverse Saga.",
         imdbUrl: "https://www.imdb.com/title/tt21361444/",
         phase: "Phase Six",
         placement: "TBD",
@@ -1562,6 +1823,122 @@ export const curatedChronology: readonly CuratedTimelineEntry[] = [
         status: "announced",
         title: "Avengers: Secret Wars",
         universe: "TBD",
+    },
+    {
+        chronologyOrder: 1250,
+        contentType: "series",
+        description:
+            "Matt Murdock returns to Hell’s Kitchen for the third season of Marvel Television’s Daredevil: Born Again.",
+        imdbUrl: "https://www.imdb.com/title/tt18923754/",
+        placement: "TBD",
+        releaseDate: "2027",
+        saga: "Multiverse Saga",
+        season: 3,
+        slug: "daredevil-born-again-season-3",
+        status: "announced",
+        title: "Daredevil: Born Again Season 3",
+        universe: "TBD",
+    },
+    {
+        chronologyOrder: 1260,
+        contentType: "series",
+        description:
+            "The animated X-Men face another chapter in the continuing story of Professor Xavier’s team.",
+        imdbUrl: "https://www.imdb.com/title/tt16026746/",
+        placement: "TBD",
+        releaseDate: "2027",
+        saga: "Multiverse Saga",
+        season: 3,
+        slug: "x-men-97-season-3",
+        status: "announced",
+        title: "X-Men '97 Season 3",
+        universe: "X-Men '97",
+    },
+    {
+        chronologyOrder: 1270,
+        contentType: "film",
+        description: "Marvel Studios introduces a new live-action incarnation of the X-Men.",
+        imdbUrl: "https://www.imdb.com/title/tt29347085/",
+        placement: "TBD",
+        releaseDate: "2028-05-05",
+        saga: "Marvel Studios",
+        slug: "x-men-2028",
+        status: "announced",
+        title: "Untitled X-Men Film",
+        universe: "TBD",
+    },
+    {
+        chronologyOrder: 1280,
+        contentType: "film",
+        description:
+            "Ryan Gosling stars in Marvel Studios’ take on Ghost Rider, directed by Shawn Levy.",
+        imdbUrl: "https://www.imdb.com/title/tt43711959/",
+        placement: "TBD",
+        releaseDate: "2028-07-28",
+        saga: "Marvel Studios",
+        slug: "ghost-rider-2028",
+        status: "announced",
+        title: "Ghost Rider",
+        universe: "TBD",
+    },
+    {
+        chronologyOrder: 1290,
+        contentType: "special",
+        description:
+            "Marvel Animation explores another corner of its zombie universe in the second two-part Halloween special.",
+        imdbUrl: "https://www.imdb.com/title/tt16027014/",
+        placement: "TBD",
+        releaseDate: "2028-10",
+        saga: "Marvel Studios",
+        season: 3,
+        slug: "marvel-zombies-fist-of-khonshu",
+        status: "announced",
+        title: "Marvel Zombies: Fist of Khonshu",
+        universe: "Earth-89521",
+    },
+    {
+        chronologyOrder: 1300,
+        contentType: "film",
+        description:
+            "Ryan Coogler returns to direct the third Black Panther film for Marvel Studios.",
+        imdbUrl: "https://www.imdb.com/title/tt37884905/",
+        placement: "TBD",
+        releaseDate: "2028-12-15",
+        saga: "Marvel Studios",
+        slug: "black-panther-3",
+        status: "announced",
+        title: "Black Panther 3",
+        universe: "TBD",
+    },
+    {
+        chronologyOrder: 1310,
+        contentType: "series",
+        description:
+            "Two spies track targets with extraordinary abilities in a live-action thriller from Marvel Television.",
+        imdbUrl: "https://www.imdb.com/title/tt48440833/",
+        placement: "TBD",
+        releaseDate: "2028",
+        saga: "Marvel Studios",
+        slug: "zodiac",
+        status: "announced",
+        title: "Zodiac",
+        traktUrl: "https://app.trakt.tv/shows/zodiac-329329",
+        universe: "TBD",
+    },
+    {
+        chronologyOrder: 1320,
+        contentType: "special",
+        description:
+            "The third two-part Halloween special brings the Marvel Zombies series of events to a close.",
+        imdbUrl: "https://www.imdb.com/title/tt16027014/",
+        placement: "TBD",
+        releaseDate: "2029-10",
+        saga: "Marvel Studios",
+        season: 4,
+        slug: "marvel-zombies-the-last-guardian",
+        status: "announced",
+        title: "Marvel Zombies: The Last Guardian",
+        universe: "Earth-89521",
     },
 ];
 
@@ -1580,7 +1957,9 @@ export const chronology: readonly TimelineEntry[] = curatedChronology.map((entry
     };
 
     const missingFields = requiredMetadataFields.filter(
-        (field) => mergedEntry[field] === undefined
+        (field) =>
+            mergedEntry[field] === undefined &&
+            !(field === "rating" && entry.status === "announced")
     );
     if (missingFields.length > 0 && process.env.TIMELINE_ALLOW_INCOMPLETE_METADATA !== "1") {
         throw new Error(`Missing enriched metadata for ${entry.slug}: ${missingFields.join(", ")}`);
@@ -1594,10 +1973,25 @@ export interface ChronologyIssue {
     slug: string;
 }
 
+const releaseDatePattern = /^(?:\d{4}|\d{4}-\d{2}|\d{4}-\d{2}-\d{2})$/u;
+const imdbUrlPattern = /^https:\/\/www\.imdb\.com\/title\/tt\d+\/$/u;
+
+function validReleaseDate({ releaseDate, status }: TimelineEntry) {
+    if (
+        !releaseDatePattern.test(releaseDate) ||
+        (status === "released" && releaseDate.length !== 10)
+    ) {
+        return false;
+    }
+    const date = new Date(releaseDate);
+    return Number.isFinite(date.getTime()) && date.toISOString().startsWith(releaseDate);
+}
+
 export function validateChronology(entries: readonly TimelineEntry[]): ChronologyIssue[] {
     const issues: ChronologyIssue[] = [];
     const orders = new Set<number>();
     const slugs = new Set<string>();
+    const identities = new Set<string>();
 
     for (const entry of entries) {
         if (orders.has(entry.chronologyOrder)) {
@@ -1606,14 +2000,24 @@ export function validateChronology(entries: readonly TimelineEntry[]): Chronolog
                 slug: entry.slug,
             });
         }
+        const identity = `${entry.imdbUrl}:${entry.season ?? "title"}`;
         if (slugs.has(entry.slug)) {
             issues.push({ message: "Duplicate slug", slug: entry.slug });
+        } else if (identities.has(identity)) {
+            issues.push({ message: "Duplicate IMDb title and season", slug: entry.slug });
         }
-        if (Number.isNaN(Date.parse(entry.releaseDate))) {
+        if (!(entry.imdbUrl && imdbUrlPattern.test(entry.imdbUrl))) {
+            issues.push({ message: "Invalid IMDb URL", slug: entry.slug });
+        }
+        if (entry.season !== undefined && !(Number.isInteger(entry.season) && entry.season > 0)) {
+            issues.push({ message: "Invalid season", slug: entry.slug });
+        }
+        if (!validReleaseDate(entry)) {
             issues.push({ message: "Invalid release date", slug: entry.slug });
         }
         orders.add(entry.chronologyOrder);
         slugs.add(entry.slug);
+        identities.add(identity);
     }
 
     return issues;

@@ -183,6 +183,18 @@ function TimelineDetailHeading({ entry, onClose }: Pick<TimelineDetailProps, "en
     );
 }
 
+function releaseLabel({ releaseDate, status }: TimelineEntry) {
+    if (status === "released" || releaseDate.length === 4) {
+        return releaseDate.slice(0, 4);
+    }
+    return new Date(releaseDate).toLocaleDateString("en-GB", {
+        day: releaseDate.length === 10 ? "numeric" : undefined,
+        month: "short",
+        timeZone: "UTC",
+        year: "numeric",
+    });
+}
+
 function TimelineDetailMetadata({ entry }: { entry: TimelineEntry }) {
     return (
         <>
@@ -196,9 +208,11 @@ function TimelineDetailMetadata({ entry }: { entry: TimelineEntry }) {
                         <span>/ 10</span>
                     </div>
                 )}
-                <span>{entry.runtime}</span>
-                <span>{entry.phase ?? "No MCU phase"}</span>
-                <span>{entry.releaseDate.slice(0, 4)}</span>
+                {entry.runtime ? <span>{entry.runtime}</span> : null}
+                <span>
+                    {entry.phase ?? (entry.status === "announced" ? "Phase TBC" : "No MCU phase")}
+                </span>
+                <span>{releaseLabel(entry)}</span>
             </div>
             {entry.creditScenes ? (
                 <div className="timeline-detail-credits">

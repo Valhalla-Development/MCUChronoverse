@@ -79,6 +79,18 @@ describe("Sony chronology", () => {
         }
     });
 
+    test("places the Venom crossover on either side of No Way Home", () => {
+        const relevant = chronology.filter(
+            (entry) => entry.universe === "Venom" || entry.slug === "spider-man-no-way-home"
+        );
+        expect(relevant.map((entry) => entry.slug)).toEqual([
+            "venom-2018",
+            "venom-let-there-be-carnage",
+            "spider-man-no-way-home",
+            "venom-the-last-dance",
+        ]);
+    });
+
     test("supports universe search and explicit franchise filters", () => {
         const filters = { ...emptyTimelineFilters, query: "Earth-96283" };
         expect(filterTimeline(chronology, filters)).toHaveLength(3);
@@ -119,6 +131,7 @@ const foxExpected = [
     ["x-men-the-last-stand-2006", "tt0376994"],
     ["the-wolverine-2013", "tt1430132"],
     ["deadpool-2016", "tt1431045"],
+    ["deadpool-no-good-deed", "tt6612630"],
     ["deadpool-2-2018", "tt5463162"],
     ["the-new-mutants-2020", "tt4682266"],
     ["logan-2017", "tt3315342"],
@@ -147,7 +160,7 @@ describe("Fox X-Men chronology", () => {
         );
         const blade = chronology.filter((entry) => entry.universe === "Earth-26320");
         const legacyDaredevil = chronology.filter((entry) => entry.universe === "Earth-701306");
-        expect(ordered.slice(start, start + 28).map((entry) => entry.slug)).toEqual([
+        expect(ordered.slice(start, start + 29).map((entry) => entry.slug)).toEqual([
             "loki-season-1",
             ...foxExpected.map(([slug]) => slug),
             ...sony.map((entry) => entry.slug),
@@ -179,7 +192,9 @@ describe("Fox X-Men chronology", () => {
             expect(entry.note).toBeTruthy();
             expect(entry.description.length).toBeGreaterThan(30);
             expect(entry.genres?.length).toBeGreaterThan(0);
-            expect(entry.posterUrl?.startsWith("https://image.tmdb.org/t/p/")).toBe(true);
+            const artworkHost =
+                entry.contentType === "short" ? "m.media-amazon.com" : "image.tmdb.org";
+            expect(new URL(entry.posterUrl ?? "").hostname).toBe(artworkHost);
             expect(entry.traktUrl.startsWith("https://app.trakt.tv/movies/")).toBe(true);
             expect(entry.rating).toBeGreaterThan(0);
             expect(entry.runtime).toBeTruthy();
@@ -196,7 +211,7 @@ describe("Fox X-Men chronology", () => {
                 ...emptyTimelineFilters,
                 universes: ["fox-x-men"],
             })
-        ).toHaveLength(13);
+        ).toHaveLength(14);
         const releaseOrder = filterTimeline(fox, { ...emptyTimelineFilters, order: "release" });
         expect(releaseOrder.map((entry) => entry.releaseDate)).toEqual(
             [...fox].map((entry) => entry.releaseDate).sort()
@@ -233,13 +248,14 @@ describe("timeline filters", () => {
         const expectedCounts = {
             blade: 3,
             "fantastic-four": 4,
-            "fox-x-men": 14,
+            "fox-x-men": 15,
             "legacy-daredevil": 2,
-            "marvel-zombies": 1,
+            "marvel-zombies": 4,
             mcu: 77,
-            multiverse: 5,
+            multiverse: 13,
             "sony-spider-man": 5,
-            unconfirmed: 1,
+            unconfirmed: 6,
+            venom: 3,
         } as const;
         for (const [universe, count] of Object.entries(expectedCounts)) {
             expect(
@@ -281,12 +297,28 @@ describe("timeline filters", () => {
         expect(filters.order).toBe("chronology");
     });
 
+    test("keeps imprecise announcements at the end of their own release window", () => {
+        const dates = ["2028", "2028-10", "2029-01-01", "2028-10-30", "2028-11-02"];
+        const entries = dates.map((releaseDate) => ({
+            ...chronology[0],
+            status: "announced" as const,
+            releaseDate,
+        }));
+        expect(
+            filterTimeline(entries, { ...emptyTimelineFilters, order: "release" }).map(
+                (entry) => entry.releaseDate
+            )
+        ).toEqual(["2028-10-30", "2028-10", "2028-11-02", "2028", "2029-01-01"]);
+    });
+
     test("sorts and serializes release order", () => {
         const entries = filterTimeline(chronology, {
             ...emptyTimelineFilters,
             order: "release",
         });
-        const releaseDates = entries.map((entry) => entry.releaseDate);
+        const releaseDates = entries
+            .map((entry) => entry.releaseDate)
+            .filter((date) => date.length === 10);
 
         expect(releaseDates).toEqual([...releaseDates].sort());
         expect(

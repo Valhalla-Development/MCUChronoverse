@@ -1,6 +1,7 @@
 import { describe, expect, test } from "bun:test";
 import { chronology } from "../data/chronology";
 import { timelineBranches } from "../data/timeline-branches";
+import { contentTypes, phases } from "../data/types";
 import {
     emptyTimelineFilters,
     filterTimeline,
@@ -18,6 +19,10 @@ describe("timeline branches", () => {
             const ordered = filterTimeline(chronology, { ...emptyTimelineFilters, order });
             const cases = [
                 ordered,
+                ...contentTypes.map((type) =>
+                    ordered.filter((entry) => entry.contentType === type)
+                ),
+                ...phases.map((phase) => ordered.filter((entry) => entry.phase === phase)),
                 ...universeFilters.map(({ value }) =>
                     filterTimeline(chronology, {
                         ...emptyTimelineFilters,
@@ -112,13 +117,41 @@ describe("timeline branches", () => {
         const expected = new Map([
             ["TVA / Multiverse", ["loki-season-1", "loki-season-2"]],
             ["Multiverse", ["what-if-season-1", "what-if-season-2", "what-if-season-3"]],
-            ["Earth-89521", ["marvel-zombies"]],
+            [
+                "Earth-89521",
+                [
+                    "marvel-zombies",
+                    "marvel-zombies-winter-soldier",
+                    "marvel-zombies-fist-of-khonshu",
+                    "marvel-zombies-the-last-guardian",
+                ],
+            ],
+            ["Team Thor", ["team-thor-part-1", "team-thor-part-2", "team-darryl"]],
+            ["Venom", ["venom-2018", "venom-let-there-be-carnage", "venom-the-last-dance"]],
+            ["X-Men '97", ["x-men-97-season-1", "x-men-97-season-2", "x-men-97-season-3"]],
+            [
+                "Animated Spider-Man",
+                [
+                    "your-friendly-neighborhood-spider-man-season-1",
+                    "your-friendly-neighborhood-spider-man-season-2",
+                ],
+            ],
             ["Earth-121698", ["fantastic-four-2005", "fantastic-four-rise-of-the-silver-surfer"]],
             ["Earth-15866", ["fantastic-four-2015"]],
             ["Earth-26320", ["blade-1998", "blade-ii-2002", "blade-trinity-2004"]],
             ["Earth-701306", ["daredevil-2003", "elektra-2005"]],
             ["Earth-828", ["the-fantastic-four-first-steps"]],
-            ["TBD", ["avengers-secret-wars"]],
+            [
+                "TBD",
+                [
+                    "avengers-secret-wars",
+                    "daredevil-born-again-season-3",
+                    "x-men-2028",
+                    "ghost-rider-2028",
+                    "black-panther-3",
+                    "zodiac",
+                ],
+            ],
         ]);
         for (const order of ["chronology", "release"] as const) {
             const ordered = filterTimeline(chronology, { ...emptyTimelineFilters, order });
@@ -127,7 +160,7 @@ describe("timeline branches", () => {
             expect(main.universeMarker).toBe("Earth-616");
             expect(main.entries).toHaveLength(77);
             expect(main.entries.every((entry) => entry.universe === "Earth-616")).toBe(true);
-            expect(layout.streams.flatMap((stream) => stream.entries)).toHaveLength(112);
+            expect(layout.streams.flatMap((stream) => stream.entries)).toHaveLength(ordered.length);
             for (const [universe, slugs] of expected) {
                 const streams = layout.streams.filter(
                     (item) => item.entries[0]?.universe === universe
@@ -298,7 +331,7 @@ describe("timeline branches", () => {
                 true
             );
             expect(fox?.mergeFadeLength).toBe(2);
-            expect(fox?.points).toHaveLength(14);
+            expect(fox?.points).toHaveLength(15);
             const doomsday = main.entries.findIndex((entry) => entry.slug === "avengers-doomsday");
             expect(fox?.points.at(-1)).toEqual(
                 main.curve.getPoint((doomsday - 0.5) / (main.points.length - 1))
@@ -313,7 +346,7 @@ describe("timeline branches", () => {
             }
         }
         const [foxOnly] = createTimelineLayout(foxEntries).streams;
-        expect(foxOnly.points).toHaveLength(8);
+        expect(foxOnly.points).toHaveLength(9);
         expect(foxOnly.mergeFadeLength).toBeUndefined();
         const single = createTimelineLayout([foxEntries[0]]);
         expect(single.positions).toHaveLength(1);
@@ -348,10 +381,10 @@ describe("timeline branches", () => {
         expect(layout.streams[0].points.slice(0, mainEntries.length)).toEqual(original.positions);
         expect(original.cardDepthOffsets.every((offset) => offset === 0)).toBe(true);
         expect(layout.cardDepthOffsets.filter((offset) => offset !== 0)).toEqual(
-            Array.from({ length: 35 }, () => 1.7)
+            Array.from({ length: entries.length - mainEntries.length }, () => 1.7)
         );
         const withoutTail = createTimelineLayout(
-            entries.filter((entry) => entry.universe !== "TBD")
+            entries.filter((entry) => entry.status !== "announced")
         );
         expect(withoutTail.streams[0].curve.getPoints(500)).toEqual(
             original.streams[0].curve.getPoints(500)
