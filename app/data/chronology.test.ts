@@ -38,11 +38,19 @@ test("only announcements allow partial dates and impossible dates are rejected",
         expect(validateChronology([{ ...entry, releaseDate }])).toHaveLength(1);
         expect(validateChronology([{ ...entry, status: "announced", releaseDate }])).toEqual([]);
     }
-    for (const releaseDate of ["2027-02-29", "2027-13", "2027-0", "2027-02-30"]) {
+    for (const releaseDate of [
+        "2027-02-29",
+        "2027-13",
+        "2027-0",
+        "2027-02-30",
+        "2027-01-1",
+        "2027-01-01T00:00:00Z",
+    ]) {
         expect(validateChronology([{ ...entry, status: "announced", releaseDate }])).toHaveLength(
             1
         );
     }
+    expect(validateChronology([{ ...entry, releaseDate: "2028-02-29" }])).toEqual([]);
 });
 
 test("a show can share an IMDb ID across seasons but never repeat a season", () => {

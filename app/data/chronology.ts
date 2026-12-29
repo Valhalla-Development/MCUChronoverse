@@ -1973,7 +1973,7 @@ export interface ChronologyIssue {
     slug: string;
 }
 
-const releaseDatePattern = /^\d{4}(?:-\d{2}(?:-\d{2})?)?$/u;
+const releaseDatePattern = /^(?:\d{4}|\d{4}-\d{2}|\d{4}-\d{2}-\d{2})$/u;
 const imdbUrlPattern = /^https:\/\/www\.imdb\.com\/title\/tt\d+\/$/u;
 
 function validReleaseDate({ releaseDate, status }: TimelineEntry) {
