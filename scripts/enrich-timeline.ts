@@ -199,14 +199,13 @@ for (const entry of curatedChronology) {
         // A verified show link can bridge a provider that still uses a retired IMDb ID.
         const links = entry.traktUrl
             ? { traktUrl: entry.traktUrl }
-            : // biome-ignore lint/performance/noAwaitInLoops: Trakt lookups share the sequential rate limit.
-              await lookupTrakt(
+            : await lookupTrakt(
                   metadata.imdbUrl ?? "",
                   entry.contentType === "series" || season ? "show" : "movie",
                   season
               );
 
-        cache[entry.slug] = {
+        const candidate: CacheRecord = {
             fetchedAt: new Date().toISOString(),
             requestedTitle: entry.title,
             source: {
@@ -219,6 +218,10 @@ for (const entry of curatedChronology) {
             },
             status: "resolved",
         };
+        if (!matchesMetadataSeed(entry, candidate)) {
+            throw new Error(`Incomplete or mismatched provider data for ${entry.slug}`);
+        }
+        cache[entry.slug] = candidate;
         resolved += 1;
         log.ok(`Resolved ${entry.title}`);
     } catch (error) {

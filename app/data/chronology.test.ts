@@ -1,5 +1,6 @@
 import { expect, test } from "bun:test";
 import { chronology, curatedChronology, validateChronology } from "./chronology";
+import { matchesMetadataSeed } from "./metadata-freshness";
 import titleMetadata from "./title-metadata.json";
 
 test("every seed has one resolved provider record with its own identity and artwork", () => {
@@ -8,6 +9,7 @@ test("every seed has one resolved provider record with its own identity and artw
     for (const entry of curatedChronology) {
         const record = cache.get(entry.slug);
         expect(record?.status).toBe("resolved");
+        expect(matchesMetadataSeed(entry, record)).toBe(true);
         expect(record?.requestedTitle).toBe(entry.title);
         expect(record?.source.imdbUrl).toBe(entry.imdbUrl);
         expect(record?.source.posterUrl.startsWith("https://")).toBe(true);
